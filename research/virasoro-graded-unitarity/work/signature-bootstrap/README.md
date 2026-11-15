@@ -76,3 +76,5 @@ Then the full proposition follows for every weight \(h\le H\). Before \((P+2)(P+
 At weight 44 in the present application, a new length-six quasiprimary appears. Both lengths five and six may then carry unknown signs, and total signature can allow opposite defects to cancel. The present argument gives no sign for either new block there. An all-weight proof of (2), by itself, would not remove this obstruction.
 
 The [extraction certificate](certificate.json) records the existing source-data hash, the required signature coefficients, and the length dimensions in this new range. It reuses the completed Kent computation rather than rerunning it.
+
+A separate [exact weight-44 calculation](../weight-forty-four/README.md) now proves the two new corrected blocks there positive, extending the full Lee–Yang range through 44. That additional result uses a true-quotient Gram calculation; it is not a consequence of this signature bootstrap alone.

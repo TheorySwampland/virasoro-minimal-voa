@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "p=3,4,5, h=2p, every real m>=p",
+  "conclusion": "H_p(-2m(6m+5)/(2m+3)) > ((6m+5)/(2m+3))^p p! m_under_p",
+  "method": "Exact generic-c Gram determinant ratio; nonzero lower determinant and positive shifted numerator/denominator coefficients at m=p+x.",
+  "data_sha256": "f7bb7092bb25668acb63511d5383ae8b2f08ec90a2aed9ef3302d08dee84aa9c",
+  "review_status": "computer-assisted parameter-family proof; not independently reviewed"
+}

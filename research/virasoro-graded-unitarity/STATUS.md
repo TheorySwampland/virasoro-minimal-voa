@@ -1,6 +1,6 @@
 # Research status
 
-The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. **All weights and \(p\le4\) are proved for every odd \(q\ge5\).** At \(q=5\), every filtration degree is also proved through weight 43. An additional analytic theorem covers every finite degree \(P\) and every weight when \(c\le-8192P^2\). New all-degree tools include a positive determinant reference with the exact FNO quotient and a pair-interaction bound linear in degree on clustered symbols. None yet proves the actual fixed-\(q\), all-degree proposition. All new arguments await independent review.
+The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample to the specified proposition has been found. **All weights and \(p\le4\) are proved for every odd \(q\ge5\).** At \(q=5\), every filtration degree is also proved through weight 44. An additional analytic theorem covers every finite degree \(P\) and every weight when \(c\le-8192P^2\). All-degree tools now include an exact quotient reference, a faithful positive Gaussian feature block after null removal, and a pair-interaction bound linear in degree on clustered symbols. The remaining feature contraction and actual spectral-branch selection are unproved. All new arguments await independent review.
 
 Start with the [research report](output/report.md). The main reduction identifies the specified two-point problem exactly with the vacuum case of Kaufmann's 1994 filtered-sign conjecture.
 
@@ -16,6 +16,7 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Spectral reduction](work/energy/spectral-reduction.md) | Matrix Riccati branch problem, mixed creation identity, and projected \(L_{-2}\) generation. |
 | [Total signature](work/algebraic/signature-note.md) | Exact Kent/FNO comparison for odd \(5\le q\le35\), through weight 200; a necessary-condition check. |
 | [Signature bootstrap](work/signature-bootstrap/README.md) | At \(q=5\), every filtration degree through weight 43, combining existing signature data with the quartic theorem and null-field nondegeneracy. |
+| [Weight forty-four](work/weight-forty-four/README.md) | Exact true-quotient positivity of the remaining length-five and length-six blocks, extending the full Lee–Yang range to 44. |
 | [Historical connection](work/pathspace/README.md) | Equality with Kaufmann's vacuum filtration and the limitation of later pathspace constructions. |
 | [Polynomial kernel](work/kernel/README.md) | Explicit degree-two positive disk integral and exact obstructions to product Bergman, fixed Jack parameter, and scalar-Casimir extensions. |
 | [Pair-model test](work/pair-model/README.md) | Numerical rejection of a direct pair-product density and a one-parameter connected correction. |
@@ -30,6 +31,11 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Even cluster compression](work/q7-even-recoupling/README.md) | Exact cluster and double-pair projection, with a uniform positive quartic bound on the complementary kernel. |
 | [Cluster exclusion](work/cluster-exclusion/README.md) | All-degree pair bounds \(B_p\le49pI\) for Lee–Yang and \(B_p<86kpI\) for \((k,2)\) clustering, in the oscillator metric. |
 | [Determinant reference](work/cluster-resummation/README.md) | Positive all-degree reference on exactly the FNO quotient, exact length-two comparison, and obstruction to deleting negative Gaussian channels. |
+| [Reference comparison](work/reference-comparison/README.md) | All-model pair inequality, three analytic ground families, new degree-five and colored finite blocks, and the all-degree leading comparison coefficient. |
+| [Quotient contraction](work/reference-contraction/README.md) | Exact null-graph removal and a faithful positive feature frame; one explicit negative-feature estimate remains. |
+| [Reference energy](work/reference-energy/README.md) | Conditional Riccati comparison, ambient-frame obstruction, and linear positive-half compatibility equations; branch identification remains open. |
+| [Connected exclusion](work/connected-exclusion/README.md) | All-weight \(O(kp^2\log^2p)\) bound for one cubic component, exact frames, and obstructions to uncapped absolute summation. |
+| [Charge chamber](work/cluster-chamber/README.md) | Literal admissible-PBW continuation fails at \(c=-6\); the canonical Lee–Yang chamber is proved through degree four and remains open beyond. |
 | [Degree-dependent region](work/uniform-degree/README.md) | Every finite degree \(P\), all weights, and real \(c\le-8192P^2\), with no weight prefix. |
 | [All-degree normal map](work/general-tail/README.md) | Explicit weight-uniform operator bounds at every degree and the exact Bessel cycle constants. |
 | [Initial odd quartic theorem](work/quartic/odd-weight.md) | Earlier odd-quasiprimary result, now subsumed in the complete quartic statements at \(q=5\) and odd \(q\ge11\). |
@@ -44,13 +50,15 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Cherednik and AFLT](work/cherednik/README.md) | Exact obstructions to importing the canonical positive Cherednik form or the auxiliary-Heisenberg AFLT sign. |
 | [Closure obstruction](work/branch-closure/one-particle-obstruction.md) | A smaller-character compression satisfies both Virasoro halves and the energy equation but fails a mixed commutator; full FNO growth is essential. |
 | [Signature identity target](work/signature-identity/README.md) | Exact rational-charge Kent recurrence and signed-series determinant; their all-weight equality remains unproved. |
+| [Signature resummation](work/signature-resummation/README.md) | Finite-band transfer and exact boundary source, with two failed reductions excluded; the vacuum connection remains. |
 | [Geometric form](work/geometric-hodge/README.md) | Equivariant intersection-cohomology realization of the form and length filtration, with the missing specialized polarization made explicit. |
+| [Geometric polarization](work/geometric-polarization/README.md) | Canonical specialized pairing image and exact hyperbolic displacement at low degree; the general filtration/polarization match is missing. |
 | [Interpolation obstruction](work/uniform-degree/interpolation-obstruction.md) | Why universal positive-anchor interpolation retaining only the two highest coefficients cannot automatically extend the quartic method. |
 | [Original even quartic target](work/even-quartic/parameter-seven-target.md) | The double-pair obstruction that led to the completed parameter-seven proof. |
 
 ## Continuation
 
-Read ENTRY.md in full on resumption. Reuse completed proofs and certificates: degree four is now closed at every weight and every model parameter. The next essential issue is \(p\ge5\) at fixed \(q\). The exact colored-exterior determinant reference preserves the whole singular ideal before estimating a remainder; an all-degree comparison with the actual Schur form is still missing. Coherent-jet exclusion now bounds pair corrections linearly in degree, so the next operator target is higher connected terms or a reference-relative contraction. The sufficient negative-charge region still has a degree-dependent threshold. The geometric and signature reformulations give alternative precise targets, but neither supplies the missing positivity identification.
+Read ENTRY.md in full on resumption. Reuse completed proofs and certificates: degree four is closed at every weight and model parameter, and the Lee–Yang weight-44 frontier passes. The essential issue is \(p\ge5\) at fixed \(q\). The quotient Gaussian construction removes the actual singular-vector graph before estimating negative features; its positive part grows at least as \(p^{\delta_q}Q_{\rm ref}\), with \(\delta_q>2\). A lower-growth bound on the remaining negative map would handle all sufficiently large lengths. The new \(O(kp^2\log^2p)\) cubic-component bound has the right degree scale but still uses the oscillator metric and only one raw component; both gaps matter. Direct same-channel comparison, fractional reference powers, and uniform strict contraction are excluded shortcuts. The energy route has exact linear half-Witt compatibility conditions in addition to its positive Riccati candidate; compatibility and spanning remain open. The canonical charge chamber, displaced geometric filtration, and vacuum signature connection remain alternative precise targets.
 
 All computations and research subagents in this batch have finished; no background job needs resuming.
 

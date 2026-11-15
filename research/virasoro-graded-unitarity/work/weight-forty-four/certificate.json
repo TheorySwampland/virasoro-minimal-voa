@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "q": 5,
+  "weight": 44,
+  "new_filtration_degrees": [
+    5,
+    6
+  ],
+  "dimensions": [
+    70,
+    2
+  ],
+  "arithmetic": "exact FLINT rational",
+  "quotient_basis": "FNO adjacent gap at least two; all lower lengths included in each Schur complement",
+  "data_sha256": "5c48d16acd43beae7050122c446cce8f1299496e1f6f507678e2cd02c1732ae3",
+  "scope": "Only the actual weight-44 frontier. No conclusion at weight45 or higher is inferred.",
+  "review_status": "computer-assisted finite result; not independently reviewed"
+}

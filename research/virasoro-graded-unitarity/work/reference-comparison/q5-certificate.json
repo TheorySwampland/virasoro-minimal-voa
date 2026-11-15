@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "q": 5,
+  "p": 5,
+  "weights": [
+    30,
+    32,
+    34
+  ],
+  "candidate": "H_(5,5,h) >= (11/5)^5 Q_(1,5,h)",
+  "data_sha256": "2e9d3310db36a3556ae4bcf0d1ea7d76e23fcbcd6c97aeb9d672e3626fa13e2f",
+  "scope": "Only these new finite matrix blocks; no all-weight or all-length implication is inferred.",
+  "review_status": "exact comparison experiment; not independently reviewed"
+}

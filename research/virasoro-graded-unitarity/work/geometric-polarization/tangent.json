@@ -1,0 +1,242 @@
+{
+  "first_framing_B1": {
+    "grading": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "tangent": [
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -1,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      }
+    ]
+  },
+  "first_framing_B2": {
+    "grading": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "tangent": [
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -1,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      }
+    ]
+  },
+  "second_framing_B1": {
+    "grading": [
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "tangent": [
+      {
+        "weight_constant": -4,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 6,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      }
+    ]
+  },
+  "second_framing_B2": {
+    "grading": [
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "tangent": [
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": 2,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": -3,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      }
+    ]
+  },
+  "both_framings": {
+    "grading": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        -1
+      ]
+    ],
+    "tangent": [
+      {
+        "weight_constant": -2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": -1,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 0,
+        "weight_q_coefficient": 1,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": -2,
+        "multiplicity": 1
+      },
+      {
+        "weight_constant": 2,
+        "weight_q_coefficient": 0,
+        "multiplicity": 2
+      },
+      {
+        "weight_constant": 4,
+        "weight_q_coefficient": -1,
+        "multiplicity": 1
+      }
+    ]
+  }
+}

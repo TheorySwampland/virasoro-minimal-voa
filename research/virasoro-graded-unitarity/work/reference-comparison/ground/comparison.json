@@ -1,0 +1,583 @@
+[
+  {
+    "p": 3,
+    "weight": 6,
+    "universal_basis": [
+      [
+        6
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "lower_dimension": 3,
+    "corrected_schur_c": "-3*c*(2*c - 1)*(5*c + 22)*(7*c + 68)/(4*(70*c + 29))",
+    "corrected_schur_c_latex": "- \\frac{3 c \\left(2 c - 1\\right) \\left(5 c + 22\\right) \\left(7 c + 68\\right)}{4 \\left(70 c + 29\\right)}",
+    "actual_m": "18*m*(m - 2)*(m - 1)*(4*m + 3)*(6*m + 1)*(6*m + 5)*(10*m + 11)*(14*m + 17)/((2*m + 3)**3*(280*m**2 + 214*m - 29))",
+    "actual_m_latex": "\\frac{18 m \\left(m - 2\\right) \\left(m - 1\\right) \\left(4 m + 3\\right) \\left(6 m + 1\\right) \\left(6 m + 5\\right) \\left(10 m + 11\\right) \\left(14 m + 17\\right)}{\\left(2 m + 3\\right)^{3} \\left(280 m^{2} + 214 m - 29\\right)}",
+    "reference_Q": "6*m*(m - 2)*(m - 1)",
+    "alpha": "(6*m + 5)/(2*m + 3)",
+    "difference": "48*m*(m - 2)*(m - 1)*(6*m + 5)*(1008*m**3 + 2164*m**2 + 1456*m + 301)/((2*m + 3)**3*(280*m**2 + 214*m - 29))",
+    "difference_latex": "\\frac{48 m \\left(m - 2\\right) \\left(m - 1\\right) \\left(6 m + 5\\right) \\left(1008 m^{3} + 2164 m^{2} + 1456 m + 301\\right)}{\\left(2 m + 3\\right)^{3} \\left(280 m^{2} + 214 m - 29\\right)}",
+    "difference_numerator": "48*m*(m - 2)*(m - 1)*(6*m + 5)*(1008*m**3 + 2164*m**2 + 1456*m + 301)",
+    "difference_denominator": "(2*m + 3)**3*(280*m**2 + 214*m - 29)",
+    "difference_shift_numerator": {
+      "coefficients_ascending": [
+        "340215264",
+        "988409136",
+        "1155206208",
+        "715892688",
+        "256767648",
+        "53687616",
+        "6090624",
+        "290304"
+      ],
+      "constant_sign": 1,
+      "degree": 7
+    },
+    "difference_shift_denominator": {
+      "coefficients_ascending": [
+        "2283957",
+        "2903364",
+        "1462968",
+        "365696",
+        "45392",
+        "2240"
+      ],
+      "constant_sign": 1,
+      "degree": 5
+    },
+    "lower_determinant_factor_certificate": [
+      {
+        "c_factor": "c",
+        "multiplicity": 3,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-138",
+            "-82",
+            "-12"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "9",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "70*c + 29",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-9399",
+            "-5682",
+            "-840"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "9",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "5*c + 22",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-492",
+            "-366",
+            "-60"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "9",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      }
+    ],
+    "status": "strictly positive for all real m>=p"
+  },
+  {
+    "p": 4,
+    "weight": 8,
+    "universal_basis": [
+      [
+        8
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "lower_dimension": 6,
+    "corrected_schur_c": "3*c*(2*c - 1)*(3*c + 46)*(5*c + 3)*(5*c + 22)*(7*c + 68)/(2*(1050*c**2 + 3305*c - 251))",
+    "corrected_schur_c_latex": "\\frac{3 c \\left(2 c - 1\\right) \\left(3 c + 46\\right) \\left(5 c + 3\\right) \\left(5 c + 22\\right) \\left(7 c + 68\\right)}{2 \\left(1050 c^{2} + 3305 c - 251\\right)}",
+    "actual_m": "72*m*(m - 3)*(m - 2)*(m - 1)*(4*m + 3)*(6*m - 1)*(6*m + 1)*(6*m + 5)*(10*m + 9)*(10*m + 11)*(14*m + 17)*(18*m + 23)/((2*m + 3)**4*(50400*m**4 + 57560*m**3 - 27028*m**2 - 34054*m - 753))",
+    "actual_m_latex": "\\frac{72 m \\left(m - 3\\right) \\left(m - 2\\right) \\left(m - 1\\right) \\left(4 m + 3\\right) \\left(6 m - 1\\right) \\left(6 m + 1\\right) \\left(6 m + 5\\right) \\left(10 m + 9\\right) \\left(10 m + 11\\right) \\left(14 m + 17\\right) \\left(18 m + 23\\right)}{\\left(2 m + 3\\right)^{4} \\left(50400 m^{4} + 57560 m^{3} - 27028 m^{2} - 34054 m - 753\\right)}",
+    "reference_Q": "24*m*(m - 3)*(m - 2)*(m - 1)",
+    "alpha": "(6*m + 5)/(2*m + 3)",
+    "difference": "384*m*(m - 3)*(m - 2)*(m - 1)*(6*m + 5)*(1088640*m**6 + 4398624*m**5 + 6890640*m**4 + 5151728*m**3 + 1766240*m**2 + 179234*m - 15891)/((2*m + 3)**4*(50400*m**4 + 57560*m**3 - 27028*m**2 - 34054*m - 753))",
+    "difference_latex": "\\frac{384 m \\left(m - 3\\right) \\left(m - 2\\right) \\left(m - 1\\right) \\left(6 m + 5\\right) \\left(1088640 m^{6} + 4398624 m^{5} + 6890640 m^{4} + 5151728 m^{3} + 1766240 m^{2} + 179234 m - 15891\\right)}{\\left(2 m + 3\\right)^{4} \\left(50400 m^{4} + 57560 m^{3} - 27028 m^{2} - 34054 m - 753\\right)}",
+    "difference_numerator": "384*m*(m - 3)*(m - 2)*(m - 1)*(6*m + 5)*(1088640*m**6 + 4398624*m**5 + 6890640*m**4 + 5151728*m**3 + 1766240*m**2 + 179234*m - 15891)",
+    "difference_denominator": "(2*m + 3)**4*(50400*m**4 + 57560*m**3 - 27028*m**2 - 34054*m - 753)",
+    "difference_shift_numerator": {
+      "coefficients_ascending": [
+        "2962871527744512",
+        "10619409014680320",
+        "16441562260409472",
+        "14688966198943488",
+        "8481123218898816",
+        "3341573490917376",
+        "920545971497472",
+        "177866451105792",
+        "23679962007552",
+        "2072813912064",
+        "107537227776",
+        "2508226560"
+      ],
+      "constant_sign": 1,
+      "degree": 11
+    },
+    "difference_shift_denominator": {
+      "coefficients_ascending": [
+        "234502305543",
+        "396238175586",
+        "291207924260",
+        "121638601480",
+        "31597777520",
+        "5228975456",
+        "538508992",
+        "31564160",
+        "806400"
+      ],
+      "constant_sign": 1,
+      "degree": 8
+    },
+    "lower_determinant_factor_certificate": [
+      {
+        "c_factor": "c",
+        "multiplicity": 6,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-232",
+            "-106",
+            "-12"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "11",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "7*c + 68",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-876",
+            "-606",
+            "-84"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "11",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "2*c - 1",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-475",
+            "-214",
+            "-24"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "11",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "1050*c**2 + 3305*c - 251",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "48050469",
+            "46245006",
+            "16506276",
+            "2591880",
+            "151200"
+          ],
+          "constant_sign": 1,
+          "degree": 4
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "121",
+            "44",
+            "4"
+          ],
+          "constant_sign": 1,
+          "degree": 2
+        }
+      },
+      {
+        "c_factor": "5*c + 22",
+        "multiplicity": 3,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-918",
+            "-486",
+            "-60"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "11",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      }
+    ],
+    "status": "strictly positive for all real m>=p"
+  },
+  {
+    "p": 5,
+    "weight": 10,
+    "universal_basis": [
+      [
+        10
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        4,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        2
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        6,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "lower_dimension": 11,
+    "corrected_schur_c": "-15*c*(2*c - 1)*(3*c + 46)*(5*c + 3)*(5*c + 22)*(7*c + 68)*(11*c + 232)/(4*(11550*c**2 + 76675*c + 3767))",
+    "corrected_schur_c_latex": "- \\frac{15 c \\left(2 c - 1\\right) \\left(3 c + 46\\right) \\left(5 c + 3\\right) \\left(5 c + 22\\right) \\left(7 c + 68\\right) \\left(11 c + 232\\right)}{4 \\left(11550 c^{2} + 76675 c + 3767\\right)}",
+    "actual_m": "1080*m*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(4*m + 3)*(6*m - 1)*(6*m + 1)*(6*m + 5)*(10*m + 9)*(10*m + 11)*(14*m + 17)*(18*m + 23)*(22*m + 29)/((2*m + 3)**5*(554400*m**4 + 310600*m**3 - 1041244*m**2 - 751682*m + 11301))",
+    "actual_m_latex": "\\frac{1080 m \\left(m - 4\\right) \\left(m - 3\\right) \\left(m - 2\\right) \\left(m - 1\\right) \\left(4 m + 3\\right) \\left(6 m - 1\\right) \\left(6 m + 1\\right) \\left(6 m + 5\\right) \\left(10 m + 9\\right) \\left(10 m + 11\\right) \\left(14 m + 17\\right) \\left(18 m + 23\\right) \\left(22 m + 29\\right)}{\\left(2 m + 3\\right)^{5} \\left(554400 m^{4} + 310600 m^{3} - 1041244 m^{2} - 751682 m + 11301\\right)}",
+    "reference_Q": "120*m*(m - 4)*(m - 3)*(m - 2)*(m - 1)",
+    "alpha": "(6*m + 5)/(2*m + 3)",
+    "difference": "1920*m*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(6*m + 5)*(119750400*m**7 + 611668800*m**6 + 1273582080*m**5 + 1371788016*m**4 + 791800880*m**3 + 220427884*m**2 + 16411352*m - 2335767)/((2*m + 3)**5*(554400*m**4 + 310600*m**3 - 1041244*m**2 - 751682*m + 11301))",
+    "difference_latex": "\\frac{1920 m \\left(m - 4\\right) \\left(m - 3\\right) \\left(m - 2\\right) \\left(m - 1\\right) \\left(6 m + 5\\right) \\left(119750400 m^{7} + 611668800 m^{6} + 1273582080 m^{5} + 1371788016 m^{4} + 791800880 m^{3} + 220427884 m^{2} + 16411352 m - 2335767\\right)}{\\left(2 m + 3\\right)^{5} \\left(554400 m^{4} + 310600 m^{3} - 1041244 m^{2} - 751682 m + 11301\\right)}",
+    "difference_numerator": "1920*m*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(6*m + 5)*(119750400*m**7 + 611668800*m**6 + 1273582080*m**5 + 1371788016*m**4 + 791800880*m**3 + 220427884*m**2 + 16411352*m - 2335767)",
+    "difference_denominator": "(2*m + 3)**5*(554400*m**4 + 310600*m**3 - 1041244*m**2 - 751682*m + 11301)",
+    "difference_shift_numerator": {
+      "coefficients_ascending": [
+        "192364317235181952000",
+        "708434879658902841600",
+        "1140067911229554407040",
+        "1074632481883115352960",
+        "667499274306278497920",
+        "290236319195159817600",
+        "91289223869194755840",
+        "21102052759210314240",
+        "3594414277959674880",
+        "446546570303232000",
+        "39397444853944320",
+        "2340986688921600",
+        "84069881856000",
+        "1379524608000"
+      ],
+      "constant_sign": 1,
+      "degree": 13
+    },
+    "difference_shift_denominator": {
+      "coefficients_ascending": [
+        "132012034670763",
+        "208974248662764",
+        "146101217417168",
+        "59250205453920",
+        "15368950315680",
+        "2645568023552",
+        "302337198336",
+        "22126920192",
+        "941331200",
+        "17740800"
+      ],
+      "constant_sign": 1,
+      "degree": 9
+    },
+    "lower_determinant_factor_certificate": [
+      {
+        "c_factor": "c",
+        "multiplicity": 11,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-350",
+            "-130",
+            "-12"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "3*c + 46",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-452",
+            "-298",
+            "-36"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "5*c + 3",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-1711",
+            "-644",
+            "-60"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "11550*c**2 + 76675*c + 3767",
+        "multiplicity": 1,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "1066640373",
+            "867992634",
+            "260333268",
+            "34195800",
+            "1663200"
+          ],
+          "constant_sign": 1,
+          "degree": 4
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "169",
+            "52",
+            "4"
+          ],
+          "constant_sign": 1,
+          "degree": 2
+        }
+      },
+      {
+        "c_factor": "7*c + 68",
+        "multiplicity": 3,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-1566",
+            "-774",
+            "-84"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "2*c - 1",
+        "multiplicity": 4,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-713",
+            "-262",
+            "-24"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      },
+      {
+        "c_factor": "5*c + 22",
+        "multiplicity": 7,
+        "shifted_numerator": {
+          "coefficients_ascending": [
+            "-1464",
+            "-606",
+            "-60"
+          ],
+          "constant_sign": -1,
+          "degree": 2
+        },
+        "shifted_denominator": {
+          "coefficients_ascending": [
+            "13",
+            "2"
+          ],
+          "constant_sign": 1,
+          "degree": 1
+        }
+      }
+    ],
+    "status": "strictly positive for all real m>=p"
+  }
+]
