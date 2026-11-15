@@ -1,0 +1,150 @@
+%!TEX Root = ../formality.tex
+
+%-------------------------------------%
+\section{\label{sec:intro}Introduction}
+%-------------------------------------%
+
+Vertex algebras arise in a variety of physical systems that possess observables whose correlations depend holomorphically or meromorphically on their positions on a plane (or Riemann surface) embedded in spacetime. Depending on the precise physical setting in which they originate, they may be equipped with additional structures. For example, when there is a conserved current implementing translations, the vertex algebra possesses a stress tensor/conformal vector, leading to a vertex operator algebra (VOA), or a compatible (shifted) vertex Lie structure if there are additional topological directions transverse to the vertex algebra plane leading to a (shifted) Poisson vertex algebra.
+
+The vertex algebras of principle interest in the present work arise in the context of the four-dimensional $\CN = 2$ superconformal field theories (SCFTs) by means of the construction of \cite{Beem:2013sza}, where the vertex algebra is realized by a collection of local observables called (twisted-translated) \emph{Schur operators} \cite{Gadde:2011uv}, restricted to a preferred plane in the four-dimensional spacetime. Meromorphicity follows from a preserved superconformal symmetry.%
+%
+\footnote{These vertex algebras generally have both Grassmann even and odd elements and are more properly referred to as vertex superalgebras. We will omit the prefix ``super'' throughout this work, but it should be understood that in general our vertex algebras may have Grassmann odd parts.} %
+%
+These vertex algebras inherit several pieces of additional structure from their four-dimensional parents. For example, they have a canonical stress tensor/conformal vector which, as a consequence of four-dimensional unitarity, necessarily has a negative Virasoro central charge. Additionally, the vector space of Schur operators is triply-graded:
+%%%%%%
+\[
+    \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}}\N\\ R \in \scriptstyle{\frac{1}{2}}\N\\ d \in \Z}} \CV_{h,R,d} 
+\]
+%%%%%%
+where $h$ is the conformal weight grading, corresponding physically to a sum of four-dimensional spin and ${\rm SU}(2)_R$ weights $h = j_1 + j_2 + R$, and $d$ is an additional grading that is cohomological in nature, corresponding physically to twice the ${\rm U}(1)_r$ charge $d = 2r$. All the conformal weight spaces are finite-dimensional, and the only Schur operator with $h = 0$ is the identity operator, so these are VOAs \emph{of CFT type}%
+\footnote{In fact, they are of \emph{strong} CFT type in the sense of \cite{DongMason2004}, see also \cite{Moriwaki2020689}.} %
+equipped with an additional cohomological $\Z$ grading that is unrelated to conformal weight, which we will call the \emph{internal} $\mathbb{Z}$ grading. On the other hand, the grading by $R$, corresponding to weights with respect to the ${\rm SU}(2)_R$ symmetry in four dimensions, does not lead to a vertex-algebraic grading and instead leads to a filtration \cite{Beem:2017ooy} that is good in the sense of Li \cite{Li2004}.
+
+The collection of such VOAs is remarkably rich, but does not share many of the features familiar to the study of two-dimensional (chiral) conformal field theories. For example, they are never unitary, as witnessed by, \emph{e.g.}, their necessarily negative Virasoro central charges, and they are generally logarithmic. However, while not unitary in the ordinary sense, recent work \cite{ArabiArdehali:2025fad} of the first author with A. Ardehali, M. Lemos, and L. Rastelli established that the unitarity of the parent four-dimensional SCFT is inherited by the associated VOA in a more subtle form. This structure was dubbed \emph{graded unitarity} in \emph{loc. cit.} In brief, the vector space of local operators in the parent four-dimensional theory is equipped with a natural Hermitian form, coming from suitable two-point functions%
+%
+\footnote{In \cite{ArabiArdehali:2025fad}, two-point functions were considered in $\R^4$ with operators placed at Euclidean times $t_E = \pm \frac12$, and with conjugation determined in a planar quantization scheme. One may equivalently consider two-point functions on $S^4$ with operators placed at the poles using the conjugation operation of radial quantization, which is more natural from the perspective of the state-operator correspondence. These two conventions are related by a global conformal transformation and are equivalent.}, %
+%
+and reflection positivity of the underlying SCFT guarantees that it is positive-definite. This inner product assigns a norm to a Schur operator $\CO$ by pairing it with its conjugate $\CO^\dagger$, but the latter is \emph{not} a Schur operator and therefore this inner product is not transparently visible in the vertex algebra. Nonetheless, $\CO^\dagger$ is in the same ${\rm SU}(2)_R$ multiplet as another Schur operator $\rho(\CO)$; the graded-unitary structure for $\CV$ is defined in such a way that the resulting inner product assigns a positive norm to $\CO$ by pairing it with $\rho(\CO)$ and accounting for additional kinematical phases.
+
+The existence of a graded-unitary structure on a vertex algebra imposes many interesting consistency conditions; the work \cite{ArabiArdehali:2025fad} studied some of these constraints in the cases where the underlying vertex algebra is (the simple quotient of) a Virasoro vertex algebra $M(p,q)$ or an affine current algebra $L_k(\fsl(N))$ for small $N$, albeit without confirming the existence of the full graded-unitary structure for these examples. Nevertheless, by making certain physically-motivated assumptions on the form of the $\mathfrak{R}$-filtration%
+%
+\footnote{Concretely, that work assumes that the physically-relevant filtrations of the Virasoro vertex algebras are weight-based filtrations coming from assigning the conformal vector weight one. The filtration assumed for $L_k(\fsl(2))$ is similarly a weight-based filtration where the generating currents and Sugawara conformal vector are all given weight one; the proposal for the higher-rank analogues of this filtration give the currents weight one and ``Casimir'' vectors a weight of one less than their degree.}: %
+%
+the only allowed $M(p,q)$ are of the form $M(2,2n+3)$, and the only allowed levels $k$ for $L_k(\fsl(2))$ and $L_k(\fsl(3))$ are precisely the boundary admissible levels. The $M(2,2n+3)$ algebras are realized by the $(A_1, A_{2n})$ Argyres-Douglas theories in four dimensions, and the $L_{-2+\scriptstyle{\frac{2}{q}}}(\fsl(2))$ are realized by the $(A_1, D_q)$ theories \cite{Cordova:2015nma}, so it expected that these examples to admit graded-unitary structures. For other simple $\fg$, the results of \cite{ArabiArdehali:2025fad} indicate that there could be additional levels $k$ beyond the boundary admissible levels that are compatible with a graded-unitary structure on $L_k(\fg)$, but a more detailed analysis was left for future work.
+
+We describe the mathematical notion of a graded-unitary vertex algebra in Section \ref{sec:unitary}---slightly refining the definition of \cite{ArabiArdehali:2025fad}---as well as a slightly weakened version thereof. We prove several elementary properties of weak graded-unitary vertex algebras, such as a shortening condition on the $\mathfrak{R}$-filtration in Proposition \ref{prop:shortening} and Graded-Unitary Spin-Statistics in Proposition \ref{prop:spinstatistics}, and establish graded unitarity for the simple examples given in Section 2.4 of \cite{ArabiArdehali:2025fad}. While graded unitarity has its origins in four-dimensional physics, our weakened version thereof applies to a much wider range of vertex algebras and includes genuinely unitary vertex algebras, as described in \emph{e.g.} \cite{DongLin2014, AiLin2017, Kac:2020ytv, RaymondTanimotoTener2022}, see Section \ref{sec:ex0}, as well as products of unitary and graded-unitary vertex algebras that arise in other physical and mathematical contexts.
+
+The main purpose of the present work is to establish several structural properties concerning the relative semi-infinite cohomology of weak graded-unitary vertex algebras. Our primary interest is in the relative semi-infinite cohomologies that arise from four-dimensional superconformal gauge theories, but our results apply more generally, including, \emph{e.g.}, the vertex algebras associated to hypertoric varieties studied by Kuwabara \cite{Kuwabara2021} and many of those appearing on the boundary of $A$-twisted three-dimensional $\CN=4$ gauge theories \cite{Costello:2018fnz}.
+We begin Section \ref{sec:BRST} with a brief review of relative semi-infinite $\wh{\fg}_{-2h^\vee}$-cohomology with coefficients in a vertex algebra $\mathcal{V}_{\rm matter}$ with a Hamiltonian $\wh{\fg}_{-2h^\vee}$ action, \emph{i.e.} admitting a $\widehat{\mathfrak{g}}$ chiral quantum moment map at twice the critical level. We then go on to describe properties that emerge upon imposing (weak) graded unitarity. The vertex algebra $\CV$ underlying the relative semi-infinite cochain complex with coefficients in $\CV_{\rm matter}$ is formed by taking the $G$-invariant subalgebra of a product of $\CV_{\rm matter}$ and a symplectic fermion VOA ${\rm Sf}[\C^2 \otimes \fg]$ (see \emph{e.g.} Section \ref{sec:ex2}):
+%%%%%%
+\[
+    \CV \coloneqq C(\wh{\fg}_{-2h^\vee}, \fg, \CV_{\rm matter}) \cong \left( \CV_{\rm matter} \otimes {\rm Sf}[\C^2 \otimes \fg] \right)^G~.
+\]
+%%%%%%
+Our first result establishes that, under some mild but physically-natural conditions on the $\wh{\fg}_{-2h^\vee}$ action that we call ``good'' (see Def. \ref{dfn:goodaction}), the vertex algebra $\CV$ enjoys a rich algebraic structure analogous to that of differential forms on a compact K\"ahler manifold. 
+
+%%%%%%
+\textbf{Theorem} (Theorem \ref{thm:BRSTKahlerpackage})\textbf{.}
+    \textit{Let $\CV_{\rm matter}$ be a weak graded-unitary vertex algebra equipped with a good Hamiltonian $\wh{\fg}_{-2h^\vee}$ action. Then $\CV$ is also a weak graded-unitary vertex algebra and is equipped with a pair of commuting differentials $\bQ^\pm$ satisfying
+    %%%%%%
+    \[
+    	[\bQ^\alpha, \bQ^\beta] = 0~, \qquad [\overline{\bQ}_\alpha, \overline{\bQ}_\beta] = 0~, \qquad [\bQ^\alpha, \overline{\bQ}_\beta] = \delta^\alpha_\beta \Delta~,
+    \]
+    %%%%%%
+    where $\overline{\bQ}_\pm \coloneqq (\bQ^\pm)^\dagger$ is the adjoint of $\bQ^\pm$ and $\Delta$ the corresponding ``Laplacian'', as well as a natural $\fsl(2)$ triple $\{\Pi, L, \Lambda\}$ with $\Pi^\dagger = \Pi$ and $L^\dagger = \Lambda$ such that $\bQ^\alpha$ transform in the standard representation thereof and $\overline{\bQ}_\alpha$ in its dual. Moreover, $\CV$ is equipped with a pair of compatible Hodge decompositions
+    %%%%%%
+    \[
+    	\CV = \ker \Delta \oplus {\rm im} \bQ^+ \oplus {\rm im} \overline{\bQ}_+ = \ker \Delta \oplus {\rm im} \bQ^- \oplus {\rm im} \overline{\bQ}_-~.
+    \]
+    %%%%%%
+    }
+%%%%%%
+
+The fact that $\CV$ admits a pair of commuting differentials rotated by an $\fsl(2)$ automorphism is not a new observation, see \emph{e.g.} Section 3.4.1 of \cite{Beem:2013sza}. When combined with (weak) graded unitarity, however, we see that $\CV$ bears a striking resemblance to the de Rham complex of a compact K\"{a}hler manifold.%
+%
+\footnote{It is worth noting that K\"{a}hler-like structures on relative semi-infinite cohomology also appear in work of Frenkel, Garland, and Zuckerman \cite{FrenkelGarlandZuckerman1986} in the context of genuinely unitary actions, inspired by results of Banks and Peskin \cite{BanksPeskin1986}; we will see that our results generalize them in the case of affine Lie algebras.} %
+%
+
+
+We turn to consequences of this theorem in Section \ref{sec:consequences}. The first result establishes that not only does the underlying chain complex admit a (weak) graded-unitary structure, so too does the cohomology.
+
+%%%%%%
+\noindent \textbf{Theorem} (Theorem \ref{thm:gradedunitaryBRST})\textbf{.}
+    \textit{Relative semi-infinite $\wh{\fg}_{-2h^\vee}$-cohomology with coefficients in $\CV_{\rm matter}$
+    %%%%%%
+    \[
+        H^{\scriptstyle{\frac{\infty}{2}}+\bullet}(\wh{\fg}_{-2h^\vee}, \fg, \CV_{\rm matter}) = H(\CV, \bQ^-)
+    \]
+    is also a weak graded-unitary vertex algebra. Moreover, if $\CV_{\rm matter}$ is a graded-unitary vertex algebra then so too is $H^{\scriptstyle{\frac{\infty}{2}}+\bullet}(\wh{\fg}_{-2h^\vee}, \fg, \CV_{\rm matter})$.}
+%%%%%%
+
+If we take $\CV_{\rm matter}$ to be a symplectic boson VOA, whose graded unitarity is sketched in Section 2.4.1 of \cite{ArabiArdehali:2025fad} and established in Proposition \ref{prop:Sbgradedunitarity}, this theorem implies that the VOAs coming from all Lagrangian $\CN=2$ superconformal gauge theories are graded unitary.
+
+The remaining results in Section \ref{sec:consequences} capitalize on the analogy with K\"{a}hler geometry. In Proposition \ref{prop:automorphisms} we show that the cohomology of this complex is naturally equipped with a unitary action of ${\rm USp}(2)$ by vertex algebra automorphisms extending the ${\rm U}(1)$ action with graded subspaces $H^{\scriptstyle{\frac{\infty}{2}}+d}(\wh{\fg}_{-2h^\vee}, \fg, \CV_{\rm matter})$, reminiscent of the Lefschetz $\fsl(2)$ action on the cohomology of compact K\"{a}hler manifolds. Next, we transport results of Deligne, Griffiths, Morgan, and Sullivan \cite{DGMS} to establish a vertex-algebraic analogue of formality in Theorem \ref{thm:formality}, \emph{i.e.} we prove that the differential graded (DG) vertex algebras underlying relative semi-infinite cohomology of weak graded-unitary vertex algebras (with a good action) are quasi-isomorphic to their cohomology:
+
+%%%%%%
+\noindent \textbf{Theorem} (Theorem \ref{thm:formality})\textbf{.}
+    \textit{The maps
+    %%%%%%
+    \[
+        (\CV, \bQ^-) \overset{i}{\longleftarrow} (\ker \bQ^+, \bQ^-) \overset{\pi}{\longrightarrow} (H(\CV, \bQ^+), 0)
+    \]
+    %%%%%%
+    where $i$ is the inclusion of the subcomplex $(\ker \bQ^+, \bQ^-)$ and $\pi$ is the projection onto $\bQ^+$-cohomology, are quasi-isomorphisms of DG vertex algebras.}
+%%%%%%
+
+\noindent Although the homotopy theory of vertex algebras is not yet well-developed, see, \emph{e.g.}, \cite{BD04, Caradot2023, Caradot2024} for some preliminary steps in this direction, we view this notion of formality as implying that the vertex-algebraic homotopy type of the DG vertex algebra $(\CV, \bQ^-)$ as being the same as its cohomology. In particular, there should be no Massey-like higher products on cohomology.
+
+As another useful consequence of weak graded unitarity, we consider the case where the Lie algebra $\fg$ is a direct sum $\fg = \fg_1 \oplus \fg_2$; the differentials, their adjoints, and their Laplacians can then be written as a sum of two terms, one for $\fg_1$ and the other for $\fg_2$, and we show in Proposition \ref{prop:iteratedformality} that the total complex $(\CV, \bQ^-)$ is quasi-isomorphic to the iterated cohomology. An immediate corollary is that when $\fg$ the relative semi-infinite cohomology for $\fg$ is isomorphic to an iterated relative semi-infinite cohomology for its direct summands, \emph{cf.} Corollary \ref{cor:iteratedcohomology}.
+
+%%%%%%
+\textbf{Corollary} (Corollary \ref{cor:iteratedcohomology})\textbf{.}
+    \textit{Let $\fg = \bigoplus_{k=1}^N \fg_k$ be a direct sum decomposition of $\fg$, then there is an isomorphism of vertex algebras
+    %%%%%%
+    \[
+        H(\CV, \bQ^-) \simeq H(\dots H(\CV, \bQ^-_1), \dots,  \bQ^-_N{}^*)~.
+    \]
+    %%%%%%
+    }
+%%%%%%
+
+It is worth noting that this result is expected from the perspective of four-dimensional physics, \emph{i.e.} for genuinely graded-unitary vertex algebras: the gauge couplings of superconformal gauge theories are exactly marginal and so it is inconsequential how one arrives at a given point the space of gauge couplings -- one could turn them on all at once, corresponding to the left-hand side, or one at a time, corresponding to the right-hand side, and arrive at the same result. The same cannot be said for the more general physical setups giving rise to weak graded-unitary vertex algebras, \emph{e.g.} in the examples coming from three-dimensional gauge theories where the gauge couplings are dimensionful and it is not guaranteed that one can move around in parameter space without consequence.
+
+In Section \ref{sec:PVAandHLCR}, we describe other algebraic structures relevant to four-dimensional physics that can be extracted from knowing the graded-unitary vertex algebra $\CV$. We first consider the Poisson vertex algebra (PVA) ${\rm gr}_\mathfrak{R} \CV$ obtained from the associated graded with respect to the $\mathfrak{R}$-filtration of $\CV$ and establish in Lemma \ref{lem:HermitianPVA} that it inherits a positive-definite Hermitian inner product from that of $\CV$. Moreover, we prove an analogue of Theorem \ref{thm:BRSTKahlerpackage} in this context, see Proposition \ref{prop:PVAKahler} for more details. It is important to note that the inner product on ${\rm gr}_\mathfrak{R} \CV$ inherited from $\CV$ is not invariant with respect to its vertex Lie structure and so it is much less natural than that of $\CV$. Nonetheless, all of the consequences established in Section \ref{sec:consequences} for $\CV$ are similarly inherited by ${\rm gr}_\mathfrak{R} \CV$. For example, the associated graded DG PVAs of relative semi-infinite cochain complexes of graded-unitary vertex algebras with a good Hamiltonian $\wh{\fg}_{-2h^\vee}$ action are formal.
+
+The last objects of interest are certain finite-type Poisson algebras that can be extracted from the Poisson vertex algebra ${\rm gr}_\mathfrak{R} \CV$ called the Hall--Littlewood chiral ring and denoted ${\rm HL}_{\CV}$.%
+%
+\footnote{There is additionally the Hall--Littlewood anti-chiral ring, but we do not focus on it as it is equivalent to the Hall--Littlewood chiral ring at the level of generality we consider.} %
+%
+We define these Poisson algebras using the additional $\Z$ grading by (twice) ${\rm U}(1)_r$ together with another modest addition to the above structure: this grading must satisfy a \emph{BPS bound} (see Definition \ref{dfn:HLOps}). When $\CV$ is the relative semi-infinite cochain complex with coefficients in a graded-unitary vertex algebra $\CV_{\rm matter}$, we relate the Hall--Littlewood chiral rings of $\CV$ and $\CV_{\rm matter}$ in Proposition \ref{prop:HLBRST}: it is given by derived Poisson reduction in the sense of \cite{Calaque2015, Safronov2017}.
+
+%%%%%%
+\noindent \textbf{Proposition} (Proposition \ref{prop:HLBRST})\textbf{.}
+    \textit{The Hall--Littlewood chiral ring ${\rm HL}_\CV$ of $\CV$ can be identified with the derived Poisson reduction of ${\rm HL}_{\CV_{\rm matter}}$ by $G$. In other words,
+    %%%%%%
+    \[
+    	{\rm Spec}~{\rm HL}_{\CV} \simeq ({\rm Spec}~{\rm HL}_{\CV_{\rm matter}})/\!\!/ G~.
+    \]
+    %%%%%%
+    }
+%%%%%%
+
+\noindent Paired with the PVA analogue of Theorem \ref{thm:formality}, an immediate corollary of this result is that this derived Poisson reduction is formal, \emph{cf.} Corollary \ref{cor:HLformality}. For example, this establishes the formality of the derived Poisson reduction $\CR/\!\!/G$ for any complex symplectic representation $\CR$ of $G$ satisfying
+%%%%%%
+    \[
+        \Tr_\CR(X^2) = 2 \Tr_{\rm ad}(X^2)
+    \]
+%%%%%%
+for all $X \in \fg$. We are not aware of any similar results concerning the formality of derived Poisson reductions.
+
+The results reported here leave open several interesting avenues to pursue, some of which we summarize here.
+\begin{enumerate}
+    \item We have established that the DG vertex algebras underlying relative semi-infinite cohomology of weak graded-unitary vertex algebras generally admit large symplectic outer automorphism groups. What is their physical interpretation?%
+    %
+    \footnote{\label{footnote:outer_speculations}K. Costello has suggested to us that in the context of four-dimensional physics, this outer automorphism group could be a manifestation of $S$-duality: from the perspective of the holomorphic-topological twist, which can be $\Omega$-deformed to reproduce the VOAs \cite{Oh:2019bgz, Jeong:2019pzg}, the two gauginos exchanged by ${\rm USp}(2)$ descend to Wilson and 't Hooft lines. Alternatively, from a three-dimensional perspective, the diagonal torus of our ${\rm USp}(2)$ can be identified with the diagonal torus of the ${\rm SU}(2)_C$ symmetry, which suggests that our automorphism could be an avatar of this $R$-symmetry group but it is not entirely obvious that this needs to be the case.}%
+    %
+    
+    \item In some examples, multiple of the ${\rm USp}(2)$ automorphisms found in this note combine and enhance to a larger automorphism group. For example, the VOAs coming from a genus-$g$ class $\CS$ theory, \emph{e.g.} when realized as a suitable relative semi-infinite cohomology of the VOAs appearing in \cite{Arakawa:2018egx}, should witness an enhancement of ${\rm USp}(2)^{\otimes g}$ to ${\rm USp}(2g)$; see \cite{Beem:2021jnm} for the genus-2 class $\CS$ theory of type $A_1$, where two copies of ${\rm USp}(2)$ combine into a ${\rm USp}(4)$ automorphism group. How can this enhancement be understood systematically?
+    
+    \item The VOAs appearing in the SCFT/VOA correspondence are rather geometric in flavor and are often thought of as chiral quantizations of their parent SCFT's Higgs branch of vacua. These Higgs branches are naturally hyperk\"{a}hler cones and their twistor $\P^1$ of complex structure structures are rotated by the same ${\rm SU}(2)_R$ symmetry used to define the filtration in their graded-unitary structures. Can the graded-unitary structure on such a VOA be understood as arising from a kind of chiral quantization of the twistor $\P^1$ of the Higgs branch and can this be used to relate the hyperk\"{a}hler metric on the parent SCFT's Higgs branch \cite{Hitchin1987} to vertex algebraic data?
+\end{enumerate}

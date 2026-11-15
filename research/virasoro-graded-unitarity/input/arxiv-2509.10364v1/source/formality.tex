@@ -1,0 +1,25 @@
+\documentclass[11pt,a4paper]{amsart}
+\RequirePackage{pdf14}
+\RequirePackage{fix-cm}
+\input{topmatter.tex}
+
+\begin{document}
+
+    \input{titlepage.tex}
+    %
+    \setlength{\parskip}{10pt}
+    %
+    \input{sections/sec1_introduction.tex}
+    \input{sections/sec2_graded_unitary.tex}
+    \input{sections/sec3_relative_brst.tex}
+    \input{sections/sec4_consequences.tex}
+    \input{sections/sec5_commutative.tex}
+
+\subsection*{Acknowledgments}
+The authors would particularly like to acknowledge Dylan Butson for key suggestions during the early stages of this work. The authors also thank Kevin Costello, Justin Hilburn, Leonardo Rastelli, and Pavel Safronov for useful discussions on related topics. The work of CB is supported in part by grant \#494786 from the Simons Foundation, by ERC Consolidator Grant \#864828 “Algebraic Foundations of Supersymmetric Quantum Field Theory” (SCFTAlg), and by the STFC consolidated grant ST/T000864/1. The work of NG is supported by ERC Consolidator Grant \#864828 “Algebraic Foundations of Supersymmetric Quantum Field Theory” (SCFTAlg).
+
+
+\bibliographystyle{amsalpha}
+\bibliography{formality}
+	
+\end{document}

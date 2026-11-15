@@ -1,0 +1,171 @@
+%!TEX Root = ./main.tex
+
+\DeclareRobustCommand\circled[1]{\tikz[baseline=(char.base)]{
+  \node[shape=circle,draw,inner sep=0.1pt] (char) {#1};}}
+
+\def\identity{{\rlap{1} \hskip 1.6pt \hbox{1}}}
+
+\def\IB{\mathbb{B}}
+\def\IC{\mathbb{C}}
+\def\ID{\mathbb{D}}
+\def\IH{\mathbb{H}}
+\def\IM{\mathbb{M}}
+\def\IN{\mathbb{N}}
+\def\IP{\mathbb{P}}
+\def\IR{\mathbb{R}}
+\def\IS{\mathbb{S}}
+\def\IV{\mathbb{V}}
+\def\IZ{\mathbb{Z}}
+
+\newcommand{\Rho}{\mathrm{P}}
+
+\def\AA{{\cal A}} 
+\def\BB{{\cal B}}
+\def\CC{{\cal C}}
+\def\DD{{\cal D}}
+\def\EE{{\cal E}}
+\def\FF{{\cal F}}
+\def\GG{{\cal G}}
+\def\HH{{\cal H}}
+\def\II{{\cal I}}
+\def\JJ{{\cal J}}
+\def\KK{{\cal K}}
+\def\LL{{\cal L}}
+\def\MM{{\cal M}}
+\def\NN{{\cal N}}
+\def\OO{{\cal O}}
+\def\PP{{\cal P}}
+\def\QQ{{\cal Q}}
+\def\RR{{\cal R}}
+\def\SS{{\cal S}}
+\def\TT{{\cal T}}
+\def\UU{{\cal U}}
+\def\VV{{\cal V}}
+\def\WW{{\cal W}}
+\def\XX{{\cal X}}
+\def\YY{{\cal Y}}
+\def\ZZ{{\cal Z}}
+
+\def\diag{\mathop{\mathrm{diag}}}
+\def\SU{\mathrm{SU}}
+\def\SO{\mathrm{SO}}
+\def\Spin{\mathrm{Spin}}
+\def\USp{\mathrm{USp}}
+
+\def\th{\theta}
+\def\vth{\vartheta}
+
+\def\imp{\Longrightarrow}
+\def\goto{\rightarrow}
+\def\vev#1{\langle #1 \rangle}
+\newcommand{\bra}[1]{\langle{#1}|}
+\newcommand{\ket}[1]{|{#1}\rangle}
+
+\def\Tr{\mathop{\mathrm{Tr}}\nolimits}
+\def\STr{\mathop{\mathrm{STr}}\nolimits}
+\def\det{{\rm det}}
+\def\PE{{\rm PE}}
+\def\dim{{\rm dim}}
+\def\deg{{\rm deg}}
+\def\ch{{\rm ch}}
+
+\def\suf{\mathfrak{su}}
+\def\sof{\mathfrak{so}}
+\def\spf{\mathfrak{sp}}
+\def\af{\mathfrak{a}}
+\def\ef{\mathfrak{e}}
+\def\gf{\mathfrak{g}}
+\def\sf{\mathfrak{s}}
+\def\uf{\mathfrak{u}}
+\def \ff{\mathfrak{f}}
+\def \zf{\mathfrak{z}}
+\def \nf{\mathfrak{n}}
+\def \hf{\mathfrak{h}}
+\def \slf{\mathfrak{sl}}
+\def \Zf{\mathfrak{Z}}
+
+\def \mf{\mathfrak}
+\def \lb{\lbrack}
+\def \rb{\rbrack}
+\def \nn{\nonumber}
+\def \ph{\phantom}
+\def \wt{\widetilde}
+\def \wh{\widehat}
+\def \ol{\overline}
+\def \eg{{\it e.g.}}
+\def \ie{{\it i.e.}}
+\def \cf{{\it cf.}}
+
+%Madalena's
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand\zb{\bar{z}}
+\newcommand{\tO}{{t_o}}
+\newcommand{\To}{{T_o}}
+\newcommand{\Sign}{\mathrm{Sign}}
+
+\def\aa{\alpha}
+\def\aad{{\dot{\alpha}}}
+\def\bb{\beta}
+\def\bbd{{\dot{\beta}}}
+%\def\gg{\gamma}
+\def\ggd{{\dot{\gamma}}}
+\def\dd{\delta}
+\def\ddd{\dot{\delta}}
+\def\ii{i}
+\def\Lb{\bar{L}}
+\def\pd{\dot{+}}
+\def\md{\dot{-}}
+\def\Lh{\hat{L}}
+\def\Qt{\tilde{Q}}
+\def\St{\tilde{S}}
+\def\reg{\mathrm{regular}}
+\def\dagplane{*}
+\def\dagrad{\dagger}
+%\def\dagrad{\dagger_{\mathrm{rad.}}}
+\def\TO{{T_{\OO}}}
+\def\zb{\bar{z}}
+
+
+%Added by SN
+\def \KL{\mathrm{KL}}
+\def \id{\mathbbm{1}}
+\def \KT{\mathrm{KT}}
+\def \rk{\mathrm{rk}}
+
+%semi-infinite cohomology
+\newcommand{\Hi}[1]{\mathrm{H}^{\frac{\infty}{2}+#1}}
+\newcommand{\Li}[1]{\mathrm{\bigwedge}\,^{\frac{\infty}{2}+#1}}
+
+% Vertex algebras
+\def\D{\mathcal{D}^{ch}}
+\def\W{\mathbf{W}}
+\def\V{\mathbf{V}}
+
+%Opers
+\def \Op{\mathrm{Op}}
+\def \MOp{\mathrm{MOp}}
+
+
+\newcommand\qq{\mathbbmtt{Q}}
+
+\newcommand{\upsideDown}[1]{%
+  \reflectbox{\rotatebox[origin=c]{180}{#1}}%
+}
+
+\newcommand{\Rdec}{\upsideDown{$\mathfrak{R}$}}
+
+%Theorems etc
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+\newcommand\namedeq[2]{\phantom{\text{#2}}&&#1&&\text{#2}}
+
+%Arash
+\newcommand\arash[1]{\textcolor{red}{(arash: #1)}}
+\newcommand{\ML}[1]{{\bf [ML: #1]}} 
+\newcommand\CB[1]{\textcolor{blue}{\bf [CB: #1]}}

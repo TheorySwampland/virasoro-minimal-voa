@@ -1,0 +1,125 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{DLMM98}
+
+\bibitem[ABLR25]{ArabiArdehali:2025fad}
+A.~A. Ardehali, C.~Beem, M.~Lemos, and L.~Rastelli, \emph{{Graded Unitarity in the SCFT/VOA Correspondence}}, 7 2025.
+
+\bibitem[AL17]{AiLin2017}
+C.~Ai and X.~Lin, \emph{On the unitary structures of vertex operator superalgebras}, J. Algebra \textbf{487} (2017), 217--243.
+
+\bibitem[Ara18]{Arakawa:2018egx}
+T.~Arakawa, \emph{{Chiral algebras of class $\mathcal{S}$ and Moore-Tachikawa symplectic varieties}}, 11 2018.
+
+\bibitem[BD04]{BD04}
+A.~Beilinson and V.~Drinfeld, \emph{{Chiral Algebras}}, Colloq. Publ., vol.~51, Am. Math. Soc., 07 2004.
+
+\bibitem[Bea99]{beauville1999symplectic}
+Arnaud Beauville, \emph{Symplectic singularities}, 1999.
+
+\bibitem[BLL{\etalchar{+}}15]{Beem:2013sza}
+C.~Beem, M.~Lemos, P.~Liendo, W.~Peelaers, L.~Rastelli, and B.~C. van Rees, \emph{{Infinite Chiral Symmetry in Four Dimensions}}, Commun. Math. Phys. \textbf{336} (2015), no.~3, 1359--1433.
+
+\bibitem[BM21]{Beem:2021jnm}
+C.~Beem and C.~Meneghelli, \emph{{Geometric free field realization for the genus-two class S theory of type $\mathfrak{a}_1$}}, Phys. Rev. D \textbf{104} (2021), no.~6, 065015.
+
+\bibitem[BMR19]{Beem:2019tfp}
+C.~Beem, C.~Meneghelli, and L.~Rastelli, \emph{{Free Field Realizations from the Higgs Branch}}, JHEP \textbf{09} (2019), 058.
+
+\bibitem[BP86]{BanksPeskin1986}
+T.~Banks and M.~E. Peskin, \emph{Gauge invariance of string fields}, Nucl. Phys. B \textbf{264} (1986), 513--547.
+
+\bibitem[BPR17]{Beem:2016cbd}
+C.~Beem, W.~Peelaers, and L.~Rastelli, \emph{{Deformation quantization and superconformal symmetry in three dimensions}}, Commun. Math. Phys. \textbf{354} (2017), no.~1, 345--392.
+
+\bibitem[BR18]{Beem:2017ooy}
+C.~Beem and L.~Rastelli, \emph{{Vertex operator algebras, Higgs branches, and modular differential equations}}, JHEP \textbf{08} (2018), 114.
+
+\bibitem[BRvR15]{Beem:2014kka}
+C.~Beem, L.~Rastelli, and B.~C. van Rees, \emph{{$ \mathcal{W} $ symmetry in six dimensions}}, JHEP \textbf{05} (2015), 017.
+
+\bibitem[Cal15]{Calaque2015}
+D.~Calaque, \emph{{Lagrangian structures on mapping stacks and semi-classical TFTs}}, Stacks and Categories in Geometry, Topology, and Algebra, Contemp. Math., vol. 643, Am. Math. Soc., 2015.
+
+\bibitem[CG19]{Costello:2018fnz}
+K.~Costello and D.~Gaiotto, \emph{{Vertex Operator Algebras and 3d $ \mathcal{N} $ = 4 gauge theories}}, JHEP \textbf{05} (2019), 018.
+
+\bibitem[CJL23]{Caradot2023}
+A.~Caradot, C.~Jiang, and Z.~Lin, \emph{Differential graded vertex operator algebras and their poisson algebras}, J. Math. Phys. \textbf{64} (2023), no.~12, 121702.
+
+\bibitem[CJL24]{Caradot2024}
+\bysame, \emph{Differential graded vertex lie algebras}, J. Math. Phys. \textbf{65} (2024), no.~12, 121702.
+
+\bibitem[CKLW18]{CapriKawahigashiLongoWeiner2018}
+S.~Carpi, Y.~Kawahigashi, R.~Longo, and M.~Weiner, \emph{{From Vertex Operator Algebras to Conformal Nets and Back}}, vol. 254, Mem. Am. Math. Soc., no. 1213, Am. Math. Soc., 03 2018.
+
+\bibitem[CKM24]{CKM24}
+T.~Creutzig, S.~Kanade, and R.~McRae, \emph{{Tensor Categories for Vertex Operator Superalgebra Extensions}}, vol. 295, Mem. Am. Math. Soc., no. 1472, Am. Math. Soc., 03 2024.
+
+\bibitem[CS16]{Cordova:2015nma}
+C.~C\'{o}rdova and S.-H. Shao, \emph{{Schur Indices, BPS Particles, and Argyres-Douglas Theories}}, JHEP \textbf{01} (2016), 040.
+
+\bibitem[DGMS75]{DGMS}
+P.~Deligne, P.~Griffiths, J.~Morgan, and D.~Sullivan, \emph{Real homotopy theory of k{\"a}hler manifolds}, Invent. Math. \textbf{29} (1975), no.~3, 245--274.
+
+\bibitem[DL14]{DongLin2014}
+C.~Dong and X.~Lin, \emph{Unitary vertex operator algebras}, J. Algebra \textbf{397} (2014), 252--277.
+
+\bibitem[DLMM98]{DLMM}
+C.~Dong, H.~Li, G.~Mason, and P.~Montague, \emph{The radical of a vertex operator algebra}, Proc. of the Conf. on the Monster and Lie algebras at The Ohio State University, May 1996 (J.~Ferrar and K.~Harada, eds.), De Gruyter, 1998, pp.~17--25.
+
+\bibitem[DM04]{DongMason2004}
+C.~Dong and G.~Mason, \emph{Rational vertex operator algebras and the effective central charge}, Int. Math. Res. Not. \textbf{2004} (2004), no.~56, 2989--3008.
+
+\bibitem[ES20]{Etingof:2019guc}
+P.~Etingof and D.~Stryker, \emph{{Short Star-Products for Filtered Quantizations, I}}, SIGMA \textbf{16} (2020), 014.
+
+\bibitem[FGZ86]{FrenkelGarlandZuckerman1986}
+I.~B. Frenkel, H.~Garland, and G.~J. Zuckerman, \emph{Semi-infinite cohomology and string theory}, Proc. Natl. Acad. Sci. U.S.A. \textbf{83} (1986), no.~22, 8442--8446.
+
+\bibitem[FHL93]{FHL1993}
+I.~B. Frenkel, Y.-Z. Huang, and J.~Lepowsky, \emph{{On Axiomatic Approaches to Vertex Operator Algebras and Modules}}, vol. 104, Mem. Am. Math. Soc., no. 494, Am. Math. Soc., 1993.
+
+\bibitem[GRRY13]{Gadde:2011uv}
+A.~Gadde, L.~Rastelli, S.~S. Razamat, and W.~Yan, \emph{{Gauge Theories and Macdonald Polynomials}}, Commun. Math. Phys. \textbf{319} (2013), 147--193.
+
+\bibitem[HKLR87]{Hitchin1987}
+N.~J. Hitchin, A.~Karlhede, U.~Lindstr{\"o}m, and M.~Ro{\v c}ek, \emph{Hyperk{\"a}hler metrics and supersymmetry}, Commun. Math. Phys. \textbf{108} (1987), no.~4, 535--589.
+
+\bibitem[Jeo19]{Jeong:2019pzg}
+S.~Jeong, \emph{{SCFT/VOA correspondence via $\Omega$-deformation}}, JHEP \textbf{10} (2019), 171.
+
+\bibitem[Kap06]{Kapustin:2006hi}
+A.~Kapustin, \emph{{Holomorphic reduction of N=2 gauge theories, Wilson-'t Hooft operators, and S-duality}}, 12 2006.
+
+\bibitem[KFP22]{Kac:2020ytv}
+V.~G. Kac, P.~M. Frajria, and P.~Papi, \emph{{Invariant Hermitian forms on vertex algebras}}, Commun. Contemp. Math. \textbf{24} (2022), no.~05, 2150059.
+
+\bibitem[Kuw20]{Kuwabara2021}
+T.~Kuwabara, \emph{{Vertex Algebras Associated with Hypertoric Varieties}}, Int. Math. Res. Not. \textbf{2021} (2020), no.~18, 14316--14378.
+
+\bibitem[Li94]{Li1994}
+H.~Li, \emph{Symmetric invariant bilinear forms on vertex operator algebras}, J. Pure Appl. Algebra \textbf{96} (1994), no.~3, 279--297.
+
+\bibitem[Li04]{Li2004}
+\bysame, \emph{Vertex algebras and vertex {P}oisson algebras}, Commun. Contemp. Math. \textbf{06} (2004), no.~01, 61--110.
+
+\bibitem[Mor20]{Moriwaki2020689}
+Y.~Moriwaki, \emph{On classification of conformal vectors in vertex operator algebra and the vertex algebra automorphism group}, J. Algebra \textbf{546} (2020), 689--702.
+
+\bibitem[OY19]{Oh:2019bgz}
+J.~Oh and J.~Yagi, \emph{{Chiral algebras from $\Omega$-deformation}}, JHEP \textbf{08} (2019), 143.
+
+\bibitem[RTT22]{RaymondTanimotoTener2022}
+C.~Raymond, Y.~Tanimoto, and J.~E. Tener, \emph{{Unitary Vertex Algebras and Wightman Conformal Field Theories}}, Commun. Math. Phys. \textbf{395} (2022), no.~1, 299--330.
+
+\bibitem[Saf17]{Safronov2017}
+P.~Safronov, \emph{{Poisson reduction as a coisotropic intersection}}, High. Struct. \textbf{1} (2017), no.~1, 87--121.
+
+\end{thebibliography}

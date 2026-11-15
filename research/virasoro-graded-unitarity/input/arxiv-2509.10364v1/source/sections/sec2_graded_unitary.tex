@@ -1,0 +1,919 @@
+%!TEX Root = ../formality.tex
+
+%---------------------------------------------------------%
+\section{\label{sec:unitary}Graded-unitary vertex algebras}
+%---------------------------------------------------------%
+
+In this section, we review and refine the definition of a graded-unitary vertex algebra introduced recently in \cite{ArabiArdehali:2025fad}, and discuss the simple but relevant examples of symplectic boson and symplectic fermion VOAs. We will assume familiarity with the notion of a vertex (operator) algebra and will frequently omit the state-field correspondence $Y(-,z)$, instead writing, \emph{e.g.}, $x(z)$ rather than $Y(x,z)$. We denote the vacuum vector by $|0\rangle$, the translation operator by $\partial$, the conformal vector (when present) by $\omega$, and the modes of the stress tensor, \emph{i.e.}, the field associated to the conformal vector, by
+%%%%%%
+\begin{equation*}
+    T(z) \coloneqq Y(\omega, z) = \sum_{n \in \Z} L_n z^{-n-2}~.
+\end{equation*}
+%%%%%%
+Our conventions for mode indexing (for states other than the conformal vector) are such that
+%%%%%%
+\begin{equation*}
+    x(z) \equiv Y(x, z) = \sum_{n \in \Z} x_{n} z^{-n-1}
+\end{equation*}
+%%%%%%
+for all $x \in \CV$ (\emph{i.e.}, we use math conventions, albeit without parentheses on modes, rather than physics conventions). We \emph{do not} require (half\=/)integrality of conformal weights to be correlated with Grassmann parity.
+
+%---------------------------------------------------------------------------------------%
+\subsection{\label{subsec:mobius}M\"{o}bius vertex algebras and invariant bilinear forms}
+%---------------------------------------------------------------------------------------%
+
+Although the SCFT/VOA correspondence in four dimensions leads to graded-unitary VOAs, we will work in greater generality here. The largest class of vertex algebras we will consider relaxes the Virasoro symmetry of a VOA to an action of global conformal transformations.
+
+%%%%%%
+\begin{dfn}
+    A \defterm{M\"{o}bius vertex algebra} is a $\frac{1}{2}\Z$-graded vertex algebra $\CV = \bigoplus_{h\in \scriptstyle{\frac{1}{2}}\Z} \CV_h$ with $\dim \CV_h < \infty$ and $\CV_h = 0$ for $h \ll 0$ equipped with endomorphisms $\{L_{\pm1}, L_0\}$ satisfying
+    %%%%%%
+    \begin{equation*}
+        [L_m, L_n] = (m-n) L_{m+n}~,
+    \end{equation*}
+    %%%%%%
+    such that
+    %%%%%%
+    \begin{enumerate}
+        \item $L_m |0\rangle = 0$~,
+        \item $L_{-1} = \partial$~,
+        \item $L_0|_{\CV_h} = h ~ \id_{\CV_{h}}$~
+        \item $[L_m, Y(x, z)] = \sum_{n=0}^{m+1} \binom{m+1}{n} z^{m+1-n} Y(L_{n-1} x, z)$
+        %%%%%%
+        for every $x \in \CV$.
+    \end{enumerate}
+    %%%%%%
+    A vector $x \in \ker L_1$ is called a \defterm{quasi-primary} and a vector $y \in {\rm im}~L_{-1}$ is called a \defterm{descendant}.
+\end{dfn}
+%%%%%%
+
+VOAs are trivially examples of M\"{o}bius vertex algebras, but there are M\"{o}bius vertex algebra that are not VOAs.
+
+%%%%%%
+\begin{physrmk}
+     The (twisted-translated) algebra of Schur operators restricted to lie on half-BPS codimension-two defects in six-dimensional $(2,0)$ SCFTs are M\"{o}bius vertex algebras rather than VOAs \cite{Beem:2014kka}. Notable examples of M\"{o}bius vertex algebras that are expected to appear in this context are simple affine current algebras $L_k(\fg)$ at \emph{critical level} $k = -h^\vee$ and Drinfel'd--Sokolov reductions thereof. M\"{o}bius vertex algebras are sometimes instead called quasi-VOAs, \emph{cf.} \cite{FHL1993}.
+\end{physrmk}
+%%%%%%
+
+M\"{o}bius vertex algebras admit an appropriate notion of invariant bilinear form; this definition is due to Frenkel, Huang, and Lepowski in the context of VOAs \cite{FHL1993}, see also \cite{Li1994}.\footnote{Certain choices of convention must be made in defining invariant bilinear forms in the presence of Grassmann-odd vectors and half-integer conformal weights. These choices are naturally related to a choice of definition for the contragredient representation of such a vertex algebra, see \cite{CKM24}.}
+
+%%%%%%
+\begin{dfn}
+    Let $\CV$ be a M\"{o}bius vertex algebra. A bilinear form $(-,-)$ on $\CV$ is said to be \defterm{invariant} if
+    %%%%%%
+    \[
+        (Y(x, z) u, v) = (-1)^{|x||u|} (u, Y(e^{z L_1} (e^{\ii \pi}z^{-2})^{L_0} x, z^{-1}) v)
+    \]
+    %%%%%%
+    for all $u, v, x \in \CV$, where $|x|$, $|u|$ denote the Grassmann parity of $x$, $u$, and
+    \[
+        (L_m u, v) = (u, L_{-m} v)
+    \]
+    for all $m \in \{-1,0,1\}$.
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    The second condition implies that the pairing of vectors in $\CV_{h_1}$ and $\CV_{h_2}$ vanishes unless $h_1 = h_2$. A mild extension of \cite[Prop. 5.3.6]{FHL1993} to account for Grassmann-odd vectors and half-integral conformal weights implies that the restriction of $(-,-)$ to $\CV_h$ satisfies
+    \[
+        (x,y) = (-1)^{|x||y| + 2h} (y,x)
+    \]
+    for vectors $x$, $y$ that are homogeneous in Grassmann parity and conformal weight. If $\CV$ is a VOA, the first condition implies the second upon setting $x = \omega$.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+     A M\"{o}bius structure gives rise to a natural module structure on the restricted dual $M'$ of any grading-restricted generalized%
+     %
+     \footnote{This condition requires that the module is graded $M = \bigoplus_{h \in \C} M_h$ such that
+     %%%
+     \begin{itemize}
+         \item[1)] $\dim M_h < \infty$ for all $h \in \C$,
+         \item[2)] $M_{h+n} = 0$ for all $h \in \C$ and $n \in \Z$ sufficiently negative,
+         \item[3)] $L_0$ can be written as $L_0 = L_{0,S} + L_{0,N}$, where $L_{0,S}|_{M_h} = h~\id_{M_h}$ and $L_{0,N}$ is nilpotent.
+     \end{itemize}
+     %%%
+     The vacuum module of a M\"{o}bius vertex algebra is, by the definition, a grading-restricted generalized module.} %
+     %
+     module $M$ by the formula
+    \[
+        \langle Y(x, z) m', m\rangle = (-1)^{|x||m'|} \langle m', Y(e^{z L_1} (e^{\ii \pi} z^{-2})^{L_0} x, z^{-1}) m\rangle~,
+    \]
+    where $x \in \CV$, $m' \in M'$, $m \in M$, and $\langle-,-\rangle$ denotes the natural pairing of $M'$ and $M$. The resulting module is called the \emph{contragredient dual}. An invariant bilinear form on $\CV$ can equivalently be viewed as a $\CV$-module homomorphism $\CV \to \CV'$ given by $x \mapsto (x,-)$.
+\end{rmk}
+%%%%%%
+
+We will need a strengthened version of M\"{o}bius vertex algebras. The following definitions are due to Dong, Li, Mason, and Montague \cite{DLMM} and Dong and Mason \cite{DongMason2004}, respectively, albeit in the context of VOAs.
+
+%%%%%%
+\begin{dfn}
+    A M\"{o}bius vertex algebra is said to be \defterm{of CFT type} if the $\frac{1}{2}\Z$ grading satisfies $\CV_h = 0$ for $h < 0$ and $\CV_0 = \C |0\rangle$. It is said to be \defterm{of strong CFT type} if additionally $L_{1} \CV_1 = 0$.
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{physrmk}
+    Vertex algebras that arise from four-dimensional $\CN=2$ SCFTs via the mechanism of \cite{Beem:2013sza} are always of strong CFT type. In brief, all Schur operators other than the identity operator have $h>0$, and those with $h = 1$ come from free vector multiplets or conserved currents and are necessarily quasi-primaries as a consequence of four-dimensional Ward identities.
+\end{physrmk}
+%%%%%%
+
+%%%%%%
+\begin{rmk}\label{rmk:strongpairing}
+    Vertex algebras of strong CFT type come equipped with a unique-up-to-rescaling invariant bilinear form obtained from suitable two-point functions. Explicitly, (fixing normalization by imposing $(|0\rangle,|0\rangle)=1$) this form is given by%
+    %
+    \footnote{If $x \in \CV_{h_x}$ is a quasi-primary, then this pairing takes the simplified form
+    %%%%%%
+    \[
+        (x,y) \coloneqq \lim\limits_{z \to \infty} (e^{\ii \pi} z^2)^{h_x} \langle 0 | x(z) y(0) | 0 \rangle~,
+    \]
+    %%%%%%%
+    which is perhaps a more familiar expression from two-dimensional CFT.}
+    %
+    %%%%%%
+    \[
+        (x, y) = {\rm Res}_{z}~ z^{-1} \langle 0| Y(e^{z L_1} (e^{\ii \pi} z^{-2})^{L_0}x,z^{-1}) y_{-1}|0\rangle~,
+    \]
+    %%%%%%
+    where $\langle 0|$ is the linear functional on $\CV$ that annihilates $\CV_h$ for $h > 0$ and sends the vacuum vector $|0\rangle$ to $1$. That this defines an invariant bilinear form on $\CV$ follows from, \emph{e.g.}, \cite[Theorem 3.1]{Li1994} and that $\CV$ is of strong CFT type.
+\end{rmk}
+%%%%%%
+
+Our interest will be in M\"{o}bius vertex algebras of CFT type for which there is a \emph{nondegenerate} invariant bilinear form. We establish that such vertex algebras are necessarily of strong CFT type and simple.
+
+%%%%%%
+\begin{prop}\label{prop:strong}
+    Let $\CV$ be a M\"{o}bius vertex algebra of CFT type equipped with a nondegenerate invariant bilinear form. Then $\CV$ is of strong CFT type.
+\end{prop}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    The bilinear form $(-,-)$ is equivalently a morphism from $\CV$ to its contragredient dual $\CV'$, as $V$-modules. Nondegeneracy of this pairing implies that this is an isomorphism, so a VOA $\CV$ equipped with a nondegenerate bilinear form is necessarily self-dual. Then Proposition 3.4 and the proof of Theorem 3.1 of \cite{Li1994}, which hold in the more general context of M\"{o}bius vertex algebras if one is only interested in the vacuum module, imply that there is an isomorphism of vector spaces
+    %%%%%%
+    \begin{equation*}
+        {\rm Hom}(\CV, \CV') \simeq (\CV_0 / L_1 \CV_1)^*~.
+    \end{equation*}
+    %%%%%%
+    The right-hand side is at most one-dimensional when $\CV$ is of CFT type, whereas self-duality implies that the left-hand side is at least one-dimensional. We can thus conclude both sides are one-dimensional and hence $L_1 \CV_1 = 0$.
+\end{proof}
+%%%%%%
+
+%%%%%%
+\begin{cor}\label{cor:simple}
+    Let $\CV$ be a M\"{o}bius vertex algebra of CFT type equipped with a nondegenerate invariant bilinear form. Then $\CV$ is simple.
+\end{cor}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    By Proposition \ref{prop:strong} we have that $\CV$ is of strong CFT type, and hence any bilinear form is given by (a multiple of) the one in Remark \ref{rmk:strongpairing}. To conclude that $\CV$ is simple we note that it cannot have any nontrivial ideals as nondegeneracy implies that any $x \in \CV_h$ can be mapped to the vacuum vector: there exists $y \in \CV_h$ such that $(x, y) \neq 0$ and so we have
+    %%%%%%
+    \[
+        0 \neq (x, y) = (x, y_{-1} |0\rangle) = (-1)^{|x||y| + 2h} (y_{2h-1} x, |0\rangle)
+    \]
+    %%%%%%
+    hence $y_{2h-1} x$ is a nonzero multiple of $|0\rangle$. As $|0\rangle$ is a cyclic vector for $\CV$, the result follows.
+\end{proof}
+%%%%%%
+
+%---------------------------------------------------------------------------------%
+\subsection{\label{subsec:good_filtrations}Nondegenerate half-integral filtrations}
+%---------------------------------------------------------------------------------%
+
+The next piece of structure we will need is (a mild generalization of) the notion of a good filtration as defined by Li in \cite{Li2004}.
+
+%%%%%%
+\begin{dfn}[Def. 2.1 of \cite{ArabiArdehali:2025fad}]
+    A \defterm{half-integral filtration} of a $\Z_2$-graded vertex algebra $\CV = \CV^0 \oplus \CV^{\frac{1}{2}}$ is an increasing, exhaustive filtration
+    %%%%%%
+    \begin{equation*}
+        \dots \subseteq \CF_{-1+\alpha} \CV^\alpha \subseteq \CF_{0 +\alpha} \CV^\alpha \subseteq \CF_{1+\alpha} \CV^\alpha \subseteq \dots~, \qquad \CV^\alpha = \bigcup_{p\in\Z} \CF_{p + \alpha} \CV^\alpha~, \qquad \alpha = 0, \tfrac{1}{2}~,
+    \end{equation*}
+    %%%%%%
+    such that the vacuum vector belongs to $\CF_0 \CV^0$ and
+    %%%%%%
+    \[
+        x_n y \in \CF_{p + q + \alpha + \beta} \CV^{\alpha + \beta}~
+    \]
+    %%%%%%
+    for every $x \in \CF_{p + \alpha} \CV^\alpha$, $y \in \CF_{q + \beta} \CV^\beta$, and $n \in \Z$. A half-integral filtration is called \defterm{good} if additionally
+    %%%%%%
+    \[
+        x_n y \in \CF_{p + q + \alpha + \beta - 1} \CV^{\alpha + \beta}~,\qquad n\geqslant0~.
+    \]
+    %%%%%%
+    A \defterm{half-integer-filtered vertex algebra} is a $\mathbb{Z}_2$-graded vertex algebra equipped with a half-integral good filtration.
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    Note that $\mathcal{V}^0$ is itself a filtered vertex algebra in the sense of \cite{Li2004}. We will often simplify the notation and write the filtered components as $\CF_p \CV$ for $p \in \frac{1}{2}\Z$ with the understanding that the elements of $\CF_p \CV$ with $p \in \Z$ (resp. $p \in \frac{1}{2} + \Z$) belong to $\CV^0$ (resp. $\CV^{\scriptstyle{\frac{1}{2}}}$). We denote by $s$ the $\Z_2$ parity automorphism, so $s$ acts as the identity on $\CV^0$ and as $-1$ on $\CV^{\scriptstyle{\frac{1}{2}}}$. Obviously, $s$ preserves the filtration, $s(\CF_p \CV) = \CF_p\CV$.
+\end{rmk}
+%%%%%%
+
+The following is a simple generalization of Proposition 4.1 of \cite{Li2004}, \emph{cf.} Section 2.2 of \cite{ArabiArdehali:2025fad}.
+
+%%%%%%
+\begin{prop}\label{prop:assocgradedPVA}
+    Let $(\CV,\CF_\bullet)$ be a half-integer-filtered vertex algebra. Then the associated graded vector space
+    %%%%%%
+    \[
+        {\rm gr}_\CF \CV = \bigoplus_{p \in \scriptstyle{\frac{1}{2}}\Z} \CF_{p} \CV / \CF_{p-1} \CV
+    \]
+    %%%%%%
+    is naturally a $\frac{1}{2}\Z$-graded Poisson vertex algebra.
+\end{prop}
+%%%%%%
+
+The vertex algebras in which we will ultimately be interested come equipped with a nondegenerate bilinear form that is compatible with the half-integral filtration in the following sense.
+
+%%%%%%
+\begin{dfn}
+    Let $\CV$ be a M\"{o}bius vertex algebra equipped with a nondegenerate invariant bilinear form $(-,-)$. A (half-integral) filtration $\CF_\bullet$ of $(\CV, (-,-))$ is called \defterm{nondegenerate} if the bilinear form $(-,-)$ is nondegenerate when restricted to any filtered component.
+\end{dfn}
+%%%%%%
+
+If $\CF_\bullet$ is a nondegenerate half-integral filtration, then the filtration on the underlying vector space can be canonically refined to a grading by imposing orthogonality between different graded subspaces,
+%%%%%%
+\begin{equation*}
+    \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}}\N \\ p \in \scriptstyle{\frac{1}{2}}\Z}} \CV_{h,p}~.
+\end{equation*}
+%%%%%%
+The filtration is recovered as usual from the grading,
+%%%%%%
+\begin{equation*}
+        \CV^\alpha = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}}\N \\ p \in \Z}} \CV_{h,p + \alpha}~, \qquad \CF_{p + \alpha} \CV^\alpha = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}}\N\\ p' \leqslant p}} \CV_{h, p' + \alpha}~,
+\end{equation*}
+%%%%%%
+where $p, p' \in \Z$ and $\alpha = 0, \frac{1}{2}$. With this grading on $\CV$, we can define an order-four linear map $\sigma$ by
+%%%%%%
+\begin{equation*}
+    \sigma|_{\CV_{h,p}} = \ii^{2p}~\id_{\CV_{h,p}}~,
+\end{equation*}
+%%%%%%
+so $\sigma\circ\sigma=s$. The bilinear form $(-,-)$ restricts to a nondegenerate bilinear form on each graded component $\CV_{h,p}$. Note that the pairing $(x,y)$ vanishes unless $x, y$ both belong to the same graded component, \emph{i.e.}, $h_x = h_y$ and $p_x = p_y$, so in particular, we have
+%%%%%%
+\begin{equation*}
+        (\sigma(x), y) = (x, \sigma(y))~.
+\end{equation*}
+%%%%%%
+Moreover, it is straightforward to see that the action of M\"{o}bius transformations preserves graded subspaces,
+%%%%%%
+\[
+    L_{m} : \CV_{h,p} \to \CV_{h-m,p}~.
+\]
+%%%%%%
+
+We now prove a simple result regarding nondegenerate half-integral filtrations that establishes a shortening condition that limits how much a field can change the corresponding grading.
+
+%%%%%%
+\begin{prop}\label{prop:shortening}
+    Let $\CV$ be a M\"{o}bius vertex algebra of CFT type equipped with a nondegenerate invariant bilinear form $(-,-)$. Let $\CF_\bullet$ be a nondegenerate half-integral filtration of $(\CV, (-,-))$ and
+    %%%%%%
+    \begin{equation*}
+        \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}} \N\\ p \in \scriptstyle{\frac{1}{2}}\Z}} \CV_{h,p}~,
+    \end{equation*}
+    %%%%%%
+    the corresponding grading on the underlying vector space. Choose $x \in \CV_{h_x,p}$ and $n \in \Z$ and denote by
+    %%%%%%
+    \begin{equation*}
+        x_n = \sum_{\substack{p' \in \scriptstyle{\frac{1}{2}}\Z\\ p' \leqslant p}} x^{[p']}_n~,
+    \end{equation*}
+    %%%%%%
+    the decomposition of $x_n$ into homogeneous components with respect to the grading, \emph{i.e.},
+    %%%%%%
+    \[
+    x_n^{[p']}:\CV_{h,q}\to\CV_{h+h_x-n-1,q+p'}~.
+    \]
+    %%%%%%
+    Then the component $x^{[p']}_n$ vanishes unless $p' \equiv p \mod \Z$. Moreover, $x^{[p']}_n = 0$ if $p' < -p$, so $x_n$ can only increase or decrease degree by at most $p$.
+\end{prop}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    The first assertion follows from the fact that the OPE is compatible with the $\Z_2$ grading, with respect to which $x$ has weight $(-1)^{2p}$.
+
+    For the second assertion, choose $x \in \CV_{h_x, p}$. The invariance $(-,-)$ implies that the adjoint of the mode $x_n^{[p']}$ is 
+    %%%%%%
+    \[
+        (x_n^{[p']})^* = e^{\ii \pi h_x}\sum_{k \geqslant 0} \frac{1}{k!} (L_1^k x)_{2h_x -n - 2 - k}^{[-p']}~,
+    \]
+    %%%%%%
+    which is necessarily a finite sum. As $L_1$ preserves $\CF$-degree it follows that $L_1^k x \in \CV_{h_x-k, p}$ and hence the right-hand side vanishes if $-p' > p$ as $\CF_\bullet$ is a filtration. Nondegeneracy of $(-,-)$ implies $x_n^{[p']} = 0$ if $p' < p$, as desired.
+\end{proof}
+%%%%%%
+
+An immediate corollary is that this shortening also holds for elements in a given filtered piece.
+
+%%%%%%
+\begin{cor}
+    Let $\CV$ be a M\"{o}bius vertex algebra of CFT type equipped with a nondegenerate invariant bilinear form $(-,-)$. Let $\CF_\bullet$ be a nondegenerate half-integral filtration of $(\CV, (-,-))$ and
+    %%%%%%
+    \begin{equation*}
+        \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}} \N\\ p \in \scriptstyle{\frac{1}{2}}\Z}} \CV_{h,p}~,
+    \end{equation*}
+    %%%%%%
+    the corresponding grading on the underlying vector space. Choose $x \in \CF_p\CV_{h_x}$ and $n \in \Z$ and denote by
+    %%%%%%
+    \begin{equation*}
+        x_n = \sum_{\substack{p' \in \scriptstyle{\frac{1}{2}}\Z\\ p' \leqslant p}} x^{[p']}_n~,
+    \end{equation*}
+    %%%%%%
+    the decomposition of $x_n$ into homogeneous components with respect to the grading. Then the component $x^{[p']}_n$ vanishes unless $p' \equiv p \mod \Z$. Moreover, $x^{[p']}_n = 0$ if $p' < -p$, \emph{i.e.}, $x_n$ can only increase or decrease the degree by at most $p$.
+\end{cor}
+%%%%%%
+
+Another corollary of this shortening condition is that the filtration must be truncated.
+
+%%%%%%
+\begin{cor}
+    Let $\CV$ be a M\"{o}bius vertex algebra of CFT type equipped with a nondegenerate invariant bilinear form $(-,-)$ and let $\CF_\bullet$ be a nondegenerate half-integral filtration of $(\CV, (-,-))$. Then the graded components satisfy
+    \[
+        \CV_{h,p} = 0~, \qquad p < 0~.
+    \]
+    In particular, $\CF_\bullet$ is necessarily truncated, \emph{i.e.}, $\CF_p \CV = 0$ for $p < 0$.
+\end{cor}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    Proposition \ref{prop:shortening} implies that the field corresponding to any vector $x \in \CV_{h,p}$ for $p < 0$ must vanish. This is because $x^{[p']}_n = 0$ for all $p' \geqslant 0 (> p)$ as $\CF_\bullet$ is a filtration, whereas Proposition \ref{prop:shortening} implies that it must also vanish for all $p' \leqslant 0 (< -p)$. It follows that $x_n = 0$ for every $n$ and hence $x = x_{-1} |0\rangle = 0$.
+\end{proof}
+%%%%%%
+
+%%%%%%
+\begin{physrmk}
+    This shortening condition is a vertex-algebraic cousin of the shortening condition on star products that arise in the context of three-dimensional $\CN=4$ superconformal field theories \cite{Beem:2016cbd, Etingof:2019guc}. Physically, as in the star-product case, this result captures the fact that the extra grading associated with the filtration is interpreted to be an ${\rm SU}(2)_R$ charge, and the twisted translates of Schur operators with charge $R$ are sums of operators with charges ranging from $-R$ to $R$. The truncation condition realizes the four-dimensional fact that Schur operators necessarily have $R \geqslant 0$.
+\end{physrmk}
+%%%%%%
+
+%----------------------------------------------------------------------------------%
+\subsection{\label{subsec:quaternionic}Quaternionic structures and graded unitarity}
+%----------------------------------------------------------------------------------%
+
+Recall that if $x,y$ are states in a M\"{o}bius vertex algebra with conformal weight $h$, the pairing $(x,y)$ satisfies
+%%%%%%
+\begin{equation*}
+    (x, y) = (-1)^{|x||y| + 2h} (y,x)~.
+\end{equation*}
+%%%%%%
+In defining notions of unitarity one expects a Hermitian form, which necessitates introducing additional structure with which to modify the bilinear form. Due to the physical similarity between graded-unitary VOAs and Hermitian short star-products coming from the deformation quantization of hyperk\"{a}hler cones---the former \cite{Beem:2013sza, ArabiArdehali:2025fad} being a four-dimensional analogue of the latter \cite{Beem:2016cbd}---we adopt similar nomenclature and notation to \cite{Etingof:2019guc}.
+
+%%%%%%
+\begin{dfn}
+    A \defterm{conjugation} of a vertex algebra $\CV$ is an anti-linear vector space isomorphism $\rho: \CV \to \CV$ that commutes with the translation operator
+    %%%%%%
+    \[
+        \rho \circ \partial = \partial \circ \rho~,
+    \]
+    %%%%%%
+    preserves the vacuum vector
+    %%%%%%
+    \[
+        \rho(|0\rangle) = |0\rangle~,
+    \]
+    %%%%%%
+    and satisfies
+    %%%%%%
+    \[
+        \rho(x_n y) = (-1)^{|x||y|} \rho(x)_n \rho(y)
+    \]
+    %%%%%%
+    for every homogeneous $x, y \in \CV$ and $n \in \Z$. In the M\"{o}bius case, $\rho$ is required to commute with $L_{\pm1,0}$
+    %%%%%%
+    \[
+        L_m \circ \rho = \rho \circ L_m~, \quad m \in \{-1,0,1\}~.
+    \]
+    %%%%%%
+    In the VOA case, $\rho$ is required to preserve the conformal vector,
+    %%%%%%
+    \[
+        \rho(\omega) = \omega~.
+    \]
+    %%%%%%
+    If $\CF_\bullet$ is a half-integral filtration on $\CV$, we require that $\rho$ preserves each filtered component
+    %%%%%%
+    \[
+        \rho(\CF_p \CV) \subseteq \CF_p \CV~.
+    \]
+    %%%%%%
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    If $\CV$ is a M\"{o}bius vertex algebra of CFT type, it follows that $\rho(|0\rangle)$ is a non-zero multiple of $|0\rangle$ and hence $\rho$ preserves the vacuum vector automatically as $|0\rangle_{-1} = \id_\CV$. When $\CV$ is a VOA of CFT type, it suffices to require that a conjugation satisfies
+    %%%%%%
+    \[
+        \rho(x_n y) = (-1)^{|x||y|} \rho(x)_n \rho(y)~,
+    \]
+    %%%%%%
+    and preserves the conformal vector. Indeed, as $\partial = L_{-1}$, these conditions imply that $\rho$ commutes with $\partial$ and, moreover, ensures that it preserves conformal weight spaces. Finally, the filtration-preserving property of $\rho$, along with the definition of half-integral filtration, implies that $\rho$ commutes with $s$.
+\end{rmk}
+%%%%%%
+
+The following is a straightforward application of the skew-symmetry property of a vertex algebra and the definition of a conjugation.
+
+%%%%%%
+\begin{lem}
+    Let $\CV$ be a M\"{o}bius vertex algebra equipped with a (nondegenerate) invariant bilinear form $(-,-)$ and let $\rho$ be a conjugation of $\CV$. Then
+    %%%%%%
+    \[
+        (\rho(x), \rho(y)) = \overline{(y,x)}~.
+    \]
+    %%%%%%
+\end{lem}
+%%%%%%
+
+With this lemma in mind, we make the following definition.
+
+%%%%%%
+\begin{dfn}
+    Let $\CV$ be a M\"{o}bius vertex algebra equipped with a nondegenerate invariant bilinear form $(-,-)$ and let $\CF_\bullet$ be a nondegenerate half-integral filtration of $(\CV, (-,-))$. A \defterm{quaternionic structure} on $(\CV, (-,-), \CF_\bullet)$ is a conjugation $\rho$ further satisfying
+    %%%%%%
+    \[
+        \rho \circ \rho = s ~, \qquad \rho \circ \sigma = \sigma^{-1} \circ \rho~.
+    \]
+    %%%%%%
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    By the filtration-preserving property of $\rho$, the condition $\rho\circ\rho=s$ implies that $\rho$ preserves graded subspaces $\CV_{h,p}$. It follows that $\rho\circ\sigma=\sigma^{-1}\circ\rho$ automatically.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{cor}\label{cor:Hermitianform}
+    Let $\CV$ be a M\"{o}bius vertex algebra equipped with a nondegenerate invariant bilinear form $(-,-)$, $\CF_\bullet$ a nondegenerate half-integral filtration of $(\CV, (-,-))$, and $\rho$ a quaternionic structure on $(\CV, (-,-), \CF_\bullet)$. The sesquilinear form defined by
+    %%%%%%
+    \[
+        \langle x | y \rangle \coloneqq ((\sigma \circ \rho)(x), y)~,
+    \]
+    %%%%%%
+    is Hermitian,
+    %%%%%%
+    \[
+        \langle x | y \rangle = \overline{\langle y|x\rangle}~.
+    \]
+    %%%%%%
+\end{cor}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    Note that we use the convention from physics that a sesquilinear form is linear in the second argument and anti-linear in the first.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    We compute:
+    %%%%%%
+    \[
+    \begin{aligned}
+        \langle x | y \rangle & = ((\sigma \circ \rho)(x), y) = (\rho(x), \sigma(y)) = \overline{((\rho^{-1}\circ \sigma)(y), x)}\\
+        & = \overline{((\sigma \circ \rho)(y),x)} = \overline{\langle y | x \rangle} ~.
+    \end{aligned}
+    \]
+    %%%%%%
+\end{proof}
+%%%%%%
+
+We are now in a position to define graded-unitary vertex algebras (\emph{cf.} Def. 2.2 of \cite{ArabiArdehali:2025fad}), as well as a slightly weakened version thereof.
+
+%%%%%%
+\begin{dfn}[]
+    A \defterm{weak graded-unitary vertex algebra} is a quadruple ($\CV$, $(-,-)$, $\mathfrak{R}_\bullet$, $\rho$), where
+    %%%%%%
+    \begin{enumerate}
+        \item[(i)] $\CV = \bigoplus_{h, \alpha} \CV^\alpha_{h}$ is a M\"{o}bius vertex algebra with additional $\Z_2$ grading and associated $\Z_2$ parity operation $s$,
+        \item[(ii)] $(-,-)$ is a nondegenerate invariant bilinear form on $\CV$,
+        \item[(iii)] $\mathfrak{R}_\bullet$ is a nondegenerate half-integral filtration of $(\CV, (-,-))$ with respect to $s$,
+        \item[(iv)] and $\rho$ is a quaternionic structure on $(\CV, (-,-), \mathfrak{R}_\bullet)$,
+    \end{enumerate}
+    %%%%%%
+    such that the Hermitian form defined in Corollary \ref{cor:Hermitianform} is positive-definite. We say that this quadruple is a \defterm{graded-unitary vertex algebra} if, in addition, $\mathfrak{R}_\bullet$ is good.
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    Following \cite{ArabiArdehali:2025fad}, for a weak graded-unitary vertex algebras we denote the nondegenerate half-integral filtration by $\mathfrak{R}_\bullet$ and refer to it as the $\mathfrak{R}$-filtration due to its four-dimensional origin of the filtration in the SCFT/VOA correspondence. When refining to a grading, we use $R$ rather than $p$.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{physrmk}
+    Corollary \ref{cor:simple} implies that a weak graded-unitary vertex algebra of CFT type is necessarily simple. In particular, all VOAs appearing in the SCFT/VOA correspondence are simple. This is a result that is well known to experts, but we do not believe an explicit proof has appeared in the literature.
+\end{physrmk}
+%%%%%%
+
+An immediate consequence of weak graded unitarity is an analogue of the spin-statistics relation, which relates the Grassmann parity to spin (half-integrality of conformal weight) and $\mathfrak{R}$-parity.
+
+%%%%%%
+\begin{prop}[Graded-Unitary Spin-Statistics]\label{prop:spinstatistics}
+    Let $(\CV$, $(-,-)$, $\mathfrak{R}_\bullet$, $\rho)$ be a weak graded-unitary vertex algebra. Then the Grassmann parity of any nonzero element $x \in \CV_{h, R}$ satisfies
+    %%%%%%
+    \[
+        (-1)^{|x|} = (-1)^{2(h+R)}~.
+    \]
+    %%%%%%
+\end{prop}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    Choose $x \in \CV_{h, R}$ nonzero. We compute:
+    %%%%%%
+    \[
+    \begin{aligned}
+        \langle \rho(x) | \rho(x) \rangle & = \ii^{2R} (\rho^2(x), \rho(x))\\
+        & = \ii^{2R} (-1)^{2R} (x, \rho(x))\\
+        & = \ii^{2R} (-1)^{2R} (-1)^{|x||x| + 2h} (\rho(x), x)\\
+        & = (-1)^{2R + |x| + 2h} \langle x | x \rangle~.
+    \end{aligned}
+    \]
+    %%%%%%
+    As $\langle - | - \rangle$ is positive-definite, both $\langle \rho(x) | \rho(x) \rangle$ and $\langle x | x\rangle$ are positive and hence
+    %%%%%%
+    \[
+        1 = (-1)^{2R + |x| + 2h}~,
+    \]
+    %%%%%%
+    as desired.
+\end{proof}
+%%%%%%
+
+
+%%%%%%
+\begin{rmk}
+    The vector space underlying a weak graded-unitary vertex algebra is naturally a $\frac12\N\times\frac12\N$-graded complex Hilbert space,
+    %%%%%%
+    \[
+        \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}} \N\\ R \in \scriptstyle{\frac{1}{2}}\N}} \CV_{h, R}~,
+    \]
+    %%%%%%
+    with finite-dimensional graded components such that the inner product $\langle x | y \rangle$ of two homogeneous elements vanishes if $(h_x, R_x) \neq (h_y, R_y)$. We note that for a quasi-primary $x \in \CV$ of conformal weight $h_x$, the adjoint of $x_n$ with respect to $\langle-|-\rangle$ is given by
+    %%%%%%
+    \[
+		(x_n)^\dagger = e^{\ii \pi h_x} \sigma^{-1} \circ \rho \circ x_{2 h_x - 2 - n} \circ \rho^{-1} \circ \sigma~.
+    \]
+    %%%%%%
+    This can be seen by the following computation:
+    %%%%%%
+    \[
+    \begin{aligned}
+        \langle x(z) u | v\rangle & = ((\sigma \circ \rho)(x(z) u), v) = (\rho(x)(z) \rho (u), \sigma (v))\\
+        & = (e^{\ii \pi} z^{-2})^{h_x} (\rho(u), \rho(x)(z^{-1}) \sigma(v))\\
+        & = (e^{\ii \pi} z^{-2})^{h_x} \langle u | (\sigma^{-1} \circ \rho) \circ x(z^{-1}) \circ (\rho^{-1} \circ \sigma) v\rangle~.
+    \end{aligned}
+    \]
+    %%%%%%
+    where $u, v$ are arbitrary vectors in $\CV$. The map
+    %%%%%%
+    \[
+        x(z) \to (e^{\ii \pi} z^{-2})^{h_x}(\sigma^{-1} \circ \rho) \circ x(z^{-1}) \circ (\rho^{-1} \circ \sigma)
+    \]
+    %%%%%%
+    captures the physical Hermitian conjugation in radial quantization.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{rmk}\label{rmk:Zgrading}
+    Many weak graded-unitary vertex algebras of interest come equipped with an internal $\Z$ grading by fermion number that refines Grassmann parity. The vector space underlying such a weak graded-unitary vertex algebra is then a $\frac12\N\times\frac12\N\times\Z$-graded complex Hilbert space,
+    %%%%%%
+    \[
+        \CV = \bigoplus_{\substack{h \in \scriptstyle{\frac{1}{2}} \N\\ R \in \scriptstyle{\frac{1}{2}}\N\\ d\in \Z}} \CV_{h, R, d}~,
+    \]
+    %%%%%%
+    with the pairing $\langle x | y\rangle$ vanishing unless $(h_x, R_x, d_x) = (h_y, R_y, -d_y)$. In situations arising from physics, there may be other constraints that should be imposed on the internal $\Z$ grading, see \emph{e.g.} Definition \ref{dfn:HLOps}.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{physrmk}\label{physrmk:Zgrading}
+    In the context of vertex algebras coming from the SCFT/VOA correspondence, the $\Z$ grading refining Grassmann parity can also be identified with (twice) the ${\rm U}(1)_r$ charge $d = 2r$. In light of Graded-Unitary Spin-Statistics we see that the $\Z_2$ parity operator can then be expressed in terms of $d$ and $h$ according to $s|_{\CV_{h,d}} = (-1)^{2h+d} \id_{\CV_{h,d}}$, mirroring the fact that $R \equiv h + r \mod \Z$ for Schur operators, \emph{cf.} Section 2.2 of \cite{ArabiArdehali:2025fad}. An additional constraint comes from a BPS bound of the four-dimensional SCFT, which requires that $R + |r| \leqslant h$.
+\end{physrmk}
+%%%%%%
+
+%---------------------------------------%
+\subsection{\label{sec:examples}Examples}
+%---------------------------------------%
+
+In this subsection we present several important examples, starting with the observation that a unitary structure on a M\"{o}bius vertex algebra, as defined by, \emph{e.g.}, \cite{Kac:2020ytv} (see also \cite{DongLin2014, AiLin2017, CapriKawahigashiLongoWeiner2018, RaymondTanimotoTener2022} for related work) gives rise to a weak graded-unitary structure. We then present two examples of genuinely graded-unitary VOAs that arise from free four-dimensional $\CN=2$ SCFTs, \emph{cf.} Section 2.4 of \cite{ArabiArdehali:2025fad}: the symplectic boson VOA, coming from the theory of a free hypermultiplet in four dimensions, and the symplectic fermion VOA, coming from the theory of a free vector multiplet in four dimensions. As we will see in Section \ref{sec:Kahler}, the graded-unitary structure on the symplectic fermion VOA allows us to define a (weak) graded-unitary structure on the DG vertex algebra underlying the relative semi-infinite cohomology of a (weak) graded-unitary vertex algebra when the affine currents satisfy relatively mild and physically-motivated conditions.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\label{sec:ex0}Example 0: unitary M\"{o}bius vertex algebras}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+A unitary structure, as defined by \cite{Kac:2020ytv} in the case of VOAs and adapted to the M\"{o}bius case in line with \cite{CapriKawahigashiLongoWeiner2018, RaymondTanimotoTener2022}, starts with a suitably defined invariant bilinear form with respect to an anti-linear automorphism $\phi$.
+
+%%%%%%
+\begin{dfn}[Def. 4.1 of \cite{Kac:2020ytv}]
+    Let $\CV$ be a M\"{o}bius vertex algebra. An \defterm{anti-linear automorphism} of $\CV$ is an anti-linear map $\phi: \CV \to \CV$ such that
+    %%%%%%%
+    \begin{itemize}
+        \item[(i)] $\phi(x_n y) = \phi(x)_n \phi(y)$ for all $x, y \in \CV$ and $n \in \Z$,
+        \item[(ii)] $\phi \circ L_m = L_m \circ \phi$ for all $m \in \{-1, 0, 1\}$.
+    \end{itemize}
+    %%%%%%
+    Let $\phi:\CV \to \CV$ be an anti-linear involution, \emph{i.e.} an anti-linear automorphism with $\phi^2 = \id_\CV$. A Hermitian form $\langle-,-\rangle$ on $\CV$ is called $\phi$-\defterm{invariant} if
+    %%%%%%
+    \[
+        \langle u, Y(x, z) v \rangle = \langle e^{-\scriptstyle{\frac{\ii \pi |x|}{2}}}Y( e^{z L_1} (e^{-\ii \pi}z^{-2})^{L_0} \phi(x), z^{-1}), v\rangle
+    \]
+    %%%%%%
+    for all $u, v, x \in \CV$.
+\end{dfn}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    It is important to note that the bilinear form $(-,-)$ defined by
+    %%%%%%
+    \[
+        (u, v) \coloneqq \begin{cases}
+            \langle \phi(u), v \rangle & |u| = 0\\
+            -\ii ~ \langle \phi(u), v \rangle & |u| = 1
+        \end{cases} \qquad \Longleftrightarrow \qquad \langle u, v\rangle = \begin{cases}
+            (\phi(u), v) & |u| = 0\\
+            \ii ~ (\phi(u), v) & |u| = 1
+        \end{cases}
+    \]
+    %%%%%%
+    is invariant in the sense of Section \ref{subsec:mobius}. That the factor of $e^{-\scriptstyle{\frac{\ii \pi |x|}{2}}}$ in the definition of $\phi$-invariance becomes the factor of $(-1)^{|x||u|}$ in the ordinary definition of invariance is related to the translation between various definitions of the contragredient action (see, \emph{e.g.}, Remark 3.5 of \cite{CKM24} for a brief discussion of this translation).
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{dfn}[Def. 4.8 of \cite{Kac:2020ytv}]
+    A \defterm{unitary M\"{o}bius vertex algebra} is a triple $(\CV, \phi, \langle -, -\rangle)$, where
+    \begin{itemize}
+        \item[(i)] $\CV$ is a M\"{o}bius vertex algebra $\CV$,
+        \item[(ii)] $\phi$ is an anti-linear involution of $\CV$,
+        \item[(iii)] and $\langle -,- \rangle$ is a $\phi$-invariant Hermitian form on $\CV$,
+    \end{itemize}
+    such that $\langle -, - \rangle$ is positive-definite.
+\end{dfn}
+%%%%%%
+
+Such a M\"{o}bius vertex algebra can be given the structure of a weak graded-unitary vertex algebra. As stated above, there is a natural nondegenerate invariant bilinear form $(-,-)$ arising from the Hermitian form in the unitary structure, and we take this to be the nondegenerate invariant bilinear form underlying the weak graded-unitary structure. We take the $\Z_2$ grading to be trivial, \emph{i.e.} $\CV^0 = \CV$ and $\CV^{\scriptstyle{\frac{1}{2}}} = 0$, and similarly for the half-integral filtration
+%%%%%%
+\[
+    \mathfrak{R}_R \CV = \begin{cases}
+        0 & R < 0 ~ \text{ or } ~ R \equiv \tfrac{1}{2} \mod \Z~,\\
+        \CV & R \in \N~,
+    \end{cases}
+\]
+%%%%%%
+which is certainly not a good (half-integral) filtration but is nonetheless nondegenerate. Refining this filtration to a grading leaves $\CV$ concentrated entirely in $\mathfrak{R}$-degree $0$, and $\sigma$ is simply the identity map.
+
+We are thus left with defining a quaternionic structure and checking that the bilinear form $\langle - | - \rangle$ as defined in Corollary \ref{cor:Hermitianform} is positive-definite. To do this, we note that we can turn an anti-linear automorphism into a conjugation by composing with a square-root of the Grassmann parity operator, so the natural candidate for the quaternionic structure is
+%%%%%%
+\[
+    \rho(x) \coloneqq \begin{cases}
+        \phi(x) & |x| = 0~,\\
+        \ii~\phi(x) & |x| = 1~.
+    \end{cases}
+\]
+%%%%%%
+That this conjugation defines a quaternionic structure is immediate from the fact that both $s$ and $\sigma$ are trivial. Finally, positive definiteness of the Hermitian form $\langle -|- \rangle$ follows from the positive definiteness of the Hermitian form $\langle - , -\rangle$ as they are in fact identical,
+%%%%%
+\[
+    \langle u | v \rangle \coloneqq ((\sigma\circ \rho)(u), v) = (\rho(u), v) = \begin{cases}
+        (\phi(u), v) & |u| = 0\\
+        \ii~(\phi(u), v) & |u| = 1
+    \end{cases} \bigg\} = \langle u, v \rangle~.
+\]
+%%%%%
+
+In light of Proposition \ref{prop:spinstatistics}, we recover the fact that unitary M\"{o}bius vertex algebras obey the usual spin-statistics relation.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\label{sec:ex1}Example 1: symplectic bosons}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We now consider an example of a genuinely graded-unitary vertex algebra: the symplectic boson VOA. Choose a symplectic vector space $V$ over $\C$. Let $\{e_a\}$ be a basis of $V$ and let $\Omega(-,-)$ denote the symplectic form on $V$; we set $\Omega_{ab} = \Omega(e_a, e_b)$ and denote the inverse of this matrix by $\Omega^{ab}$
+%%%%%%
+\[
+    \Omega_{ab} \Omega^{bc} = \delta^c_a~.
+\]
+%%%%%%
+In most cases of interest, the underlying vector space is a pseudoreal representation $R$ of a given compact Lie group $G_c$.
+
+The symplectic boson VOA ${\rm Sb}[V]$ associated to $V$ is freely generated by $\dim V$ Grassmann-even fields $q^a(z)$ whose OPEs are given by
+%%%%%%
+\[
+    q^a(z) q^b(w) = \frac{\Omega^{ab}}{z-w} + :\! q^a(z) q^b(w)\!:~.
+\]
+%%%%%%
+The mode expansion for these generating fields is given by
+%%%%%%
+\[
+    q^a(z) = \sum_{n \in \Z} q^a_{n}~z^{-n-1}~,
+\]
+%%%%%%
+for which the above OPEs translate to the following Lie bracket,
+%%%%%%
+\[
+    [q^a_{n}, q^b_{m}] = \Omega^{ab} \delta_{n+m+1,0}~.
+\]
+%%%%%%
+We equip ${\rm Sb}[V]$ with the following stress tensor/Virasoro field:
+%%%%%%
+\[
+    T(z) = \tfrac{1}{2} \Omega_{ab} :\! q^b \partial q^a\!:(z)~.
+\]
+%%%%%%
+This stress tensor assigns $q^a$ conformal weight $\frac{1}{2}$, and hence ${\rm Sb}[V]$ is a VOA of strong CFT type. In this case, the additional $\Z$ grading coming from four-dimensional ${\rm U}(1)_r$ symmetry is trivial, so the $\Z_2$ grading in the definition of graded unitarity is identified with the half-integrality of conformal weights.
+
+We now equip ${\rm Sb}[V]$ with a suitable good filtration $\mathfrak{R}_\bullet$. As this comes from a free SCFT, it is actually straightforward to define the corresponding $\mathfrak{R}$-grading directly. The physically-motivated grading arises from assigning the generators $q^a$ $R=\frac{1}{2}$, corresponding to the fact that the corresponding physical fields have $R$-charge $\frac{1}{2}$. We thus grade the vector space underlying ${\rm Sb}[V]$ according to
+%%%%%%
+\begin{equation}\label{eq:Sbgrading}
+    {\rm Sb}[V]_{\scriptstyle{\frac{\ell}{2}}} \coloneqq
+    \begin{cases}
+        {\rm span}\bigg\{q^{a_1}_{-n_1 - 1} \dots q^{a_\ell}_{-n_\ell - 1}|0\rangle \bigg\} & \ell \geqslant 0\\
+        0 & \ell < 0
+    \end{cases}~,
+\end{equation}
+%%%%%%
+and the induced $\mathfrak{R}$-filtration is given by
+%%%%%%
+\[
+    \mathfrak{R}_{p + \alpha} {\rm Sb}[V] \coloneqq \bigoplus_{\substack{p' \in \Z \\ p' \leqslant p}} {\rm Sb}[V]_{p'+\alpha}~, \qquad p\in \Z~, \qquad \alpha = 0, \tfrac{1}{2}~,
+\]
+%%%%%%
+\emph{cf.} Eq. (3.41) of \cite{Beem:2019tfp}. The action of $s$ is determined by Eq. \eqref{eq:Sbgrading}: it acts as $(-1)^{2R}$ on ${\rm Sb}[V]_R$, which is the same as $(-1)^{2h}$.
+
+Following the physical realization of the conjugation $\rho$ described in \cite{ArabiArdehali:2025fad}, we are led to the following action on the generators,
+%%%%%%
+\begin{equation}\label{eq:Sbconjugation}
+    \rho(q^a) = -\Omega_{ab} q^b~,
+\end{equation}
+%%%%%%
+which generalizes to an action on standard basis elements as follows,
+%%%%%%
+\[
+    \rho\bigg(q^{a_1}_{-n_1 - 1} \dots q^{a_\ell}_{-n_\ell - 1}|0\rangle\bigg) = (-1)^\ell \Omega_{a_1 b_1} \dots \Omega_{a_\ell b_\ell} q^{b_1}_{-n_1 - 1} \dots q^{b_\ell}_{-n_\ell - 1}|0\rangle~,
+\]
+%%%%%%
+extended to all of ${\rm Sb}[V]$ by anti-linearity. It is clear that $\rho$ preserves $\mathfrak{R}$-degree and commutes with $s$. That it satisfies
+%%%%%%
+\[
+    \rho (x_n y) = \rho(x)_n \rho(y)~,
+\]
+%%%%%%
+for any $x, y \in {\rm Sb}[V]$, is equally immediate.
+
+%%%%%%
+\begin{prop}\label{prop:Sbgradedunitarity}
+    The filtration $\mathfrak{R}_\bullet$ is a nondegenerate half-integral good filtration and $\rho$ defines a quaternionic structure. Moreover, the pairing $\langle x|x\rangle = ((\sigma \circ \rho)(x), x)$ is positive-definite, hence this data equips ${\rm Sb}[V]$ with the structure of a graded-unitary VOA.
+\end{prop}
+%%%%%%
+
+%%%%%%
+\begin{proof}
+    The goodness of the filtration is straightforward. Nondegeneracy of $(-,-)$ follows by noting that $(\rho(x), x)$ is nonzero for every $x$, which follows from a direct computation. We note that for any $x \in {\rm Sb}[V]_R$, the pairing $(\rho(x), x)$ is $(-\ii)^{2R}$ times a positive real number.
+	
+    The grading on ${\rm Sb}[V]$ that comes from refining $\mathfrak{R}_\bullet$ by Gram--Schmidt is precisely the grading given in the first instance in Eq. \eqref{eq:Sbgrading}. In particular, we find that $\sigma$ acts as multiplication by $\ii^{2R}$ on ${\rm Sb}[V]_R$, so $\rho$ indeed defines a quaternionic structure on ${\rm Sb}[V]$. Finally, the action of $\sigma$ precisely removes the factor of $(-\ii)^{2R}$ in the pairing $(\rho(x), x)$ and hence the Hermitian form $\langle - | - \rangle$ is positive-definite.
+\end{proof}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    We note that the adjoint operation on the mode $q^a_{-n-1}$ takes the form
+    %%%%%%
+    \[
+        (q^a_{-n-1})^\dagger =
+        \begin{cases}
+            \Omega_{ab} q^b_{n} & n \geqslant 0\\
+            -\Omega_{ab} q^b_{n} & n < 0
+	\end{cases}~.
+    \]
+    In particular, viewing $q^a_{-n-1}$ with $n \geqslant 0$ as a creation operator, this simply exchanges creation and annihilation operators.
+\end{rmk}
+%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\label{sec:ex2}Example 2: symplectic fermion VOA}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We next consider the symplectic fermion VOA, certain instances of which arises in the SCFT/VOA correspondence from free vector multiplets. Let $V$ again be a symplectic vector space; we will use the same notation as in the previous example. The symplectic fermion VOA ${\rm Sf}[V]$ is freely generated by $\dim V$ Grassmann-odd fields $\eta^a(z)$ with OPEs given by
+%%%%%%
+\[
+    \eta^a(z) \eta^b(w) = \frac{\Omega^{ab}}{(z-w)^2} + :\!\eta^a(z) \eta^b(w)\!:~.
+\]
+%%%%%%
+The mode expansion for these generating fields is expressed as
+%%%%%%
+\[
+    \eta^a(z) = \sum_{n \in \Z} \eta^a_{n}~z^{-n-1}~,
+\]
+%%%%%%
+from which the above OPEs translate to the following Lie algebra of modes%
+%
+\footnote{We use the notation that the bracket $[x,y]$ corresponds to the graded commutator; it is a commutator if at least one of $x$ or $y$ is bosonic and an anticommutator otherwise.}%
+%
+%%%%%%
+\[
+    [\eta^a_n, \eta^b_m] = n \Omega^{ab} \delta_{n+m,0}~.
+\]
+%%%%%%
+${\rm Sf}[V]$ can be equipped with the stress tensor/Virasoro field
+%%%%%%
+\[
+    T(z) = \tfrac{1}{2}\Omega_{ab} :\! \eta^b \eta^a\!:(z)
+\]
+%%%%%%
+making it a VOA of strong CFT type.
+
+The graded-unitary structure for this case can be treated quite similarly to the one for ${\rm Sb}[V]$ so we will be brief. As for symplectic bosons, the physical $\mathfrak{R}$-filtration is induced by placing the generators $\eta^a$ in $\mathfrak{R}$-degree $\frac{1}{2}$, corresponding to the $R$-charge assignments of the relevant gaugino operators in four dimensions. The underlying vector space in this case can again be graded from the get-go,
+%%%%%%
+\begin{equation}\label{eq:Sfgrading}
+    {\rm Sf}[V]_{\scriptstyle{\frac{\ell}{2}}} \coloneqq
+    \begin{cases}
+        {\rm span}\bigg\{\eta^{a_1}_{-n_1-1} \dots \eta^{a_\ell}_{-n_\ell-1}|0\rangle \bigg\}~,&\quad \ell \geqslant 0\\
+	0~, & \quad \ell < 0
+    \end{cases}~.
+\end{equation}
+%%%%%%
+and the induced $\mathfrak{R}$-filtration is given by
+%%%%%%
+\begin{equation*}
+    \mathfrak{R}_{p + \alpha} {\rm Sf}[V] \coloneqq \bigoplus_{\substack{p' \in \Z \\ p' \leqslant p}} {\rm Sf}[V]_{p'+\alpha}~, \qquad p\in \Z~, \quad \alpha \in\{0, \tfrac{1}{2}\}~.
+\end{equation*}
+%%%%%%
+The physical conjugation acts on the generating fields as
+%%%%%%
+\begin{equation}\label{eq:Sfconjugation}
+    \rho(\eta^a) = -\ii~\Omega_{ab}\eta^{a}~,
+\end{equation}
+%%%%%%
+and the action of $\sigma$ and $s$ is determined by Eq. \eqref{eq:Sfgrading}: $\sigma$ (resp. $s$) acts as $\ii^{2R}$ (resp. $(-1)^{2R}$) on ${\rm Sf}[V]_R$. By an analysis that proceeds along essentially the same lines as for symplectic bosons, we find the following.
+
+%%%%%%
+\begin{prop}\label{prop:Sfgradedunitarity}
+    This data equips ${\rm Sf}[V]$ with the structure of a graded-unitary VOA.
+\end{prop}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    The adjoint of $\eta^a_{-n-1}$ takes the form
+    \[
+        (\eta^{a}_{-n-1})^\dagger =
+        \begin{cases}
+            \Omega_{ab} \eta^{b}_{n+1}& n \geqslant 0\\
+            -\Omega_{ab} \eta^{b}_{n+1}& n < 0
+	\end{cases}~.
+    \]
+    Note that $\eta^{a}_0$ acts as zero on the entire vacuum module.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{rmk}
+    For a general choice of $V$ there is no natural, nontrivial internal $\Z$ grading on ${\rm Sf}[V]$ that refines the $\mathbb{Z}_2$ Grassmann parity. In the cases of interest, the vector space $V$ takes the form $\C^2 \otimes \fg$ where $\fg = \fg_c \otimes_\R \C$ is the complexification of the Lie algebra $\fg_c = {\rm Lie}(G_c)$ of a compact Lie group $G_c$; the symplectic form is simply the tensor product of the standard symplectic form on $\C^2$ and a preferred symmetric nondegenerate invariant bilinear form on $\fg$, \emph{e.g.} the Killing form when $\fg$ is semisimple. In this special case, the vector space can be split as $\C^2 \otimes \fg = \fg_+ \oplus \fg_-$ where $\fg_\pm$ are given internal weights $d = \pm 1$, corresponding to the ${\rm U}(1)_r$ charges $\pm \frac{1}{2}$ of the corresponding gaugino operators in four dimensions.
+
+    More generally, one may take $V = \C^2 \otimes U = U_+ \oplus U_-$ where $U$ is the complexification of a real inner product space, with symplectic form determined by the standard symplectic form on $\C^2$ and the metric on $U$. If $\{T_A\}_{A=1}^{\dim U}$ is a basis for $U$ then we denote the generating fields as $\eta^{\alpha, A}$, where $\alpha = \pm$, with OPE given by
+    %%%%%%
+    \[
+        \eta^{\alpha, A}(z) \eta^{\beta, B}(w) = \frac{\epsilon^{\alpha \beta} K^{AB}}{(z-w)^2} + :\!\eta^{\alpha, A}(z) \eta^{\beta, B}(w)\!:~,
+    \]
+    %%%%%%
+    where $\epsilon^{\alpha \beta}$ is the two-index Levi--Civita tensor, defined with $\epsilon^{+-} = 1$, and $K^{AB}$ are the matrix elements of the inverse of the metric in the basis $\{T_A\}$. The generators $\eta^{\pm, A}$ can be given internal degree $\pm 1$, although there may be more flexibility depending on the form of the metric.
+\end{rmk}
+%%%%%%
+
+%%%%%%
+\begin{rmk}\label{rmk:sl2}
+    The symplectic fermion VOA $\rm{Sf}[V]$ inherits a natural action of ${\rm Sp}(V)$ by \emph{outer} automorphisms. In the cases of interest to four-dimensional SCFTs, where we take $V = \C^2 \otimes \fg$, it is natural to consider the subgroup ${\rm Sp}(2,\C) \otimes G$, where $G$ acts on $\fg$ via the adjoint action. The action of this reduced structure group will play an important role in our analysis; the action of $G$ will be used to define relative semi-infinite cochain complexes whereas ${\rm Sp}(2,\C)$ will act non-trivially on the differential of this complex. Only the intersection of these automorphisms with the unitary group ${\rm U}(V)$ will be compatible with the Hermitian form $\langle - | - \rangle$.
+    
+    The generators of the ${\rm Sp}(2, \C)$ action on the vacuum module ${\rm Sf}[\C^2 \otimes U]$ can be made quite explicit in terms of the modes $\eta^{\alpha, A}_n$ of the generating fields. Explicitly, the generator of the diagonal Cartan giving $\eta^{\pm,A}$ weight $\mp 1$ is given by
+    %%%%%%
+    \[
+        \Pi = \sum_{n > 0} \frac{1}{n}K_{AB} \left(\eta^{-,A}_{-n} \eta^{+,B}_n + \eta^{+,A}_{-n} \eta^{-,B}_n\right)~,
+    \]
+    %%%%%%
+    where $K_{AB}$ are the matrix elements of the metric on $U$. The remaining generators are given by
+    %%%%%%
+    \[
+        L = - \sum_{n > 0} \frac{1}{n} K_{AB} \eta^{-,A}_{-n} \eta^{-,B}_n~, \qquad \Lambda = \sum_{n > 0} \frac{1}{n} K_{AB} \eta^{+,A}_{-n} \eta^{+,B}_n~.
+    \]
+    %%%%%%
+    The adjoint of each of these endomorphisms takes the form
+    %%%%%%
+    \[
+        \Pi^\dagger = \Pi~, \qquad L^\dagger = \Lambda~, \qquad \Lambda^\dagger = L~,
+    \]
+    %%%%%%
+    which gives a real form corresponding to the unitary subgroup ${\rm USp}(2) \simeq {\rm SU}(2)$.
+\end{rmk}
+%%%%%%

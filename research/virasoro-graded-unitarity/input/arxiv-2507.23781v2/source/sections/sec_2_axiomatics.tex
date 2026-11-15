@@ -1,0 +1,509 @@
+%!TEX Root = ../main.tex
+
+%-----------------------------------------------------------------------------%
+\section{\label{sec:axiomatics}VOAs from four dimensions: review and structure}
+%-----------------------------------------------------------------------------%
+
+Vertex operator (super)algebras\footnote{Henceforth we omit the modifier \emph{super} and consider the super and bosonic cases uniformly.} that arise from four-dimensional SCFTs via the twisted construction of \cite{Beem:2013sza} come equipped with a package of additional structures that go beyond those of a bare vertex operator algebra; these additional structures have been exploited to varying degrees in previous work on the subject (see, \emph{e.g.}, \cite{Lemos:2015orc,Beem:2018duj}). In this section, we formalize this package in the abstract. Many aspects of the story here run parallel to the related case of deformation quantization of Higgs branches arising in three-dimensional $\mathcal{N}=4$ SCFTs \cite{Beem:2016cbd}, which has been rigorously formalized in terms of \emph{short, positive star products} in \cite{Etingof:2019guc,Etingof:2020fls}. It would be very interesting to further investigate the specific connection between these two structures (along the lines of \cite{Dedushenko:2019mzv,Pan:2020cgc}) in greater detail.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:4d_voa_review}Review of VOA constructions from 4d}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We briefly recall the construction of \cite{Beem:2013sza}. The starting point is a general four-dimensional $\mathcal{N}=2$ SCFT, and in particular its (pre-Hilbert) space $\mathcal{H}^{(loc)}$ of local operators inserted at a specified origin. This space admits a \emph{quintuple grading} induced by the action of the Cartan subalgebra of the (complexified) $\mathfrak{sl}(4|2)$ superconformal algebra. In a standard basis for this Cartan subalgebra,\footnote{See Appendix~\ref{app:conventions} for our conventions for the $\mathcal{N}=2$ superconformal algebra and quantum numbers.} we have the decomposition,
+%%%%%%
+\begin{equation}
+    \mathcal{H}^{(loc)} = \bigoplus_{E,j_1,j_2,R,r}\mathcal{H}^{(loc)}_{E,j_1,j_2,R,r}~.
+\end{equation}
+%%%%%%
+There is also a decomposition into irreducible representations of $\mathfrak{sl}(4|2)$, and the associated vertex operator algebra can be realized cohomologically with respect to either of two distinguished (families of) supercharges,
+%%%%%%
+\begin{equation}
+    \qq_{\,1}^{(\zeta)} = \mathcal{Q}^1_{-}+\zeta \widetilde{\mathcal{S}}^{2\dot{-}}~,\qquad \qq_{\,2}^{(\zeta)} = \widetilde{\mathcal{Q}}_{2\dot{-}}-\zeta \mathcal{S}_1^{-}~.
+\end{equation}
+%%%%%%
+The parameter $\zeta\in\mathbb{C}^\times$ can be rescaled by conjugating with a unitary action of $U(1)_r$ and spacetime dilatations, and can be taken without loss of generality to have any nonzero value (as was done in \cite{Beem:2013sza}) at the expense of fixing certain noncanonical choices of conventions. In what follows we will always take $\zeta=-1$ and write $\qq_{\,i}$ for $\qq_{\,i}^{(\zeta=-1)}$.
+
+The $U(1)_r$ charge (or rather its double $d=2r$ in our conventions) plays the role of cohomological (homological) degree with respect to the action of $\qq_{\,1}$ ($\qq_{\,2}$). The (co)homology of these supercharges can then be identified with the vector space $\mathcal{V}$ of \emph{Schur operators} by taking harmonic representatives,\footnote{See Appendix~\ref{app:multiplets} for additional detail regarding the four-dimensional $\NN=2$ superconformal multiplets that contain Schur operators.}
+%%%%%%
+\begin{equation}
+    H^{\bullet}(\mathcal{H}^{(loc)},\qq_{\,1}) \cong H_{\bullet}(\mathcal{H}^{(loc)},\qq_{\,2})\cong \mathcal{V}^{\,\bullet}~.
+\end{equation}
+%%%%%%
+We recall that Schur operators are uniquely characterized by the fact that their quantum numbers obey the linear relations
+%%%%%%
+\begin{equation}\label{eq:Schur_quantum_numbers}
+    E = 2R + j_1 + j_2~,\qquad r = j_2 - j_1~.
+\end{equation}
+%%%%%%
+(In fact, the former condition implies the latter \cite{Beem:2013sza}.) Thus, the vector space underlying the associated vertex operator algebra has, in addition to cohomological grading, a further double grading which we will take to be by $R$-charge as well as the (chiral) conformal weight $h$, 
+%%%%%%
+\begin{equation}
+\begin{split}
+    h = \tfrac12(E + j_1 + j_2) &= E - R~, \\
+    &= R + j_1 + j_2~,
+\end{split}
+\end{equation}
+%%%%%%
+and we write the corresponding weight decomposition as
+%%%%%%
+\begin{equation}
+    \mathcal{V}^{\,\bullet} = \bigoplus_{h,R\in\frac12\mathbb{N}}\mathcal{V}^{\,\bullet}_{h,R}~.
+\end{equation}
+%%%%%%
+To realize the vertex algebra structure on $\mathcal{V}^{\,\bullet}$, one utilizes \emph{twisted} translations in the $(z,\bar{z})$ plane to displace Schur operators from the origin,
+%%%%%%
+\begin{equation}\label{eq:twistedtransl}
+    \mathcal{O}(z) \coloneqq \left[e^{zL_{-1}+\bar{z}\widehat{L}_{-1}}\mathcal{O}(0)e^{-zL_{-1}-\bar{z}\widehat{L}_{-1}}\right]_{\qq_{\,i}}~,
+\end{equation}
+%%%%%%
+where $\widehat{L}_{-1} = \bar{L}_{-1} + \mathcal{R}_-$ is the ($R$-)twisted anti-holomorphic translation operator in the $(z,\bar z)$ plane (see Appendix~\ref{app:conventions} for precise definitions of these generators). In Euclidean signature, operators cannot be displaced in the transverse $(w,\bar{w})$ directions while remaining $\qq\,$-closed. (See, however, \cite{Argyres:2022npi} where more involved extensions in these directions or in null directions in Lorentzian signature are considered using supersymmetric descent.) The four-dimensional operator product expansion (OPE) of twisted-translated Schur operators is then meromorphic in $\qq\,$-(co)homology and defines a $\frac12\mathbb{N}$-graded vertex algebra structure in cohomology (with grading by the chiral weight $h$ and cohomological grading by twice $U(1)_r$ charge).
+
+An important result of \cite{Beem:2013sza} is that the associated vertex algebra is canonically equipped with a conformal vector that extends the action of $\mathfrak{sl}(2)_z$ to a Virasoro action with central charge. 
+%%%%%%
+\begin{equation}\label{eq:c2dc4d}
+    c=-12c_{4d}~,
+\end{equation}
+%%%%%%
+where $c_{4d}$ is a Weyl anomaly coefficient of the four-dimensional parent theory (which equivalently determines the two-point function of the canonically normalized stress tensor). Thus, the vertex algebra structure in $\qq\,$ cohomology is actually a vertex \emph{operator} algebra structure. As the only Schur operator with $h=0$ is the identity operator, this VOA is of \emph{CFT type} (in fact, it follows from general considerations that it is of \emph{strong CFT type} \cite{moriwaki2020classification}, though this notion will not play a role in what follows).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:R-filtration}\texorpdfstring{$\mathfrak{R}$}{R}-filtration and the associated vertex Poisson algebra}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+While the vector space underlying the associated vertex operator algebra is canonically isomorphic to the vector subspace of Schur operators in the original SCFT, the $R$ grading on $\mathcal{V}^\bullet$ is not preserved in any simple fashion by the vertex algebra OPE. Indeed, the $R$ grading is not preserved under the twisted version of translation, which mixes four-dimensional operators with different $R$ charges.
+
+However, the corresponding \emph{$R$-parity} of operators is determined just by conformal weight and cohomological degree. This is because for Schur operators we have
+%%%%%%
+\begin{equation}
+\begin{split}
+    R &= h - j_1 - j_2~, \\ &= h - 2j_2 + \tfrac12 d~,\\ &\cong h + \tfrac12 d \mod\mathbb{Z}~.
+\end{split}
+\end{equation}
+%%%%%%
+Thus an $R$-parity operator can be defined directly on the (conformally and cohomologically graded) associated vertex algebra without reference to $R$ grading (we denote this bare, $\tfrac12\mathbb{N}\times\mathbb{Z}$-graded vertex algebra by $\mathbb{V}^\bullet$); we define
+%%%%%%
+\begin{equation}
+\begin{split}
+    s:\ & \mathbb{V}^\bullet\to\mathbb{V}^\bullet~,\\
+    &a\mapsto (-1)^{2h + d} a~.
+\end{split}
+\end{equation}
+%%%%%%
+The OPE is $s$-equivariant, so this constitutes a $\mathbb{Z}_2$ vertex algebra automorphism and gives rise to a decomposition $\mathbb{V}^\bullet=\mathbb{V}^\bullet_{\rm even}\oplus\mathbb{V}^\bullet_{\rm odd}$.\footnote{Note that in the case of vertex operator superalgebras there is a separate $\mathbb{Z}_2$ grading by Grassmann parity which need not be related to $R$-parity, though for the free vector multiplet they coincide.}
+
+
+The rest of the $R$ grading on $\mathcal{V}$ can be used to define a filtration (the \emph{$\mathfrak{R}$-filtration}) on the vertex algebra $\mathbb{V}^{\bullet}$ that is better behaved than the $R$ grading itself,
+%%%%%%
+\begin{equation}
+    \mathfrak{R}_p\mathbb{V}_h^{\,\bullet} = 
+    \begin{cases}
+        \bigoplus_{R=0}^p \mathcal{V}^{\,\bullet}_{h,R}~,\qquad &p\in\mathbb{N}~,\\
+        \bigoplus_{R=\frac12}^{p} \mathcal{V}^{\,\bullet}_{h,R}~,\qquad &p\in\frac12+\mathbb{N}~.
+    \end{cases}
+\end{equation}
+%%%%%%
+Note that this is separately a filtration on $\mathbb{V}_{\rm even}$ and $\mathbb{V}_{\rm odd}$, as the $R$ grading violation in the vertex algebra OPE is by integers.
+
+The $\mathfrak{R}$-filtration is increasing and exhaustive. It is also a \emph{good filtration} in the following sense.
+
+%%
+\medskip
+%%
+
+%%%%%%
+\begin{definition}[Generalized from Def. 4.1 of \cite{li2004vertex}]
+    A \emph{half-integral good filtration} on a $\mathbb{Z}_2$-graded vertex algebra $V=V_{0}\oplus V_{\frac12}$ is an increasing, exhaustive filtration on $V_{0}$ and $V_{\frac12}$,
+    %%%%%%
+    \begin{equation}
+    \cdots \subseteq F_{-1+\alpha}V_\alpha\subseteq F_{0+\alpha}V_\alpha\subseteq F_{1+\alpha}V_\alpha\subseteq \cdots~,\qquad \bigcup_{p\in\mathbb{Z}}^\infty F_{p+\alpha}V_{p} = V_\alpha~,\qquad \alpha=0,\tfrac12~,
+    \end{equation}
+    %%%%%%
+    for which the identity vector $\Omega\in F_0V_0$ and such that for any $a\in F_{p+\alpha}V_\alpha$ and $b\in F_{q+\alpha}V_\beta$ one has\footnote{We recall here that the mathematical convention for the $n^{\rm th}$ product $a_{n}b$ of $a$ and $b$ is such that the normally ordered product is the $-1^{\rm st}$ product and the simple pole in the OPE is the $0^{\rm th}$ product. For the $\mathfrak{R}$-filtration, this condition says that the singular part of the OPE of two (twisted translated) Schur operators reduces $R$ grade by at least one, which follows from the absence of singularities in the OPEs of strict Schur operators.}
+    %%%%%%
+    \begin{equation}
+    \begin{alignedat}{2}
+        a_ib&\in F_{p+q+\alpha+\beta}V_{\alpha+\beta}~, \qquad&& i <0~,\\
+        a_ib&\in F_{p+q+\alpha+\beta-1}V_{\alpha+\beta}~,\qquad &&i\geqslant 0~,
+    \end{alignedat}
+    \end{equation}
+    %%%%%%
+    where $V_{\frac12+\frac12}\equiv V_0$. A $\mathbb{Z}_2$ graded vertex algebra equipped with a half-integral good filtration is called a \emph{half-integer-filtered vertex algebra}.
+\end{definition}
+
+The filtration $\mathfrak{R}_\bullet$ is a half-integral good filtration (with respect to the $\mathbb{Z}_2$ grading by $R$-parity), and furthermore, $\mathfrak{R}_p\mathbb{V}=0$ for $p<0$ and $\mathfrak{R}_0\mathbb{V}=\mathbb{C}{\bf 1}$. Due to the $R$ nonequivariance of the vertex algebra OPE, it is this filtered vertex algebra structure that arises most naturally from the cohomological construction. We write $(\mathbb{V}^\bullet,\mathfrak{R}_\bullet)$ for the associated vertex algebra equipped with the $\mathfrak{R}$-filtration, without a given isomorphism with the graded space $\mathcal{V}^\bullet$ of Schur operators.
+
+A useful result of \cite{li2004vertex}, which generalizes immediately to the half-integral setting, states that any such good filtration for a vertex algebra $V$ admits a standard description. Let $U\subset V$ be a (possibly infinite) vector subspace of $\mathcal{V}$ equipped with a grading $U=\coprod_{n\in\frac12\mathbb{N}}U_n$ such that $U$ (weakly) generates the vertex algebra. Define the filtration
+%%%%%%
+\begin{equation}
+    \mathfrak{W}^{U}_{p}V = {\rm span}\left\{u^{(1)}_{-1-n_1}\cdots u^{(k)}_{-1-n_k}{\bf 1} \quad\middle|\quad n_i\geqslant0~,\quad u^{(i)}\in U_{m_i} \quad \sum_{i=1}^k m_i\leqslant p\right\}~.
+\end{equation}
+%%%%%%
+If the following \emph{goodness condition} is satisfied,
+%%%%%%
+\begin{equation}
+    u_{i}v \in \mathfrak{W}^U_{p+q-1}V\quad {\rm for} \quad u\in U_{p}~,\quad v\in U_{q}~0,\quad i\geqslant0~,
+\end{equation}
+%%%%%%
+this will be a good filtration, and any good filtration with the aforementioned truncation conditions can be realized in this manner. We describe such a filtration as a \emph{weight-based filtration}, where the weights in question refer to the grades assigned to the weak generators in $U$.
+
+For any filtered vertex algebra, by passing to the associated graded of the given filtration one recovers a Poisson vertex algebra \cite{li2004vertex}. In the context of four-dimensional SCFTs, the vertex Poisson algebra recovered from the $\mathfrak{R}$-filtration is precisely the local operator algebra of the holomorphic-topological twist of the same theory \cite{Kapustin:2006hi,Beem:String-Math-2017,Beem:Pollica,Beem:String-Math-2019,Oh:2019mcg}. In this sense, the VOA arising from four dimensions is a deformation quantization of the holomorphic-topological vertex Poisson algebra; this perspective is perhaps most natural when working in terms of a ($B$-type) $\Omega$-deformation \cite{Oh:2019bgz,Jeong:2019pzg}.
+
+It is instructive to compare to several filtrations that frequently arise in the study of more general vertex algebras (\cf, \emph{e.g.}, \cite{arakawa2021arc}). Any vertex algebra $V$ admits a canonical \emph{decreasing} filtration known as \emph{Li's canonical filtration}. This is essentially a filtration by the number of derivatives appearing in a given expression of an element of $V$,
+%%%%%%
+\begin{equation}
+    \mathfrak{F}^pV = {\rm span}\left\{a^1_{-1-n_1}\cdots a^k_{-1-n_k}\Omega ~\middle|~ \sum n_k \geqslant p\right\}~.
+\end{equation}
+%%%%%%
+For a conformally graded vertex algebra (a $\frac12\mathbb{N}$-graded vertex algebra in our cases) there is an alternative \emph{conformal weight-based filtration} which is a good filtration in the sense of the above definition which tracks the conformal weights of the strong generators appearing in an expression for an element of $V$,
+%%%%%%
+\begin{equation}\label{eq:weight_based_filtration_def}
+    \mathfrak{W}_pV = {\rm span}\left\{a^1_{-1-n_1}\cdots a^k_{-1-n_k}\Omega ~\middle|~ \sum h_{a^i} \leqslant p\right\}~.
+\end{equation}
+%%%%%%
+This is a special case of a weight-based filtration where the graded subspace $U$ is taken to be the span of the strong generators and their gradings are given by their conformal weights. This is always a good filtration.
+
+These two filtrations are complementary, in the sense that within a fixed conformal weight subspace one may be recovered from the other,
+%%%%%%
+\begin{equation}
+    \mathfrak{F}^pV\cap V_{\Delta} = \mathfrak{W}_{\Delta-p}\cap V_{\Delta}~.
+\end{equation}
+%%%%%%
+Correspondingly, their associated graded vertex Poisson algebras are isomorphic,
+%%%%%%
+\begin{equation}
+    \mathrm{gr}_{\mathfrak{F}^{\bullet}}V \cong \mathrm{gr}_{\mathfrak{W}_{\bullet}}V~.
+\end{equation}
+%%%%%%
+
+The $\mathfrak{R}$-filtration is a different example of a weight-based filtration, where rather than the defining subspace $U$ being graded by conformal weights, it is graded by $R$-charges. Because of the relation $R\leqslant h$, one has $\mathfrak{W}_p\mathcal V\subseteq \mathfrak{R}_p\mathcal V$, and one says that the $\mathfrak{R}$ filtration is \emph{coarser} than the conformal weight-based filtration. It is important (as we will review later in examples) that while the conformal weight-based filtration can always be defined in terms of a minimal set of strong generators, for the $\mathfrak{R}$-filtration one may need to take the defining subspace $U$ to be large. (For the purposes of definitions, one can always let $U=\mathcal{V}$  be the entire space of Schur operators, though it may be possible to use a smaller generating subspace.)
+
+%%
+\medskip
+%%
+
+\begin{remark}
+    One can equivalently define a complementary decreasing filtration as an analogue of the Li canonical filtration as follows,
+    %%%%%%
+    \begin{equation}
+        \Rdec^p\mathcal{V} = \bigoplus_{R\leqslant h-p} \mathcal{V}^{\,\bullet}_{h,R}~.
+    \end{equation}
+    %%%%%%
+    This is manifestly complementary to the $\mathfrak{R}$-filtration in the same way that Li's canonical filtration is complementary to the conformal weight-based filtration, and gives rise to the same vertex Poisson algebra as its associated graded.
+\end{remark}
+
+It is an interesting open question to give an abstract characterization of the $\mathfrak{R}$-filtration that doesn't depend on extra information coming from four-dimensional physics. There is a proposal due to T.~Arakawa and A.~Moreau \cite{Arakawa_talks} for such a definition in certain restricted cases (from a physical point of view, for cases where the effective field theory on a generic point of the Higgs branch consists of only free hypermultiplets). We will not discuss that proposal further in this paper, but it would be interesting to study its interactions with the ideas appearing here.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:conjugation}Conjugation and positivity}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Unitarity of a four-dimensional SCFT implies, at the level of the OPE of local operators, the existence of a $\mathbb{C}$-antilinear automorphism of the space of local operators arising from their realization as concrete operator(-valued distribution)s on a Hilbert space. Here we perform our analysis in ``planar quantization'', where the imaginary $z$ direction in the chiral algebra plane is taken to be Euclidean time, \emph{i.e.}, $z = x + i t_E$.\footnote{It is common in the vertex algebra literature, not to mention the conformal field theory literature, to work in radial quantization; a convenience of using planar quantization here is that we can naturally adopt conventions so that operators at the origin (where the space of Schur operators is naturally defined) remain at the origin under conjugation. Of course, the two constructions are related by a global conformal transformation and the positivity constraints described below can be equivalently formulated in radial quantization. This proves more useful for some other purposes \cite{BeemGarner:Hodge}.} Then taking the adjoint of a given local operator gives an involution on the space of local operators at the origin,
+%%%%%%
+\begin{equation}
+    \ast:\mathcal{H}^{(loc)}~\longrightarrow~\mathcal{H}^{(loc)}~.
+\end{equation}
+%%%%%%
+Of course, this involution does not preserve quantum numbers, and in fact does not preserve the subspace of Schur operators,
+%%%%%%
+\begin{equation}
+    \ast:\mathcal{H}^{(loc)}_{E,j_1,j_2,R,r}~\longrightarrow~ \mathcal{H}^{(loc)}_{E,j_2,j_1,-R,-r}~.
+\end{equation}
+%%%%%%
+The failure of \eqref{eq:Schur_quantum_numbers} on the right hand side boils down to the sign of the $R$-charge being wrong. This can be rectified by defining an improved conjugation automorphism,\footnote{The precise choice of rotation-by-$\pi$ in $R$-symmetry space is a convention. We have chosen a convention so that the highest weight state $\mathcal{O}_{h.w.}$ of a spin-$R_\mathcal{O}$ $\mathfrak{su}(2)_R$ multiplet will be sent to a positive real multiple of $\mathcal{R}_-^{2R_\mathcal{O}}\mathcal{O}_{h.w.}$.}
+%%%%%%
+\begin{equation}\label{eq:conjdef}
+\begin{split}
+    \Rho:~&\mathcal{H}^{(loc)}~\longrightarrow~\mathcal{H}^{(loc)}~,\\
+    &\mathcal{O}(0)~\longmapsto~ e^{-\pi i \mathcal{R}_2}\mathcal{O}^\ast(0) e^{\pi i \mathcal{R}_2}~.
+\end{split}
+\end{equation}
+%%%%%%
+The extra rotation by $\pi$ in $R$-symmetry space negates $R$-charge again, so in particular we have
+%%%%%%
+\begin{equation}
+    \Rho:\mathcal{V}^{\,\bullet}~\longrightarrow~\mathcal{V}^{-\bullet}~,
+\end{equation}
+%%%%%%
+where cohomological degree is reversed. In the presence of half-integral $R$-charges $\Rho$ will not be an involution, but rather an order-four anti-linear automorphism that squares to the $R$-parity/degree operator,
+%%%%%%
+\begin{equation}
+    \Rho\circ\Rho = (-1)^{2R} \eqqcolon s~.
+\end{equation}
+%%%%%%
+It will be an involution on $\mathbb{V}_{\rm even}$ and square to minus the identity on $\mathbb{V}_{\rm odd}$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Vertex algebra properties of conjugation}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+A crucial feature of the automorphism $\Rho$ is that it interacts nicely with the vertex algebra structure on $\qq$ cohomology. First, we note that $\Rho$ intertwines the action of the key supercharges in the $\mathfrak{sl}(2|4)$ superconformal algebra according to
+%%%%%%
+\begin{equation}
+\begin{split}
+    \Rho\circ\mathcal{Q}^{1}_{-} &~=~ \widetilde{\mathcal{Q}}_{2\dot{-}}\circ\Rho~,\\
+    \Rho\circ\widetilde{\mathcal{S}}^{2\dot{-}} &~=~ -\mathcal{S}_{1}^{-}\circ\Rho~.
+\end{split}
+\end{equation}
+%%%%%%
+Thus, the action of $\Rho$ intertwines the action of $\qq_{\,1}$ and $\qq_{\,2}$ and induces a map on cohomology,
+%%%%%%
+\begin{equation}
+    \rho:\ H^\bullet(\mathcal{H}^{(loc)},\qq_{\,1})~\longrightarrow~H^{-\bullet}(\mathcal{H}^{(loc)},\qq_{\,2})~.
+\end{equation}
+%%%%%%
+This action can be extended to accommodate twisted translation at the expense of replacing the complex translation by $z$ by a translation by the complex conjugate $z^\ast$,
+%%%%%%
+\begin{equation}
+    \rho\circ \left(\left[\mathcal{O}\right]_{\qq_{\,1}}\!\!(z)\right) = \left[\Rho(\mathcal{O})\right]_{\qq_{\,2}}\!\!(z^\ast)~.
+\end{equation}
+%%%%%%
+As a consequence, $\rho$ actually defines an anti-linear automorphism of the vertex algebra $\mathbb{V}$. 
+
+An immensely useful consequence of the fact that $\rho$ is a vertex algebra automorphism is that the conjugate of the normally ordered product of two operators is determined by the conjugate of those operators. In particular (including signs relevant for fermionic operators), we have
+%%%%%%
+\begin{equation}\label{eq:conjugation_for_composites}
+    \rho\circ(ab) = (-1)^{p(a)p(b)}(\rho(a)\rho(b))~,
+\end{equation}
+%%%%%%
+where $p$ is the Grassmann parity operator. Consequently, for strongly finitely generated vertex algebras, the action of $\rho$ need be specified only for the strong generators.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Sesquilinear, Hermitian, and positive forms}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Given the conjugation $\rho$, we define a sesquilinear form $(,):\mathbb{V}_h\times\mathbb{V}_h\to\mathbb{C}$ by taking the coefficient of two-point functions \footnote{See, \emph{e.g.}, \cite{dong2014unitary} for the formalized structure of unitarity for vertex operator algebras, though formulated in radial quantization; here \emph{we restrict the pairing to operators of the same conformal weight by hand}.},
+%%%%%%
+\begin{equation}\label{eq:sesquilinear_form_def}
+    (a,b)\coloneqq \left\langle a(\tfrac{i}{2}) (\rho\circ b)(-\tfrac{i}{2})\right\rangle~,\qquad a,b\in\mathcal{V}_h~,
+\end{equation}
+%%%%%%
+where the insertion points are chosen to be related by reflection through the Euclidean time $t_E=0$ hypersurface. This form is not necessarily Hermitian; indeed we have
+%%%%%%
+\begin{equation}
+\begin{split}
+    \overline{(a,b)} &= \langle \rho\big(a(\tfrac{i}{2})\,(\rho\circ b)(-\tfrac{i}{2})\big)\rangle~,\\[2pt]
+    &= \langle (\rho^2\circ b)(\tfrac{i}{2})\,(\rho\circ a)(-\tfrac{i}{2})\rangle~,\\[2pt]
+    &= \langle (s\circ b)(\tfrac{i}{2})\,(\rho\circ a)(-\tfrac{i}{2})\rangle~,\\[2pt]
+    &= (-1)^{2R_b}(b,a)~.
+\end{split}
+\end{equation}
+%%%%%%
+So for $a$, $b$ of even $R$ parity, this is an Hermitian form, but for $a,b$ of odd $R$ parity it is anti-Hermitian.%
+%%%
+    \footnote{This can be understood quite explicitly. By translation invariance of the vertex algebra, we can equally evaluate these pairings with insertions at $0$ and $-i$. Then the difference between this pairing and the usual Hilbert space pairing of $a$ and $b^\ast$ is a factor of $(i)^{2R_b}$ that comes from the twisted-translation definition of vertex algebra operators away from the origin. For integer $R_b$ this has no effect on the Hermiticity of the pairing, but for half-integer $R_b$ an extra minus sign arises when taking complex conjugates.} 
+%%%
+Even for the Hermitian case, though, this form need not be positive definite as given. 
+
+Both Hermiticity and positive-definiteness can be recovered by introducing a further $\mathbb{Z}_4$ grading on $\mathbb{V}$ which amounts to knowing the $R$-\emph{charges} $\mathrm{mod}~4$,
+%%%%%%
+\begin{equation}
+\begin{split}
+    \sigma:\,&\mathcal{V}\to\mathcal{V}~,\\
+    &a\mapsto (i)^{2R_a} a ~,\qquad a \in \mathcal{V}^{\bullet}_{h_a,R_a}~,
+\end{split}
+\end{equation}
+%%%%%%
+so we are using our knowledge of $R$ charges to define a square root of the $R$ parity, $\sigma^2 = s$. We can then define an improved sesquilinear form on $\mathcal{V}$ according to
+%%%%%%
+\begin{equation}\label{eq:hermitianform}
+    \bm{(}a\mathbf{\,,\,}b\bm{)} \coloneqq \langle a(\tfrac{i}{2})\,(\sigma\circ\rho\circ b))(-\tfrac{i}{2})\rangle~,
+\end{equation}
+%%%%%%
+and verify that the resulting bilinear form is in fact Hermitian,
+%%%%%%
+\begin{equation}
+    \overline{\bm{(}a\mathbf{\,,\,}b\bm{)}} = \bm{(}b\mathbf{\,,\,}a\bm{)}~.
+\end{equation}
+%%%%%%
+Note that even for $a,b\in\mathbb{V}_{\rm even}$, this form may differ by an overall sign from the naive sesquilinear pairing.
+
+Crucially, this form is in fact positive definite. This is simplest to observe by using translation invariance to rewrite the above as
+%%%%%%
+\begin{equation}\label{eq:translated_hermitian_form}
+    \bm{(}a\mathbf{\,,\,}b\bm{)} = \langle a(i)\,(\sigma\circ\rho\circ b))(0)\rangle~.
+\end{equation}
+%%%%%%
+Now suppose $a\in\mathcal{V}$ corresponds to a Schur operator $A_{h.w.}$, which is in an $\mathfrak{su}(2)_R$ highest weight state. Then we have
+%%%%%%
+\begin{equation}
+\begin{split}\label{eq:positivity_check}
+    \bm{(}a\mathbf{\,,\,}a\bm{)} &= \langle a(i)\,(\sigma\circ\rho\circ a))(0)\rangle~.\\
+    & \propto (-i)^{2R_A}(i)^{2R_A} \langle A_{l.w.}(i)(A_{l.w.})^\ast(0)\rangle\\
+    & \propto \langle A_{l.w.}(i)(A_{l.w.})^\ast(0)\rangle~,
+\end{split}
+\end{equation}
+%%%%%%
+where all proportionalities are with positive real constant. Thus, we have a result that is a positive real multiple of a four-dimensional two-point function that is positive definite by reflection positivity.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\label{subsec:practical_formula}A practical formula}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In concrete applications it is useful to formulate the positivity properties of the above Hermitian form as a simple rule for the coefficients of the vertex algebra two-point functions of operators and their conjugates,
+%%%%%%
+\begin{equation}
+    \langle \mathcal{O}(z)(\rho\circ\mathcal{O})(0)\rangle \eqqcolon \frac{\kappa_\mathcal{O}}{z^{2h_\mathcal{O}}}~.
+\end{equation}
+%%%%%%
+Positive definiteness of the above inner product can then be expressed as the requirement,
+%%%%%%
+\begin{equation}\label{eq:practical_rule}
+    \kappa_\mathcal{O}\propto (i)^{2h_\mathcal{O}-2R_\mathcal{O}} = (i)^{2(j_1+j_2)}~,
+\end{equation}
+%%%%%%
+where as above, proportionality means up to a real positive multiple and we have used the identity \eqref{eq:Schur_quantum_numbers} for the quantum numbers of Schur operators in the latter equality. For bosonic operators, this becomes a simple \emph{sign rule} for two-point function coefficients that we will use extensively later in this paper,
+%%%%%%
+\begin{equation}\label{eq:bosonic_sign_rule}
+    \kappa_\mathcal{O}\propto (-1)^{h_\mathcal{O}-R_\mathcal{O}}~,\qquad \text{($\mathcal{O}$ bosonic)}~.
+\end{equation}
+%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\label{subsubsec:Gram-Schmidt}Nondegeneracy, recovering the $R$ grading, and graded unitarity}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The definition of the positive definite inner product $\bm{(}-\mathbf{\,,\,}-\bm{)}$ makes use of the $R$ grading (mod 4). However, the entire structure we have defined to this point can be formulated entirely at the level of the $\mathfrak{R}$-filtered vertex algebra (with conjugation). In particular, the sesquilinear form \eqref{eq:sesquilinear_form_def} is well defined in this context, and although it is not yet positive definite, it is \emph{required} by four-dimensional unitarity to be nondegenerate. Furthermore, the $\mathfrak{R}$-filtration must be nondegenerate in the sense that \eqref{eq:sesquilinear_form_def} restricts to a nondegenerate form on each component of the filtration $\mathfrak{R}_p$. If this is the case, then by a generalization of the Gram--Schmidt process the actual $R$ grading can be recovered, and so the positive definite form \eqref{eq:hermitianform} can be defined.
+
+Thus we finally arrive at the definition of what we will call a {\it graded unitary} vertex algebra:
+
+%%
+\medskip
+%%
+
+%%%%%%
+\begin{definition}[Graded unitary vertex algebra]
+    A \emph{graded unitary} vertex algebra is a triple $(\mathbb{V}^\bullet,\mathfrak{R}_\bullet,\rho)$, where:
+    \begin{itemize}
+        \item[(i)] $\mathbb{V}^\bullet=\bigoplus_{h}\mathbb{V}^\bullet_h$ is a $\frac12\mathbb{N}$-graded vertex algebra with integer cohomological grading $d$ and corresponding $R$-parity operation $s=(-1)^{h+\frac12 d}$,
+        \item[(ii)] $\rho$ is an anti-linear vertex-algebra automorphism obeying $\rho^2 = s$.
+        \item[(iii)] $(,):\mathbb{V}\times\mathbb{V}\to\mathbb{C}$ is the sesquilinear form defined (for each conformal weight space) as in \eqref{eq:sesquilinear_form_def} using $\rho$,
+        \item[(iv)] $\mathfrak{R}_\bullet$ is a half-integral good filtration on $\mathbb{V}$ with respect to which the sesquilinear form is nondegenerate,
+        \item[(v)] $\mathbb{V}_h^\bullet = \bigoplus_{R=0}^h \mathbb{V}^\bullet_{h,R}$ is the corresponding orthogonal decomposition of a given conformal weight space into orthogonal graded subspaces resulting from applying the Gram--Schmidt process using $(,)$,
+        \item[(vi)] $\bm{(}\mathbf{\,,\,}\bm{)}:\mathbb{V}\times\mathbb{V}\to\mathbb{C}$ is the Hermitian form defined as in \eqref{eq:hermitianform} and is \emph{positive definite}.
+    \end{itemize}
+\end{definition}
+%%%%%%
+
+Beyond this definition, there are additional features of the $\mathfrak{R}$-filtration that follow from the idiosyncrasies of short multiplets in four-dimensional $\mathcal{N}=2$ SCFTs. In particular, only certain types of operators are allowed to appear at low values of $R$ charge, and $R$ charge is bounded above by conformal weight (and by conformal weight minus $U(1)_r$ charge for states with nonzero cohomological degree). We translate these requirements into a further set of restrictions on the $\mathfrak{R}$-filtration.
+
+%%
+\medskip
+%%
+
+%%%%%%
+\begin{definition}[$\mathfrak{R}$-filtration of four-dimensional type]
+    We say that a half-integral good filtration on a vertex algebra $\mathbb{V}$ is of four-dimensional type if it satisfies the following requirements:
+    \begin{itemize}
+        \item[(i)] $\mathfrak{R}_p\mathbb{V}=0~,\qquad p<0$;
+        \item[(i)] $\mathfrak{R}_0\mathbb{V}=\mathbb{C}\Omega$;
+        \item[(ii)] $\mathfrak{R}_{\frac12}\mathbb{V}$ is the span of the strong generators of any symplectic bosons and/or symplectic fermions subalgebras of $\mathbb{V}$;
+        \item[(iii)] $\mathfrak{R}_1\mathbb{V}$ includes the span of the conformal vector if $\mathbb{V}$ is a vertex operator algebra, as well as any affine currents and any supercurrents (if the Virasoro algebra is enhanced to the $\mathcal{N}=2$ or small $\mathcal{N}=4$ super-Virasoro algebra);
+        \item[(iv)] $\mathfrak{R}_p\mathbb{V}^d_h=0~,\qquad p+\tfrac12 |d| > h$.
+    \end{itemize}
+\end{definition}
+%%%%%%
+
+In general, if a four-dimensional theory has free fields (corresponding to symplectic boson or fermion subalgebras of the associated vertex algebra) or discrete quotients thereof, then there may be additional states in $\mathfrak{R}_1\mathbb{V}$. These states correspond to higher-spin conserved current multiplets in four dimensions and will therefore be absent in intrinsically interacting theories. Thus, we further define interacting $\mathfrak{R}$-filtrations,
+
+%%
+\medskip
+%%
+
+%%%%%%
+\begin{definition}[Interacting $\mathfrak{R}$-filtration]
+    We say that an $\mathfrak{R}$-filtration of four-dimensional type is an \emph{interacting} $\mathfrak{R}$-filtration if $\mathfrak{R}_{\frac12}\mathbb{V}=0$ (so no free fields) and $\mathfrak{R}_1\mathbb{V}$ is exactly the span of the vacuum vector, the conformal vector if $\mathbb{V}$ is a vertex operator algebra, any affine currents, and any supercurrents (if the Virasoro algebra is enhanced to the $\mathcal{N}=2$ or small $\mathcal{N}=4$ super-Virasoro algebra). 
+\end{definition}
+%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:free_fields}Simple examples}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The above structures can be illustrated in the simple case of free field theories. Here we detail the cases of the free hypermultiplet (corresponding to a symplectic boson VOA) and the free vector multiplet (corresponding to the symplectic fermion VOA).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Free hypermultiplet and symplectic bosons}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Recall that for the free hypermultiplet, the basic Schur operators are the complex scalars $Q$ and $\tilde Q$ that sit in $\mathfrak{sl}(2)_R$ doublets as follows (up to a choice of conventions),
+%%%%%%
+\begin{equation}
+    Q^I = \begin{pmatrix}Q\\-\tilde{Q}^\ast\end{pmatrix}~,\qquad
+    \tilde{Q}^I = \begin{pmatrix}\tilde{Q}\\Q^\ast\end{pmatrix}~.
+\end{equation}
+%%%%%%
+The corresponding twisted-translated Schur operators $q$ and $\tilde{q}$ then obey the symplectic boson OPE,
+%%%%%%
+\begin{equation}
+    q(z)\tilde{q}(w) = \frac{-1}{z-w}+ \reg~.
+\end{equation}
+With our conventions from above, the conjugation automorphism acts according to
+%%%%%%
+\begin{equation}
+    \rho(q) = - \tilde{q}~,\qquad \rho(\tilde q) = q~.
+\end{equation}
+%%%%%%
+The positive-definite Hermitian form, restricted to the space spanned by $q$ and $\tilde{q}$, is then given by
+%%%%%%
+\begin{equation}
+\begin{split}
+    \begin{pmatrix}
+    \bm{(}q,q\bm{)} & \bm{(}q,\tilde{q}\bm{)}\\
+    \bm{(}\tilde{q},q\bm{)} & \bm{(}\tilde{q},\tilde{q}\bm{)}
+    \end{pmatrix} &= 
+    \begin{pmatrix}
+    (i)\langle q(\tfrac{i}{2})(-\tilde{q})(-\tfrac{i}{2})\rangle & 0\\
+    0 & (i)\langle \tilde{q}(\tfrac{i}{2})q(-\tfrac{i}{2})\rangle
+    \end{pmatrix}\\
+    & = \mathrm{Id}_{2\times 2}~.
+\end{split}
+\end{equation}
+%%%%%%
+Alternatively, using the simplified formula from above we have
+%%%%%%
+\begin{equation}
+    \kappa_q = \kappa_{\tilde q} = 1 \propto i^0~,
+\end{equation}
+%%%%%%
+which verifies compatibility with unitarity in this case.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Free vector multiplet}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The case of the free vector is very similar, though factors of $i$ require careful attention. Here there are two basic Schur operators, the (positive-helicity) Weyl fermions $\lambda_+^1$ and $\tilde{\lambda}_{\dot{+}}^1$ that live in multiplets $\lambda_\alpha^I$ and $\tilde{\lambda}_{\dot{\beta}}^J$. The corresponding twisted-translated vertex operators are denoted $\eta_+$ and $\eta_-$, respectively, and obey the symplectic fermion OPE \cite{Beem:2013sza},
+%%%%%%
+\begin{equation}\label{eq:sf_OPE}
+    \eta_+(z)\eta_-(w)=\frac{-1}{(z-w)^2}+\reg ~.
+\end{equation}
+%%%%%%
+It turns out that the normalization for the gauginos that leads to precisely this OPE (taken from \cite{Beem:2013sza}) is somewhat unconventional from a four-dimensional perspective, and indeed the action of conjugation is given by\footnote{More conventional would be to adopt normalizations where there is a factor of $-i$ in the OPE coefficient in \eqref{eq:sf_OPE} and then one would have $\rho(\eta_{\pm})=\mp\eta_{\mp}$, in closer parallel with the symplectic boson case.}
+%%%%%%
+\begin{equation}
+    \rho(\eta_+) = -i \eta_-~,\qquad \rho(\eta_-) = i \eta_+~.
+\end{equation}
+%%%%%%
+With this action in place, direct computation again yields a positive definite form on the two-dimensional space spanned by $\eta_\pm$,
+%%%%%%
+\begin{equation}
+\begin{split}
+    \begin{pmatrix}
+    \bm{(}\eta_+,\eta_+\bm{)} & \bm{(}\eta_+,\eta_-\bm{)}\\
+    \bm{(}\eta_-,\eta_+\bm{)} & \bm{(}\eta_-,\eta_-\bm{)}
+    \end{pmatrix} &= 
+    \begin{pmatrix}
+    (i)\langle\eta_+(\tfrac{i}{2})(-i\eta_-)(-\tfrac{i}{2})\rangle & 0\\
+    0 & (i)\langle \eta_-(\tfrac{i}{2})(i\eta_+)(-\tfrac{i}{2})\rangle
+    \end{pmatrix}\\
+    & = \mathrm{Id}_{2\times 2}~.
+\end{split}
+\end{equation}
+%%%%%%
+Again, in terms of the simplified formula we have
+%%%%%%
+\begin{equation}
+    \kappa_{\eta_+} = \kappa_{\eta_-} = i \propto (i)^{2-1}~,
+\end{equation}
+%%%%%%
+verifying compatibility with unitarity in this case.

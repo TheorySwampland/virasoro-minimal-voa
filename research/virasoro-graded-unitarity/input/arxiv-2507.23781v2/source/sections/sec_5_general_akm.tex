@@ -1,0 +1,255 @@
+%!TEX Root = ../main.tex
+
+%-----------------------------------------------------------%
+\section{\label{sec:general_akm}Higher-rank current algebras}
+%-----------------------------------------------------------%
+
+In generalizing from the $\mathfrak{sl}_2$ case of the previous subsection, we will need an appropriate generalization of the standard $\mathfrak{R}$-filtration that we postulated there. On physical grounds we know that the filtration used in the $\mathfrak{sl}_2$ case will be insufficient in the higher-rank setting. This is because if a four-dimensional $\mathcal{N}=2$ SCFT has an associated vertex algebra which is an affine current algebra, then its Higgs branch must be a nilpotent orbit closure for the corresponding finite-dimensional simple Lie algebra. In this case, there will be Higgs branch relations setting to zero the generators of the ring of $\mathfrak{g}$-invariant polynomials on $\mathfrak{g}^\ast$.
+
+To describe the consequence of these (necessary) Higgs branch relations for the $\mathfrak{R}$-filtration of the current algebra, we need to introduce a set of Casimir-type elements of $V^k(\mathfrak{g})$ that generalize the quadratic Sugawara vector. To this end, we introduce the ``Casimir operators'' of \cite{Bouwknegt:1992wg},
+%%%%%%
+\begin{equation}
+    C^{(s_i)}(z) = d_{a_1a_2\cdots a_{s_i}}(J^{a_1}J^{a_2}\cdots J^{a_{s_i}})(z)~,\qquad i=1,\ldots,\mathfrak{rank}(\mathfrak{g})~,
+\end{equation}
+%%%%%%
+where $s_i$ are the exponents of $\mathfrak{g}$ plus one, and $d_{a_1a_2\cdots a_{s_i}}$ are a basis of primitive symmetric invariant tensors for $\mathfrak{g}$.
+
+As a consequence of the Higgs branch relations mentioned above, each such Casimir operator must belong to a component $\mathfrak{R}_pV_k(\mathfrak{g})$ of the $\mathfrak{R}$-filtration with $p<s_i$. The most modest adjustment of the naive $\mathfrak{R}$-filtration is then to assign each Casimir to the filtration component with $p= s_i-1$ (the case of the quadratic Casimir with $s=2$ just reproduces the adjustment from the previous section), so we define the following trial $\mathfrak{R}$-filtration, which is a weight-based filtration incorporating the adjustments by one to all Casimir $R$-symmetry assignments,
+%%%%%%
+\begin{equation}
+    \mathfrak{R}_p\mathcal{V}^{\,\bullet} = 
+    \mathrm{span}\big\{
+    \big(\!\!\!\prod_{i=1}^{\mathfrak{rank}(\mathfrak{g})}C^{(s_i)}_{-l^{(i)}_1}\cdots C^{(s_i)}_{-l^{(i)}_{k_i}}\big)\, J^{a_1}_{-n_1}\dots J^{a_k}_{-n_k}\Omega,\ l^{(i)}_j\geqslant s_i,~n_j\geqslant1\big\}~,\quad k+\sum_{i}(s_i-1)k_i\leqslant p\,.
+\end{equation}
+%%%%%%
+We conjecture that this filtration is \emph{good}, in the sense reviewed in Section~\ref{sec:axiomatics}. It should be noted that, as is well known, the OPEs of the Casimir operators do not close on the span of normally ordered products of derivatives of the Casimir operators themselves at general level (though they do for $k=1$) \cite{Bouwknegt:1992wg}. As a consequence, the goodness conjecture is not self-evidently true (at least to the authors). For the case of $\mathfrak{g}=\mathfrak{sl}_3$ it can be verified from the explicit expression for the OPEs of the cubic Casimir operator given in \cite{Bais:1987dc}, but for the higher-rank case brute force calculations will become impractical.
+
+The conjugation automorphism $\rho$ is again determined entirely by the action $\rho(J^a)=-J^a$ on the currents (and thus for the Casimir operators we have $\rho(C^{(s_i)})=(-1)^{s_i}C^{(s_i)}$ on order-$s_i$ Casimir operators). Tracking signs between the Gram matrix and the matrix of two-point functions again leads to the following sign condition for the Kac determinant to be compatible with graded unitarity,
+%%%%%%
+\begin{equation}\label{eq:ChrisSignKacAKMgeneral}
+    \mathrm{sign}(\mathrm{det} S_{L\delta+\nu}) = (-1)^{\sum_{R}R\,\dim\mathcal{V}^{\nu}_{L,R}}
+\end{equation}
+%%%%%%
+The Gorelik--Kac determinant formula for general $\mathfrak g$ is rather involved and depends on the detailed structure of the $\mathfrak{g}$ root system. In the rest of this section we restrict to the case of simply laced $\mathfrak{g}$ (type ADE) and present specific results for $\mathfrak{g}=\mathfrak{sl}_3$ and $\mathfrak{g}=\mathfrak{sl}_4$.
+
+The determinant formula for the $\hat{\mathfrak{g}}$ vacuum module for simply laced $\mathfrak{g}$ reads (as for $\mathfrak{sl}_2$)~\cite{gorelik2007simplicity}
+%%%%%%
+\begin{equation}\label{eq:KacDetAKMgeneral}
+    \mathrm{det}S_\nu(k)\propto(k+h^\vee)^{m_0(\nu)}\prod_{\substack{p\geqslant2,\,q\geqslant1\\(p,q)=1}}(k-k_{p,q})^{m_{p/q}(\nu)}~,
+\end{equation}
+%%%%%%
+valid up to a positive overall constant. Here, the $(p,q)$ levels are defined according to
+%%%%%%
+\begin{equation}\label{eq:kpq_sec_gen}
+    k_{p,q}\coloneqq-h^\vee+\frac{p}{q}~.
+\end{equation}
+%%%%%%
+We will refer to the above $k_{p,q}$ as \emph{minimal levels} in general, as \emph{boundary admissible} levels when $p=h^\vee$, and as \emph{inadmissible} (\emph{upper admissible}) levels when $p<h^\vee$ ($p>h^\vee$). We note that there are no inadmissible minimal levels for $\mathfrak{sl}_2$, since $p\geqslant2$, but starting from $\mathfrak{sl}_3$ inadmissible levels do appear.
+
+The generating function of $m_0(\nu)$ reads\footnote{We are grateful to M.~Gorelik and V.~Kac for correspondence on possible simplifications of the result in~\cite{gorelik2007simplicity}. A further telescopic simplification of \eqref{eq:M0answerGeneral} is possible, but its current form is more convenient for our purposes in Appendix~\ref{app:Lemmas}.}
+%%%%%%
+\begin{equation}\label{eq:M0answerGeneral}
+    \sum_{\nu\in \hat \Delta^+}m_0(\nu)e^{-\nu}=\frac{1}{\tilde R}\sum_{m=2}^{h^\vee}\sum\limits_{i=m}^{\infty}  (s^{}_{m-1}-s^{}_{m})\,  \frac{e^{-i\delta}}{1-e^{-i\delta}}~,
+\end{equation}
+%%%%%%
+where $\delta$ is the imaginary root of $\hat{\mathfrak g}$ and $s_j\coloneqq\# \{\alpha\in \Delta^+: (\rho|\alpha)=j\}$ where $\rho$ is the Weyl vector of $\mathfrak g$ and $\Delta^+$ is the set of its positive roots, while
+%%%%%%
+\begin{equation}\label{eq:Rtilde}
+    \tilde{R}\coloneqq\prod_{\gamma\in\hat{\Delta}^+\setminus\Delta^+}(1-e^{-\gamma})^{\mathrm{dim}\hat{\mathfrak{g}}_{\gamma}}~,
+\end{equation}
+%%%%%%
+with $\hat\Delta^+$ the set of positive affine roots. Note that $\mathrm{dim}\hat{\mathfrak{g}}_{\gamma}=\mathrm{dim}{\mathfrak{h}}$ if $\gamma\in\mathbb{Z}\delta$, while $\mathrm{dim}\hat{\mathfrak{g}}_{\gamma}=1$ if $\gamma\notin\mathbb{Z}\delta$. $\tilde{R}$ is a product over only ``nonfinite'' positive affine roots.
+
+The generating function of the exponents $m_{p/q}(\nu)$ reads
+%%%%%%
+\begin{equation}\label{eq:p/q_generating_general}
+    \sum_{\nu\in \hat \Delta^+} m_{p/q}(\nu)e^{-\nu}=\frac{M_{p/q}}{R}~,
+\end{equation}
+%%%%%%
+where
+%%%%%%
+\begin{equation}\label{eq:Mp/qAnswerGeneral}
+\begin{split}
+    M_{p/q}&\coloneqq\sum\limits_{\alpha\in\Delta^+}\sum_{l=1}^\infty {}'\ e^{-(pl-(\rho|\alpha))ql\delta}E\bigl((pl-(\rho|\alpha))\alpha\bigr)-\sum\limits_{\alpha\in\Delta^+}\sum\limits_{l=1}^{\infty} e^{-(pl+(\rho|\alpha))ql\delta}E(pl\alpha)~,\\
+    R&\coloneqq\prod_{\gamma\in\hat{\Delta}^+}(1-e^{-\gamma})^{\mathrm{dim}\hat{\mathfrak{g}}_{\gamma}}~,\\
+    E(\lambda)&\coloneqq\sum\limits_{w\in {\rm Weyl}(\mathfrak{g})}(-1)^{\ell(w)} e^{w.\lambda}~,
+\end{split}
+\end{equation}
+%%%%%%
+and where the prime on first sum in \eqref{eq:Mp/qAnswerGeneral} indicates exclusion of $l$ for which $pl-(\rho|\alpha)\leqslant0$. Here $\ell(\cdot)$ measures the length of Weyl group elements. Note that $w.\lambda=w(\lambda+\rho)-\rho$. It is shown in \cite{gorelik2007simplicity} that $M_{p/q}=0$ for $p<0$ and $p=1$. A key fact that will be used several times below is that
+%%%%%%
+\begin{equation}\label{eq:Wirregular}
+    E(\lambda)=0\quad \Longleftrightarrow \quad \exists \,\textbf{}\alpha\in\Delta^+~{\rm such~ that}~(\lambda+\rho|\alpha)=0~.
+\end{equation}
+%%%%%%
+
+Let us denote the coefficients appearing in the expansion of $M_{p/q}$ as follows,
+%%%%%%
+\begin{equation}
+    M_{p/q}=\sum\limits_{\nu\in \hat{\Delta}^+} a_{\nu} e^{-\nu}~.
+\end{equation}
+%%%%%%
+Now consider the restriction of this sum to a specific conformal level (coefficient of the imaginary root),
+%%%%%%
+\begin{equation}
+M_{p/q,L}\coloneqq\sum\limits_{\mu\in {Q}^+} a^{}_{L\delta+\mu} e^{-\mu}~,
+\end{equation}
+%%%%%%
+where $Q^+$ is the positive root lattice of $\mathfrak{g}$. We are particularly interested in the lowest level $L$ the factor $(k-k_{p,q})$ appears in the Gorelik--Kac determinant. Namely the minimal $L$ such that $M_{p/q,L}\not=0$. We note that at this level, the zeroes of the Gorelik--Kac determinant in all charge sectors are encoded in the functions
+%%%%%%
+\begin{equation}
+    \frac{M_{p/q,L}}{E(0)}~,
+\end{equation}
+%%%%%%
+where we have the identity $E(0)=\prod_{\alpha\in\Delta^+}(1-e^{-\alpha})$. (Note that compared with \eqref{eq:p/q_generating_general}, here the $\tilde R$ part of the denominator is omitted, because the nonfinite positive affine roots would increase the conformal level.)
+
+From \eqref{eq:Mp/qAnswerGeneral} one can see that $M_{p/q,L}=0$ if $L$ is not divisible by $q$, and furthermore when $L=q$ we have
+%%%%%%
+\begin{equation}\label{eqPq}
+    M_{p/q,q}=\sum_{\alpha\in\Delta^+:(\rho|\alpha)=p-1}E(\alpha).
+\end{equation}
+%%%%%%
+
+For simply-laced $\mathfrak{g}$, we have that for $\alpha\in\Delta^+$,\footnote{We thank Maria~Gorelik for instructive correspondences on various results used below regarding ADE root systems.}
+%%%%%%
+\begin{equation}\label{eq:E(theta)}
+    E(\alpha)\neq0 \quad \Longleftrightarrow \quad\alpha=\theta~,
+\end{equation}
+%%%%%%
+where $\theta$ is the maximal root, \emph{i.e.}, $(\rho|\theta)=h^\vee-1$. Moreover, the Weyl character formula gives
+%%%%%%
+\begin{equation}
+    \frac{E(\theta)}{E(0)} = \ch\operatorname{Ad}\neq0~.
+\end{equation}
+%%%%%%%
+We conclude that $M_{p/q,q}=0$ for $p\not=h^\vee$ and 
+%%%%%%
+\begin{equation}
+    \frac{M_{h^\vee/q,q}}{E(0)}=\ch \operatorname{Ad}~.\label{eq:chAdForBoundary_0}
+\end{equation}
+%%%%%%
+This means that the lowest level at which $k_{p,q}$ appears as zeroes in the Gorelik--Kac determinant is $L=q$ for $p=h^\vee$, and at least $L=2q$ for other values of $p$. In particular, $k_{p,q}$ appears as a zero at level $L=q$ for $\mathfrak{g}$-weight a root with multiplicity one for a nonzero root and multiplicity $\mathfrak{rank}(\mathfrak{g})$ at weight zero.
+
+Recall that in the $\mathfrak{sl}_2$ case (see, \emph{e.g.}~\eqref{eq:AKMKacExamples}) we had the ``last factor'' $k-k_{2,L}$ occur with exponent one in the Cartan singlet sector $\nu=L\delta$, and could hence benefit from the sign of the determinant being correlated with the sign of $k-k_{2,L}$. Here, we see that for more general simply-laced $\mathfrak g$ we can consider nonzero roots (so affine roots $\nu=L\delta+\alpha$ with $\alpha$ a root of $\mathfrak g$) and have the factor $k-k_{h^\vee,L}$ occur with exponent one, again correlating the sign of the determinant with the sign of $k-k_{h^\vee,L}$. (Looking at the charge-zero subspace, there will only be a sign correlation when the rank of $\mathfrak{g}$ is odd.)
+
+It is the case that $E(n\theta)\neq0$ not only for $n=1$ as used above, but for any $n\in\mathbb Z_{\geqslant0}$. It then follows from \eqref{eq:Mp/qAnswerGeneral} that for $p\geqslant h^\vee$ the lowest level $L$ where the factor $(k-k_{p,q})$ with $k_{p,q}$ a boundary or upper admissible level arises in the Gorelik--Kac determinant is $L=(p-h^\vee+1)q$. In all of these cases, the charge structure of the zeroes is determined by
+%%%%%%
+\begin{equation}
+    \frac{M_{p/q,(p-h^\vee+1)q}}{E(0)} = {\rm ch}\,(p-h^\vee+1){\rm Ad}~.
+\end{equation}
+%%%%%%
+In other words, the primitive null state appearing at level $L=(p-h^\vee+1)q$ is in the $\mathfrak{g}$ representation whose highest weight is $(p-h^\vee+1)\theta$.
+
+For inadmissible levels ($p<h^\vee$), the general structure of the first appearance of zeros is more opaque. For a case-by-case analysis at low rank it will be useful to have the expressions for $M_{p/q,L}$ where $L$ is a low multiple of $q$ (recalling that $L$ must be a multiple of $q$),
+%%%%%%
+\begin{equation}\label{eq:inadmissible_Ms}
+    \begin{split}
+        M_{p/q,2q}&=\!\!\!\sum_{(\rho|\alpha_+)=p-2}\!\!E(2\alpha_+)+\sum_{(\rho|\alpha_+)=2p-1}\!\!E(\alpha_+)~,\\
+        M_{p/q,3q}&=\!\!\!\sum_{(\rho|\alpha_+)=p-3}\!\!E(3\alpha_+)+\sum_{(\rho|\alpha_+)=3p-1}\!\!E(\alpha_+)-\sum_{(\rho|\alpha_+)=3-p}\!\!E(p\alpha_+)~,\\
+        M_{p/q,4q}&=\!\!\!\sum_{(\rho|\alpha_+)=p-4}\!\!E(4\alpha_+)+\sum_{(\rho|\alpha_+)=2p-2}\!\!E(2\alpha_+)+\sum_{(\rho|\alpha_+)=4p-1}\!\!E(\alpha_+)-\sum_{(\rho|\alpha_+)=4-p}\!\!E(p\alpha_+)~,\\
+        M_{p/q,5q}&=\!\!\!\sum_{(\rho|\alpha_+)=p-5}\!\!E(5\alpha_+)+\sum_{(\rho|\alpha_+)=5p-1}\!\!E(\alpha_+)-\sum_{(\rho|\alpha_+)=5-p}\!\!E(p\alpha_+)~.
+    \end{split}
+\end{equation}
+%%%%%%
+We recall also that $E(\lambda)$ vanishes if $\rho+\lambda$ is invariant under any Weyl reflections (\emph{i.e.}, $\rho+\lambda$ should be a regular element of $\mathfrak{h}^\ast$ for $E(\lambda)$ to be nonvanishing). These cases will turn out to be sufficient to characterize the first appearance of all inadmissible $k_{p,q}$ values for $\mathfrak{sl}_3$ and $\mathfrak{sl}_4$.
+
+To facilitate an analysis of the constraints of graded unitarity in this setting, we will make use of a generalization of the relation \eqref{eq:sumR_vs_sumMpq}:
+%%%%%%
+\begin{equation}\label{eq:sumR_vs_sumMpq_general}
+    \sum_{R=1}^L R\,\dim \mathcal{V}^{\nu}_{R,L}\,=\,\sum_{\substack{p\geqslant2,\,q\geqslant1\\(p,q)=1}}m_{p/q}(L\delta+\nu)~,
+\end{equation}
+%%%%%%
+where $\nu$ is an element of the root lattice of $\mathfrak{g}$. The unitarity requirement \eqref{eq:ChrisSignKacAKMgeneral} then takes an analogous form to the $\mathfrak{sl}_2$ case,
+%%%%%%
+\begin{equation}\label{eq:KacSignAKM}
+    \mathrm{sign} \, \big(\mathrm{det}S_{L\delta+\nu}\big)=(-1)^{\sum_{\stackrel{p\geqslant2,q\geqslant1}{(p,q)=1}}m_{p/q}(L\delta+\nu)}~.
+\end{equation}
+%%%%%%
+Recalling also that low-level graded unitarity requires that $-h^\vee\leqslant k\leqslant 0$, we have that the critical factors $(k+h^\vee)^{m_0}$ are positive. It then follows that again, when the Gorelik--Kac determinant is nonvanishing at a given affine root, only an \emph{even} number of linear factors $(k-k_{p,q})$ in the determinant may be positive.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:sl3}\texorpdfstring{$\mathfrak{sl}_3$}{sl3}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+For $\mathfrak{sl}_3$ it follows from \eqref{eq:Mp/qAnswerGeneral} and \eqref{eq:inadmissible_Ms} that the first level $L$ at which $k_{p,q}$ appears in the Gorelik--Kac determinant is given by
+%%%%%%
+\begin{equation}\label{eq:sl3cases}
+    L~=~\begin{cases}
+        3q,\qquad &p=2~,\\
+        (p-2)q~,\qquad &p\geqslant3~.
+    \end{cases}
+\end{equation}
+%%%%%%
+For the admissible cases ($p\geqslant 3$) there is a single primitive null vector that lies in the representation with highest weight $(p-2)\theta$ (the adjoint for the boundary admissible case), while for the inadmissible cases $(p=2)$ there are two primitive null states appearing in the $[3,0]$ and $[0,3]$ representations. All have roots as weights (in the latter cases, as subsets), so all levels will appear as zeroes in the determinant evaluated at a root.
+
+To orient ourselves, we compute the Gorelik--Kac determinant at levels $L=1,2,3,4$ and in the charge sector associated to a root $\alpha$ of $\mathfrak{sl}_3$,
+%%%%%%
+\begin{equation}
+\begin{adjustbox}{width=\textwidth}
+$
+\begin{aligned}
+    \mathrm{det}S_{\delta+\alpha}(k)\,\,& \propto(k-k_{3,1})~,\\
+    &\;\color{teal}{\propto (k-0)}~,\\
+    \mathrm{det}S_{2\delta+\alpha}(k) & \propto (k-k_{3,2})(k-k_{3,1})^4(k-k_{4,1})^2~,\\
+    &\;\color{teal}{\propto (k+\tfrac{3}{2})(k-0)^{4}(k-1)^2~,}\\
+    \mathrm{det}S_{3\delta+\alpha}(k) &\propto (k+h^\vee) (k-k_{3,1})^9 (k-k_{4,1})^{18}(k-k_{3,2})^{6}(k-k_{5,1})^{3}(k-k_{2,1})^{2}~,\\
+    &\;\color{teal}{\propto(k+3)(k+\tfrac{3}{2})^{6} (k+1)^{2}(k-0)^{9}(k-1)^{18}(k-2)^{3}~,}\\
+    \mathrm{det}S_{4\delta+\alpha}(k) &\propto (k+h^\vee)^{5} (k-k_{3,4})(k-k_{3,2})^{19}(k-k_{2,1})^{12}(k-k_{3,1})^{15}(k-k_{4,1})^{80}(k-k_{5,1})^{22}(k-k_{6,1})^{4}~,\\
+    &\;\color{teal}{\propto (k+3)^{5} (k+\tfrac{9}{4})(k+\tfrac{3}{2})^{19}(k+1)^{12}(k-0)^{15}(k-1)^{80}(k-2)^{22}(k-3)^{4}~.}
+\end{aligned}
+$
+\end{adjustbox}
+\end{equation}
+%%%%%%
+From these one concludes that, given the sign rule arising from graded unitarity, at level $L=1$ one requires $k\leqslant0$, and level $L=2$ one requires that if $k<0$ then $k\leqslant k_{3,2}$, at level $L=3$ one finds no new constraint, and at level $L=4$ one requires if $L<k_{3,2}$ then $k\leqslant k_{3,4}$.
+
+The pattern is reminiscent of what we saw for the $\mathfrak{sl}_2$ case, and as in that case, the argument can be generalized to all levels. The key facts about the zeroes in the $\mathfrak{sl}_3$ Gorelik--Kac determinant (evaluated at a root)---which can be verified from the above expressions for levels where roots first appear via elementary manipulation of inequalities---are as follows:
+%%%%%%
+\begin{itemize}
+    \item At level $L=3n+1$, the two least (most negative) noncritical roots are $k_{3,3n+1}$ (with unit multiplicity) and $k_{3,3n=1}$.
+    \item At level $L=3n+2$, the two least noncritical roots are $k_{3,3n+2}$ (with unit multiplicity) and $k_{3,3n+1}$. 
+    \item At level $L={3n+3}$, the least noncritical root is again $k_{3,3n+2}$.
+\end{itemize}
+%%%%%%
+Combined with the sign rule, this analysis rules out all levels other than the boundary admissible levels $k_{3,q}$, subject to the presumed $\mathfrak{R}$-filtration.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{\label{subsec:sl4}\texorpdfstring{$\mathfrak{sl}_4$}{sl4}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+For $\mathfrak{sl}_4$ we can again determine the first levels at which the various roots of the Gorelik--Kac determinant arise. From \eqref{eq:Mp/qAnswerGeneral} and \eqref{eq:inadmissible_Ms} we have the following first levels,
+%%%%%%
+\begin{equation}\label{eq:sl4cases}
+    L=\begin{cases}
+        2q~,\qquad &p=2,3~,\\
+        (p-3)q~,\qquad &p\geqslant4~.
+    \end{cases}
+\end{equation}
+%%%%%%
+For the inadmissible levels $k_{2,q}$, the corresponding primitive null vector is always in the adjoint representation, while for the inadmissible $k_{3,q}$ levels the primitive null vector is in $[0,2,0]$ representation. For the admissible levels, the primitive null has highest weight $(p-3)\theta$ (\emph{i.e.}, it is the $[(p-3),0,(p-3)]$ representation). All of these representations have the roots of $\mathfrak{sl}_4$ as weights, so these levels will all appear as zeroes of the determinant evaluated as a root.
+
+We can largely proceed as in the lower-rank cases. Here, the key facts about the order of appearance of zeroes in the Gorelik--Kac formula (in the charge-sector corresponding to a root) are as follows:
+%%%%%%
+\begin{itemize}
+    \item At level $L=4n+1$ with $n\geqslant 1$, the two least (most negative) noncritical roots are $k_{4,4n+1}$ (with unit multiplicity) and $k_{4,4n-1}$.
+    \item At level $L=4n+2$ with $n\geqslant 1$, the two least noncritical roots are $k_{2,2n+1}$ (with unit multiplicity) and $k_{4,4n+1}$. 
+    \item At level $L=4n+3$, the two least noncritical roots are $k_{4,4n+3}$ (with unit multiplicity) and $k_{2,2n+1}$.
+    \item At level $L=4n$ with $n\geqslant 1$, the least noncritical root is again $k_{4,4n+3}$.
+\end{itemize}
+%%%%%%
+Along with the Sugawara requirement that $k\geqslant -4$, this information allows us to exclude all values of $k$ other than the boundary admissible levels $k_{4,q}$ and the inadmissible levels $k_{2,2n+1}$ in the range $k\leqslant k_{2,1}=-2$.
+
+Dealing with very small values of $k$ requires a bit of bespoke analysis. At levels one and two (still in a root sector) we have
+%%%%%%
+\begin{equation}
+\begin{split}
+    \mathrm{det}S_{\delta+\alpha}(k)&\propto (k-k_{4,1})~,\\
+    &\;\color{teal}{\propto (k-0)~,}\\
+    \mathrm{det}S_{2\delta+\alpha}(k)&\propto (k-k_{2,1})(k-k_{3,1})(k-k_{4,1})^{m_{4/1}(2\delta+\alpha)}(k-k_{5,1})^{m_{5/1}(2\delta+\alpha)}~,\\
+    &\;\color{teal}{\propto (k+2)(k+1)(k-0)^{m_{4/1}(2\delta+\alpha)}(k-1)^{m_{5/1}(2\delta+\alpha)}~,}\\
+\end{split}
+\end{equation}
+%%%%%%
+By our familiar sign rule, levels $-2<k<-1$ are excluded from the level-one determinant. At level two, there is a null state giving rise to the zero at $k_{3,1}=-1$, but this is a component of the $[0,2,0]$ representation, whereas the zero at $k=k_{2,1}=-2$ is a component of the adjoint representation. Thus, by passing to a representation basis rather than a weight basis for our states we further exclude the full range $-2<k<-1$ including $k=k_{3,1}$. 
+
+The final result of this analysis is that besides the boundary admissible levels $k_{4,q}$, also the inadmissible levels $k_{2,q}$ are allowed by the GK determinant considerations to the extent that we have probed them. In actuality, while the boundary admissible levels are understood to arise from generalised Argyres--Douglas theories \cite{Xie:2016evu}, the $(2,q)$ inadmissible levels likely do not. For the first case of $k_{2,1}=-2$, in fact, it is known that the associated variety is a Dixmier sheet rather than a nilpotent orbit closure \cite{Arakawa_Moreau:2017157,arakawa2024generalized}, and at this value of the level the $\mathfrak{sl}_4$ current algebra is not quasi-lisse. It would be of considerable interest to discern whether a more granular application of the requirements of graded unitarity at these levels could rule them out (subject to the usual assumption for the $\mathfrak{R}$-filtration).
