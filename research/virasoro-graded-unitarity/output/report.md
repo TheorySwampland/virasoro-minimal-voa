@@ -1,8 +1,8 @@
 # Graded unitarity research report
 
-The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree, all-weight proof nor a counterexample. The strongest all-weight result established here is nondegeneracy and the required sign through filtration degree two, for every odd model parameter \(q\ge5\). That theorem already appears in a recent source; the unit now contains a self-contained derivation. The exploration also identifies an older equivalent conjecture and develops concrete tools for higher degree.
+The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. The strongest result is now an **analytic all-weight proof of nondegeneracy and the required signs through filtration degree three, for every odd model parameter \(q\ge5\)**. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained. The remaining problem begins at degree four.
 
-This report records the first research batch, begun on 2026-11-15 after reading [ENTRY.md](../ENTRY.md) in full. The derivation and computation below have not undergone a separate independent review.
+This report records the exploration begun on 2026-11-15. [ENTRY.md](../ENTRY.md) was read in full at the start of each batch. The derivation and computation below have not undergone a separate independent review.
 
 ## Form reduction
 
@@ -41,6 +41,28 @@ at \(q=5\). Dividing by it leaves a nondegenerate restriction. Including the vac
 
 The [proof note](../work/form/length-two.md) derives the norm from the exact stress-tensor four-point function and global-block coefficient extraction. The theorem has an antecedent in [LeanVOA v1.0, Chapter 19](https://github.com/Fedor-Popov/Lean_VOA/blob/v1.0/Notes/Textbook/chapters/L19.tex); no novelty is claimed for it. The associated [November 2026 paper](https://arxiv.org/abs/2611.06616v1) also reports a BRST transfer implication from boundary-affine graded unitarity, explicitly retaining that hypothesis as open.
 
+## All-weight theorem through degree three
+
+The [complete theorem](../work/degree-three/theorem.md) extends the conclusion to \(p\le3\) at every weight and every allowed \(q\), without depending on finite determinant data. Its two structural ingredients are the [coherent-kernel reduction](../work/triple-form/cumulant.md) and an [all-weight pair-channel bound](../work/degree-three/racah/README.md).
+
+The universal vacuum coherent kernel satisfies \(K_c=\exp(cF)\). A real, filtration-triangular, global-conformal coordinate change makes the normalized cubic Schur form
+
+\[
+\mathcal F_h(c)=c^2I+c\mathcal R+\mathcal C-\frac{m^*m}{c+r_h},
+\qquad
+\mathcal R=\sum_{i<j}r(C_{ij}),
+\]
+
+with the final term absent at odd weights. The unknown connected cubic term \(\mathcal C\) need not be calculated: the ordinary positive one-boson representation at \(c=1\) gives \(I+\mathcal R+\mathcal C\succeq0\). For \(c=-t\), the Schur correction has favorable sign, so
+
+\[
+\mathcal F_h(-t)\succeq(t+1)\bigl[(t-1)I-\mathcal R\bigr].
+\]
+
+At every \(h\ge8\), the pair bound is \(\mathcal R\preceq521I/70\), which proves strict positivity for all \(q\ge7\). At \(q=5\), the genuine singular ideal supplies a radical line in the cubic symbol space. On its oscillator-orthogonal complement, the sharper bound is \(\mathcal R\preceq87I/70\), giving strict positivity there and proving that the exhibited line is the entire kernel. The explicit scalar block at weight six and positive translation multipliers complete the proof.
+
+Since the cubic Shapovalov layer is \(c\mathcal F_h(c)\) and \(c<0\), it has precisely the required negative sign after quotienting by its genuine radical. Together with the lower-degree theorem and the form reduction, this proves the stated all-weight result.
+
 ## Lee–Yang induction lemma
 
 The weight-four null field gives the exact operator identity on \(V_5\)
@@ -51,11 +73,11 @@ The weight-four null field gives the exact operator identity on \(V_5\)
 
 If all lower-weight filtration layers have their required signs, every filtration restriction at the next weight is nondegenerate. For a vector in the restricted radical, positive modes land in lower-weight layers of the same degree. The identity becomes a sum of same-sign norms equal to zero, forcing all positive modes to annihilate the vector; simplicity then forces the vector itself to vanish.
 
-This is a conditional induction lemma, not a completed induction. For a general vector in the degree-\(p\) orthogonal layer, positive modes can land in both degree \(p\) and degree \(p-1\), which have opposite signs. The identity alone does not determine the sign at the new weight. The [full argument](../work/algebraic/energy-identity.md) records this gap and the special consequence at the first weight where a degree can occur.
+This is a conditional induction lemma, not a completed induction. For a general vector in the degree-\(p\) orthogonal layer, positive modes can land in both degree \(p\) and degree \(p-1\), which have opposite signs. The identity alone does not determine the sign at the new weight. The [full argument](../work/algebraic/energy-identity.md) records this gap and the special consequence at the first weight where a degree can occur. A subsequent [operator reduction](../work/energy/spectral-reduction.md) expresses the missing choice as a matrix Riccati branch problem and proves that projected \(L_{-2}\) alone generates each quasiprimary layer; neither fact yet selects the positive branch in higher degree.
 
 ## Exact finite result
 
-The symbolic calculation establishes a computer-assisted finite-weight theorem: the specified conclusion holds for **every odd \(q\ge5\), every \(h\le34\), and every \(p\le3\)**. The [computation note](../work/computation/README.md) supplies the argument, commands, generated factors, and certificate.
+The initial symbolic calculation established the conclusion for every odd \(q\ge5\), \(h\le34\), and \(p\le3\). It is superseded in scope by the analytic theorem above and retained as an exact computational record. The [computation note](../work/computation/README.md) supplies the original argument, commands, generated factors, and certificate.
 
 This uses more than determinant signs. After the substitution \(c=-22/5-x\), every nonexceptional factor of the relevant quasiprimary-layer determinants has coefficients of one sign. Thus it has no real zero for \(x>0\). The only additional crossing below \(-22/5\) is the simple factor \(c+68/7\) in the cubic layer at weight six. The matrix inertia is fixed by its diagonal oscillator limit as \(c\to-\infty\), then transported across intervals without degeneracy. Explicit singular vectors and their quasiprimary descendants account for the endpoint kernels at \(q=7\) and \(q=5\). The latter step is essential: a restricted null direction cannot simply be assumed to vanish in the simple VOA.
 
@@ -76,8 +98,16 @@ Several simpler proposed identifications fail. The unmodified product Bergman fo
 
 These are obstructions to specific constructions, not counterexamples to the proposition. A successful polynomial model must control the actual metric on quasiprimary multiplicity spaces.
 
+The [three-particle pair-model test](../work/pair-model/README.md) numerically rejects the product of the exact two-particle densities: after normalization at weight twelve, the weight-fourteen norm is about \(0.521864\%\) too large, with empirical standard error \(0.000373\) percentage point. A positive one-parameter connected correction removes most of this discrepancy but still misses the weight-eighteen matrix. These are numerical model tests with stated uncertainty, not interval-arithmetic proofs or counterexamples to positivity.
+
+## Alternate construction
+
+The [SLE investigation](../work/sle/README.md) identifies the correct algebraic vacuum module in the loop-measure literature, but the direct geometric reflection fails to give the required filtration sign even on the stress state. Normalizability and convergence also obstruct a direct positive integral argument. This rules out the investigated direct identification, while leaving more elaborate compressed transforms open.
+
+The [deformed-Virasoro feasibility check](../work/energy/deformation-feasibility.md) finds an alternating-sign crystal form, but that limit loses the minimal-model singular vectors. A deformation retaining the quotient would require a different limit and a filtration compatible with the deformed positive modes.
+
 ## Next step
 
-The most concrete general target is an all-weight bound on the real zeros of the degree-three restricted determinant, followed by an extension to higher degree. A determinant's sign at isolated central charges does not suffice; a successful continuity argument must exclude restriction degeneracy throughout the connecting parameter interval and control the null space at its endpoint.
+The first unresolved layer is now degree four. The [quartic continuation note](../work/degree-four/target.md) gives its exact coherent-kernel expansion and the signs of the two lower-layer Schur subtractions. The \(c=1\) comparison that closes degree three bounds the unknown quartic cumulant in the wrong direction at negative charge. A new upper bound or a factorization of the full quartic Schur form is needed. Any parameter-continuity argument must still exclude restriction degeneracy and control the singular-ideal kernels.
 
-For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could determine the currently missing layer signs. The explicit two-disk density also gives a concrete integral-model target: test a product of pair weights, or a higher-body invariant weight, against the already computed degree-three multiplicity matrix. A positive auxiliary polynomial metric only proves the conjecture after its identification with the actual Shapovalov quotient metric is established.
+For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could select the missing Riccati branch. A higher-particle integral model would need a connected interaction derived from the Virasoro identities, rather than further fitted constants. A positive auxiliary metric proves the conjecture only after its identification with the actual Shapovalov quotient metric is established.

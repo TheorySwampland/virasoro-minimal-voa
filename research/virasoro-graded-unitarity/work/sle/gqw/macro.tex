@@ -1,0 +1,216 @@
+%\usepackage{wrapfig}
+
+\usepackage[font=normal]{caption}
+\usepackage{floatrow}
+
+\usepackage{mathtools}
+\DeclarePairedDelimiter\ceil{\lceil}{\rceil}
+\DeclarePairedDelimiter\floor{\lfloor}{\rfloor}
+
+\usepackage[dvipsnames]{xcolor}
+
+\newcommand{\red}{\textcolor{red}}
+\newcommand{\blue}{\textcolor{blue}}
+\newcommand{\magenta}{\textcolor{magenta}}
+
+
+\global\long\def\bZpos{\bZ_{>0}}
+\global\long\def\bZnn{\bZ_{\geq 0}}
+\global\long\def\bRpos{\bR_{>0}}
+\global\long\def\bRnn{\bR_{\geq 0}}
+
+
+\global\long\def\tr{\mathrm{Tr}\,}
+\global\long\def\ud{\mathrm{d}}
+
+\global\long\def\domain{D}
+\global\long\def\Rsphere{\mathbb{S}^2}
+\global\long\def\circle{\mathbb{S}^1}
+
+\global\long\def\open{O}
+\global\long\def\closed{F}
+
+\global\long\def\bpt{a} %starting point of a chord
+\global\long\def\ept{b} %end point of a chord
+
+\global\long\def\np{n} %number of chords
+
+\global\long\def\link#1#2{\{#1,#2\}}
+\global\long\def\LP{\mathrm{LP}}
+\global\long\def\removeLink{/}
+
+
+\global\long\def\Hmin{\mc M}
+\global\long\def\variable{\, \cdot \,}
+
+\global\long\def\LogPartF{\mc U}
+\global\long\def\PartF{\mc Z}
+
+
+
+\global\long\def\ii{\mathfrak{i}}
+\global\long\def\ee{\mathrm{e}}
+
+\global\long\def\rfmultichord{\rho}
+\global\long\def\Catalan{C}
+
+\global\long\def\nn{r}
+
+\global\long\def\cst{\lambda}
+
+\global\long\def\confmap{\vartheta}
+
+\global\long\def\bigdisc{\ad D}
+
+\renewcommand{\liminf}{\varliminf}
+\renewcommand{\limsup}{\varlimsup}
+
+
+
+
+% Yilin's macro
+
+
+% crochet definitions
+\newcommand{\abs}[1]{\left\lvert #1 \right \rvert}
+\newcommand{\intpart}[1]{\lfloor #1 \rfloor}
+\newcommand{\brac}[1]{\left \langle #1 \right \rangle}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\normf}[2]{\norm{#2}_{\mathcal{F}^{#1}}}
+
+% abbreviation of special math font definition
+\newcommand{\mc}[1]{\mathcal{#1}}
+\newcommand{\m}[1]{\mathbb{#1}}
+\newcommand{\mt}[1]{\mathit{#1}}
+\newcommand{\mf}[1]{\mathfrak{#1}}
+
+\newcommand{\myeq}[1]{\stackrel{\mathclap{\normalfont\mbox{#1}}}{=}}
+
+
+
+% arrows definition
+\newcommand{\rar}[0]{\rightarrow}
+\newcommand{\lar}[0]{\leftarrow}
+\newcommand{\lrar}[0]{\leftrightarrow}
+\def\ssi{\Leftrightarrow}	
+\def\donc{\Rightarrow}
+
+
+% logic operators definition
+\def\cf{\textit{cf. }}
+\def\st{, \,}
+\def\ie{i.e. }
+\def\is{\overset{\mathtt{def}}{=}}
+
+
+% operatornames and abbreviation
+\renewcommand\Re{\operatorname{Re}}
+\renewcommand\Im{\operatorname{Im}}
+
+
+
+
+\def\SL{\operatorname{SL}}
+\def\PSL{\operatorname{PSL}}
+\def\SLE{\operatorname{SLE}}
+\def\ess{\operatorname{ess}}
+\def\mob{\mathrm{M\ddot{o}b}}
+\def\Diff{\operatorname{Diff}}
+\def\QS{\operatorname{QS}}
+\def\tr{\operatorname{Tr}}
+\def\Vect{\operatorname{Vect}}
+\def\Rat{\operatorname{Rat}}
+\def\Poly{\operatorname{Poly}}
+
+\def\supp{\operatorname{supp}}
+
+\def\WP{\operatorname{WP}}
+\def\Mo{M\"obius }
+\def\VMO{\operatorname{VMO}}
+\def\VMOA{\operatorname{VMOA}}
+\def\BMO{\operatorname{BMO}}
+\def\BMOA{\operatorname{BMOA}}
+
+% greek letters
+\def\a{\alpha}
+\def\b{\beta}
+\def\g{\gamma}
+\def\G{\Gamma}
+\def\d{\delta}
+\def\D{\Delta}
+\def\e{\epsilon}
+\def\z{\zeta}
+\def\t{\theta}
+\def\T{\Theta}
+\def\i{\iota}
+\def\I{\Iota}
+\def\l{\lambda}
+\def\k{\kappa}
+
+\def\L{\Lambda}
+\def\s{\sigma}
+\def\S{\Sigma}
+\def\u{\upsilon}
+\def\o{\omega}
+\def\O{\Omega}
+\def\vare{\varepsilon}
+\def\HH{{\mathbb H}}
+\def\Chat{\hat{\m{C}}}
+\def\eps{\varepsilon}
+\def\Lip{{\rm Lip}}
+\def\Rev{{\rm Rev}}
+\def\diam{{\rm diam}}
+\def\dist{{\rm dist}}
+
+
+% Other abriefs
+\def\pinf{+\infty}
+\def\dd{\mathrm{d}}
+\def\vol{\mathrm{vol}}
+
+% topological 
+\newcommand{\inter}[1]{\overset{\circ}{#1}}
+\newcommand{\ad}[1]{\overline{#1}}
+\newcommand{\inprod}[2]{\langle #1,#2 \rangle}
+
+% probabilistic functions definitions
+\def\esp{\mathbf E}
+\def\var{\mathbf{Var}}
+\def\cov{\mathbf{Cov}}
+\def\detz{\mathrm{det}_{\zeta}}
+\def\P{\m P}
+
+\def\simiid{\overset{iid}{\sim}}
+\def\convloi{\xrightarrow{\mathscr L}}
+\def\convproba{\xrightarrow{P}}
+\def\convps{\xrightarrow{as}}
+\def\nzeroun{\mathcal{N}(0,1)}
+
+
+\def\1{\mathbf{1}}
+\def\bm{B^\k}
+ \def\oc{L^\k}
+ \def\aoc{\ad {L}^\k}
+
+%Font settings
+\newcommand{\com}[1]{\textcolor{TealBlue}{#1}}
+
+
+
+ \newcommand{\splus}{{\scriptstyle +}}
+ \newcommand{\sminus}{{\scriptstyle -}}
+  \newcommand{\spm}{{\scriptstyle \pm}}
+
+  
+\newcommand{\inversion}{\iota}
+\newcommand{\emu}{{\vare \mu}}
+\newcommand{\enu}{{\vare \nu}}
+
+\newcommand{\Schwarzian}{\mathcal{S}}
+\newcommand{\Nonlinearity}{\mathcal{N}}
+
+
+\newcommand{\Loop}{\mathit{Loop}}
+
+
+\newcommand{\Div}{\mathrm{Div}}
