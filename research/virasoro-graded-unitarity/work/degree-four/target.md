@@ -1,6 +1,6 @@
 # Quartic continuation target
 
-The all-weight [degree-three theorem](../degree-three/theorem.md) leaves degree four as the first uncontrolled filtration layer. The cubic comparison does not automatically iterate: at degree four the unknown connected coefficient has the opposite sign in the desired negative-charge form. The formulas below isolate this issue without assuming quartic positivity.
+The all-weight [degree-three theorem](../degree-three/theorem.md) leaves degree four as the first incompletely controlled filtration layer. A later [Lee–Yang result](../quartic/odd-weight.md) settles its odd quasiprimary weights, while even quasiprimary weights and other model parameters remain open. The cubic comparison does not automatically iterate: at degree four the unknown connected coefficient has the opposite sign in the desired negative-charge form. The formulas below isolate this issue without assuming general quartic positivity.
 
 ## Exact expansion
 

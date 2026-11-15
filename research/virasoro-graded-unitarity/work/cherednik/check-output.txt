@@ -1,0 +1,4 @@
+K = Matrix([[14, 0], [6, 9]])
+M K - K^T M = Matrix([[0, 469/83886], [-469/83886, 0]])
+Cherednik-eigenvector pairing = -469/419430
+Unitary Cherednik Gram, ||z-w||^2=1: Matrix([[40, -12], [-12, 10]])

@@ -1,6 +1,6 @@
 # Graded unitarity research report
 
-The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. The strongest result is now an **analytic all-weight proof of nondegeneracy and the required signs through filtration degree three, for every odd model parameter \(q\ge5\)**. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained. The remaining problem begins at degree four.
+The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. The strongest uniform result is an **analytic all-weight proof through filtration degree three, for every odd model parameter \(q\ge5\)**. A further analytic result establishes the quartic quasiprimary sign at every odd quasiprimary weight for \(q=5\) and odd \(q\ge11\). Even quartic quasiprimary weights, the uncovered \(q=7,9\) cases, and higher degree remain open. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
 
 This report records the exploration begun on 2026-11-15. [ENTRY.md](../ENTRY.md) was read in full at the start of each batch. The derivation and computation below have not undergone a separate independent review.
 
@@ -63,6 +63,16 @@ At every \(h\ge8\), the pair bound is \(\mathcal R\preceq521I/70\), which proves
 
 Since the cubic Shapovalov layer is \(c\mathcal F_h(c)\) and \(c<0\), it has precisely the required negative sign after quotienting by its genuine radical. Together with the lower-degree theorem and the form reduction, this proves the stated all-weight result.
 
+## Lee–Yang quartic progress
+
+The [quartic comparison](../work/quartic/comparison/README.md) uses the exact polynomial values at \(c=1\) and \(c=-2\), together with the cluster pair bound, to reduce positivity at \(c=-22/5\) to a lower bound at \(c=-2\). Full positivity of that auxiliary form is unnecessary: a normalized lower bound \(-\eta I\), with \(\eta<7344/175\), suffices.
+
+An [exact symplectic-fermion realization](../work/fermion-anchor/kernel.md) gives \(K_c=\det(I-ZZ^*)^{-c/2}\). Its quartic vectors have positive four- and eight-fermion components and negative two- and six-fermion components. The [uniform six-fermion estimate](../work/fermion-anchor/sector-bound.md) bounds the latter six-fermion norm by \((216/7)g_4\). The remaining two-fermion part is a rank-one functional on each even-weight quasiprimary space, changed by quadratic Schur subtraction.
+
+At odd quasiprimary weights, both that two-fermion component and the quadratic lower layer vanish. The comparison therefore proves the [odd quasiprimary quartic theorem](../work/quartic/odd-weight.md), with strict oscillator lower bound \(192456/4375\) at \(q=5\). Classical freeness supplies the [actual cluster-quotient identification](../work/fermion-anchor/cluster-quotient.md), and removing the already negative cubic layer improves the bound. A weaker unrestricted six-fermion bound and the general pair bound extend this odd-quasiprimary result to every odd \(q\ge11\). The argument does not settle full odd-weight state spaces, which also contain descendants of uncontrolled even-weight quartic quasiprimaries, and does not cover \(q=7,9\).
+
+For even quasiprimary weights, the missing rank-one contribution must be bounded uniformly by a constant below \(1944/175\). Exact representative calculations at weights twenty and twenty-four lie below that allowance, but do not prove the uniform estimate. The [Schwarzian and Volterra representation](../work/fermion-anchor/volterra.md) supplies a positive integral density for the raw functional; its quadratic projection correction must also be controlled.
+
 ## Lee–Yang induction lemma
 
 The weight-four null field gives the exact operator identity on \(V_5\)
@@ -73,7 +83,7 @@ The weight-four null field gives the exact operator identity on \(V_5\)
 
 If all lower-weight filtration layers have their required signs, every filtration restriction at the next weight is nondegenerate. For a vector in the restricted radical, positive modes land in lower-weight layers of the same degree. The identity becomes a sum of same-sign norms equal to zero, forcing all positive modes to annihilate the vector; simplicity then forces the vector itself to vanish.
 
-This is a conditional induction lemma, not a completed induction. For a general vector in the degree-\(p\) orthogonal layer, positive modes can land in both degree \(p\) and degree \(p-1\), which have opposite signs. The identity alone does not determine the sign at the new weight. The [full argument](../work/algebraic/energy-identity.md) records this gap and the special consequence at the first weight where a degree can occur. A subsequent [operator reduction](../work/energy/spectral-reduction.md) expresses the missing choice as a matrix Riccati branch problem and proves that projected \(L_{-2}\) alone generates each quasiprimary layer; neither fact yet selects the positive branch in higher degree.
+This is a conditional induction lemma, not a completed induction. For a general vector in the degree-\(p\) orthogonal layer, positive modes can land in both degree \(p\) and degree \(p-1\), which have opposite signs. The identity alone does not determine the sign at the new weight. The [full argument](../work/algebraic/energy-identity.md) records this gap and the special consequence at the first weight where a degree can occur. A subsequent [operator reduction](../work/energy/spectral-reduction.md) expresses the missing choice as a matrix Riccati branch problem and proves that projected \(L_{-2}\) alone generates each quasiprimary layer. The [compressed identity](../work/energy-branch/null-mode.md) replaces all positive modes by \(L_2\) with explicit positive global-tower weights; its strict-contraction estimate remains unresolved because the lowering map depends on the unknown metric.
 
 ## Exact finite result
 
@@ -106,8 +116,12 @@ The [SLE investigation](../work/sle/README.md) identifies the correct algebraic 
 
 The [deformed-Virasoro feasibility check](../work/energy/deformation-feasibility.md) finds an alternating-sign crystal form, but that limit loses the minimal-model singular vectors. A deformation retaining the quotient would require a different limit and a filtration compatible with the deformed positive modes.
 
+The [Cherednik and AFLT investigation](../work/cherednik/README.md) gives exact obstructions to two further direct imports. The actual positive Cherednik metric on the clustering ideal differs from the canonical Virasoro layer metric, while the AFLT sign mixes the stress state with the auxiliary Heisenberg factor. These results leave new filtration-compatible transformations open.
+
+The [Ward-kernel route](../work/ward-kernel/README.md) derives an exact Hardy boundary-energy hierarchy for the canonical polynomial metric. Weighted holomorphic projections make it nonlinear and nonlocal. A finite exact mixed-moment test found no obstruction to a more general positive scalar measure in the tested range, but supplies no general existence theorem.
+
 ## Next step
 
-The first unresolved layer is now degree four. The [quartic continuation note](../work/degree-four/target.md) gives its exact coherent-kernel expansion and the signs of the two lower-layer Schur subtractions. The \(c=1\) comparison that closes degree three bounds the unknown quartic cumulant in the wrong direction at negative charge. A new upper bound or a factorization of the full quartic Schur form is needed. Any parameter-continuity argument must still exclude restriction degeneracy and control the singular-ideal kernels.
+The nearest quantitative target is the even-weight Lee–Yang quartic rank-one estimate below \(1944/175\). The [normalized integral target](../work/fermion-anchor/volterra/README.md) fixes the exact functional, projection correction, and sufficient inequality. The remaining challenge is to retain quasiprimary cancellation and clustering while bounding that integral uniformly. A completed Lee–Yang quartic proof would still leave other model parameters and higher degree; the [general quartic target](../work/degree-four/target.md) records that broader scope. Any parameter-continuity argument must exclude restriction degeneracy and control singular-ideal kernels.
 
 For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could select the missing Riccati branch. A higher-particle integral model would need a connected interaction derived from the Virasoro identities, rather than further fitted constants. A positive auxiliary metric proves the conjecture only after its identification with the actual Shapovalov quotient metric is established.

@@ -1,0 +1,74 @@
+[
+  {
+    "degree": 8,
+    "charge": 0,
+    "dimension": 31,
+    "localize": "none",
+    "positive": 31,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 1,
+    "dimension": 21,
+    "localize": "none",
+    "positive": 21,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 2,
+    "dimension": 28,
+    "localize": "none",
+    "positive": 28,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 3,
+    "dimension": 17,
+    "localize": "none",
+    "positive": 17,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 4,
+    "dimension": 23,
+    "localize": "none",
+    "positive": 23,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 5,
+    "dimension": 12,
+    "localize": "none",
+    "positive": 12,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 6,
+    "dimension": 15,
+    "localize": "none",
+    "positive": 15,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 7,
+    "dimension": 8,
+    "localize": "none",
+    "positive": 8,
+    "zero": 0
+  },
+  {
+    "degree": 8,
+    "charge": 8,
+    "dimension": 10,
+    "localize": "none",
+    "positive": 10,
+    "zero": 0
+  }
+]
