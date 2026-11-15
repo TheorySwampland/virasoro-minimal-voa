@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "method": "Exact algebraic half-Witt maps on the dual Delta^2 C[s,t] module; no metric input.",
+  "weights": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "H1_dimensions": {
+    "8": 0,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 0,
+    "14": 0
+  },
+  "full_pair_equations_verified": true,
+  "data_sha256": "19c94619bec0c015ba546b7f910682d93d3aa9dab277a684a438262cb3c82705",
+  "scope": "Only the displayed finite cohomological degrees; no tail cutoff is inferred solely from these computations.",
+  "review_status": "exact cohomological calculation; not independently reviewed"
+}

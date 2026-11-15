@@ -1,0 +1,810 @@
+{
+  "degree": 3,
+  "geometric_components": {
+    "A1": 5,
+    "point": 5
+  },
+  "finite_source": "../isolated.json",
+  "compact_image_shift_distribution": {
+    "q5": {
+      "0": 3,
+      "2": 2
+    },
+    "q7": {
+      "0": 3,
+      "2": 2
+    },
+    "q_ge_9": {
+      "0": 3,
+      "2": 2
+    }
+  },
+  "rows": [
+    {
+      "pair": [
+        [],
+        [
+          3
+        ]
+      ],
+      "component": "point",
+      "character": [
+        {
+          "a": -6,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": -4,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": -4,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 6,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 6,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 8,
+          "b": -2,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q_ge_9": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      }
+    },
+    {
+      "pair": [
+        [],
+        [
+          2,
+          1
+        ]
+      ],
+      "component": "point",
+      "character": [
+        {
+          "a": -4,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 4,
+          "b": -3,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 6,
+          "b": -2,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q7": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q_ge_9": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      }
+    },
+    {
+      "pair": [
+        [],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "component": "point",
+      "character": [
+        {
+          "a": -2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 2,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 3,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -3,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -4,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -3,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -2,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q7": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q_ge_9": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      }
+    },
+    {
+      "pair": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "component": "point",
+      "character": [
+        {
+          "a": -4,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 4,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 6,
+          "b": -1,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "hyperbolic_shift": 0
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      }
+    },
+    {
+      "pair": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "component": "point",
+      "character": [
+        {
+          "a": -2,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -3,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -1,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 7,
+        "zero": 0,
+        "hyperbolic_shift": 2
+      }
+    },
+    {
+      "pair": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "component": "A1",
+      "character": [
+        {
+          "a": -2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": 0,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 4,
+        "negative": 7,
+        "zero": 1,
+        "hyperbolic_shift": 4
+      },
+      "q7": {
+        "positive": 4,
+        "negative": 7,
+        "zero": 1,
+        "hyperbolic_shift": 4
+      },
+      "q_ge_9": {
+        "positive": 4,
+        "negative": 7,
+        "zero": 1,
+        "hyperbolic_shift": 4
+      }
+    },
+    {
+      "pair": [
+        [
+          1,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "component": "A1",
+      "character": [
+        {
+          "a": -2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "multiplicity": 1
+        },
+        {
+          "a": 4,
+          "b": 0,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      }
+    },
+    {
+      "pair": [
+        [
+          3
+        ],
+        []
+      ],
+      "component": "A1",
+      "character": [
+        {
+          "a": -4,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": -2,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 4,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 6,
+          "b": 0,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      }
+    },
+    {
+      "pair": [
+        [
+          2,
+          1
+        ],
+        []
+      ],
+      "component": "A1",
+      "character": [
+        {
+          "a": -2,
+          "b": -2,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 4
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 4
+        },
+        {
+          "a": 4,
+          "b": 1,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      }
+    },
+    {
+      "pair": [
+        [
+          1,
+          1,
+          1
+        ],
+        []
+      ],
+      "component": "A1",
+      "character": [
+        {
+          "a": 0,
+          "b": -3,
+          "multiplicity": 1
+        },
+        {
+          "a": 0,
+          "b": -2,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": -1,
+          "multiplicity": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": -1,
+          "multiplicity": 1
+        },
+        {
+          "a": 2,
+          "b": 0,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 1,
+          "multiplicity": 2
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "multiplicity": 1
+        }
+      ],
+      "q5": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q7": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      },
+      "q_ge_9": {
+        "positive": 5,
+        "negative": 6,
+        "zero": 1,
+        "hyperbolic_shift": 2
+      }
+    }
+  ]
+}

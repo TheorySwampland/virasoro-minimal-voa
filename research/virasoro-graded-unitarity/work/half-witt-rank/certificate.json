@@ -1,0 +1,53 @@
+{
+  "status": "computed",
+  "blocks": [
+    {
+      "p": 3,
+      "weight": 18,
+      "target_dimension": 7,
+      "translation_rank": 5,
+      "new_quasiprimary_dimension": 2,
+      "new_Z_rank_mod_translation": 2,
+      "cokernel_dimension": 0
+    },
+    {
+      "p": 2,
+      "weight": 8,
+      "target_dimension": 2,
+      "translation_rank": 1,
+      "new_quasiprimary_dimension": 1,
+      "new_Z_rank_mod_translation": 1,
+      "cokernel_dimension": 0
+    },
+    {
+      "p": 4,
+      "weight": 24,
+      "target_dimension": 5,
+      "translation_rank": 3,
+      "new_quasiprimary_dimension": 2,
+      "new_Z_rank_mod_translation": 2,
+      "cokernel_dimension": 0
+    },
+    {
+      "p": 5,
+      "weight": 34,
+      "target_dimension": 5,
+      "translation_rank": 3,
+      "new_quasiprimary_dimension": 2,
+      "new_Z_rank_mod_translation": 2,
+      "cokernel_dimension": 0
+    },
+    {
+      "p": 3,
+      "weight": 15,
+      "target_dimension": 3,
+      "translation_rank": 2,
+      "new_quasiprimary_dimension": 1,
+      "new_Z_rank_mod_translation": 1,
+      "cokernel_dimension": 0
+    }
+  ],
+  "rank_data_sha256": "9b4e2e01be06d2d74f597ba6f7c75690fdb6810d5f84f3d6da770676d8bc0db8",
+  "scope": "Actual lower-metric Z images modulo translation on the displayed blocks only.",
+  "review_status": "exact structural calculation; not independently reviewed"
+}

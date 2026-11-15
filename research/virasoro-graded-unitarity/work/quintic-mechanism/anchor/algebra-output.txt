@@ -1,0 +1,23 @@
+degree 1 remainder 0
+degree 2 remainder 0
+degree 3 remainder 0
+degree 4 remainder t*(t - 4)*(t - 2)*(t + 1)
+degree 5 remainder -t*(t - 4)*(t - 2)*(t + 1)*(t + 5)
+eight-current channel (4,) -7*t*(t - 4)*(t - 2)
+eight-current channel (3, 1) 0
+eight-current channel (2, 2) 3*t*(t - 2)*(t + 1)
+eight-current channel (2, 1, 1) 6*t*(t - 2)*(t + 1)
+eight-current channel (1, 1, 1, 1) t*(t + 1)*(11*t - 2)
+top channel (5,) Cartan sum 10 upper-bound difference 63*t*(t - 4)*(t - 2)
+top channel (4, 1) Cartan sum 7 upper-bound difference 0
+top channel (3, 2) Cartan sum 16/3 upper-bound difference 0
+top channel (3, 1, 1) Cartan sum 13/3 upper-bound difference 0
+top channel (2, 2, 1) Cartan sum 10/3 upper-bound difference 18*t*(t - 2)*(t + 1)
+top channel (2, 1, 1, 1) Cartan sum 2 upper-bound difference 42*t*(t - 2)*(t + 1)
+top channel (1, 1, 1, 1, 1) Cartan sum 0 upper-bound difference 12*t*(t + 1)*(9*t - 8)
+Lee-Yang top negative margin 527472/3125
+Lee-Yang interpolation margin 2623104/21875
+three-anchor sign model c**5 - 200*c**3 - 600*c**2 + 800*c
+anchor and target values [('-4', '-1024'), ('-2', '-2432'), ('1', '1'), ('-22/5', '786368/3125')]
+positive-charge sign model c**5 + 16*c**4/5 - 121*c**3/5 - 34*c**2 + 210*c
+anchor and target values [('-4', '-40'), ('-2', '-1716/5'), ('1', '156'), ('-22/5', '92004/3125')]

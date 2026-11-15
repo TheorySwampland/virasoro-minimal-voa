@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "q": 7,
+  "c": "-68/7",
+  "weight": 24,
+  "new_filtration_degrees": [
+    5,
+    6
+  ],
+  "dimensions": [
+    20,
+    1
+  ],
+  "arithmetic": "exact FLINT rational",
+  "quotient_basis": "FNO distance-two gap >=2, all parts >=2; all shorter lengths removed in each Schur complement",
+  "data_sha256": "3a29052f483a7f817d8b95e340849fc96e27ed150d1f92696fc987ca3d8d4f22",
+  "scope": "Only weight24 is computed. Prior coverage through23 uses the established lower-degree theorem and signature bootstrap; no weight25 claim is inferred.",
+  "review_status": "computer-assisted finite frontier result; not independently reviewed"
+}

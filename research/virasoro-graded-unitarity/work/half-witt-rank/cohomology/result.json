@@ -1,0 +1,962 @@
+[
+  {
+    "weight": 8,
+    "v2_weight": 6,
+    "v2_dual_monomials": [
+      "s^0 t^0"
+    ],
+    "v2_dimension": 1,
+    "F5_rank": 0,
+    "F5_F7_rank": 0,
+    "full_cocycle_rank": 0,
+    "cocycle_dimension": 1,
+    "residual_coboundary_rank": 1,
+    "H1_dimension": 0,
+    "F5": [],
+    "F7": [],
+    "full_pair_equations": [],
+    "cocycle_kernel_basis": [
+      [
+        "1"
+      ]
+    ],
+    "gauge_basis": [
+      [
+        "2/7"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "coboundary": [
+      [
+        "-82/7"
+      ]
+    ],
+    "cohomology_representatives": [],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 9,
+    "v2_weight": 7,
+    "v2_dual_monomials": [
+      "s^1 t^0"
+    ],
+    "v2_dimension": 1,
+    "F5_rank": 0,
+    "F5_F7_rank": 0,
+    "full_cocycle_rank": 0,
+    "cocycle_dimension": 1,
+    "residual_coboundary_rank": 0,
+    "H1_dimension": 1,
+    "F5": [],
+    "F7": [],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [
+      [
+        "1"
+      ]
+    ],
+    "gauge_basis": [
+      [],
+      []
+    ],
+    "coboundary": [
+      []
+    ],
+    "cohomology_representatives": [
+      {
+        "v2": [
+          "1"
+        ],
+        "components": {
+          "1": [
+            "0",
+            "0"
+          ],
+          "2": [
+            "1"
+          ],
+          "3": [
+            "-6"
+          ]
+        }
+      }
+    ],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 10,
+    "v2_weight": 8,
+    "v2_dual_monomials": [
+      "s^2 t^0",
+      "s^0 t^1"
+    ],
+    "v2_dimension": 2,
+    "F5_rank": 0,
+    "F5_F7_rank": 0,
+    "full_cocycle_rank": 0,
+    "cocycle_dimension": 2,
+    "residual_coboundary_rank": 1,
+    "H1_dimension": 1,
+    "F5": [],
+    "F7": [],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "gauge_basis": [
+      [
+        "1/6"
+      ],
+      [
+        "1/4"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "coboundary": [
+      [
+        "-10/3"
+      ],
+      [
+        "-55/4"
+      ]
+    ],
+    "cohomology_representatives": [
+      {
+        "v2": [
+          "1",
+          "0"
+        ],
+        "components": {
+          "1": [
+            "0",
+            "0"
+          ],
+          "2": [
+            "1",
+            "0"
+          ],
+          "3": [
+            "-7"
+          ],
+          "4": [
+            "21"
+          ]
+        }
+      }
+    ],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 11,
+    "v2_weight": 9,
+    "v2_dual_monomials": [
+      "s^3 t^0",
+      "s^1 t^1"
+    ],
+    "v2_dimension": 2,
+    "F5_rank": 1,
+    "F5_F7_rank": 1,
+    "full_cocycle_rank": 1,
+    "cocycle_dimension": 1,
+    "residual_coboundary_rank": 0,
+    "H1_dimension": 1,
+    "F5": [
+      [
+        "780",
+        "-1200"
+      ]
+    ],
+    "F7": [],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 4,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 3,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "-130",
+            "200"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [
+      [
+        "20",
+        "13"
+      ]
+    ],
+    "gauge_basis": [
+      [],
+      [],
+      []
+    ],
+    "coboundary": [
+      [],
+      []
+    ],
+    "cohomology_representatives": [
+      {
+        "v2": [
+          "20",
+          "13"
+        ],
+        "components": {
+          "1": [
+            "0",
+            "0",
+            "0"
+          ],
+          "2": [
+            "20",
+            "13"
+          ],
+          "3": [
+            "-108",
+            "-91"
+          ],
+          "4": [
+            "287"
+          ],
+          "5": [
+            "-574"
+          ]
+        }
+      }
+    ],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 12,
+    "v2_weight": 10,
+    "v2_dual_monomials": [
+      "s^4 t^0",
+      "s^2 t^1",
+      "s^0 t^2"
+    ],
+    "v2_dimension": 3,
+    "F5_rank": 1,
+    "F5_F7_rank": 1,
+    "full_cocycle_rank": 1,
+    "cocycle_dimension": 2,
+    "residual_coboundary_rank": 1,
+    "H1_dimension": 1,
+    "F5": [
+      [
+        "1056",
+        "-2004",
+        "300"
+      ]
+    ],
+    "F7": [],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 9,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 4,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 3,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "-176",
+            "334",
+            "-50"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 4,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "528",
+            "-1002",
+            "150"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [
+      [
+        "167",
+        "88",
+        "0"
+      ],
+      [
+        "25",
+        "0",
+        "-88"
+      ]
+    ],
+    "gauge_basis": [
+      [
+        "4/33"
+      ],
+      [
+        "2/15"
+      ],
+      [
+        "2/9"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "coboundary": [
+      [
+        "-332/165"
+      ],
+      [
+        "-154/45"
+      ],
+      [
+        "-142/9"
+      ]
+    ],
+    "cohomology_representatives": [
+      {
+        "v2": [
+          "167",
+          "88",
+          "0"
+        ],
+        "components": {
+          "1": [
+            "0",
+            "0",
+            "0"
+          ],
+          "2": [
+            "167",
+            "88",
+            "0"
+          ],
+          "3": [
+            "-975",
+            "-704"
+          ],
+          "4": [
+            "2492",
+            "2464"
+          ],
+          "5": [
+            "-4172"
+          ],
+          "6": [
+            "6258"
+          ]
+        }
+      }
+    ],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 13,
+    "v2_weight": 11,
+    "v2_dual_monomials": [
+      "s^5 t^0",
+      "s^3 t^1",
+      "s^1 t^2"
+    ],
+    "v2_dimension": 3,
+    "F5_rank": 2,
+    "F5_F7_rank": 3,
+    "full_cocycle_rank": 3,
+    "cocycle_dimension": 0,
+    "residual_coboundary_rank": 0,
+    "H1_dimension": 0,
+    "F5": [
+      [
+        "1392",
+        "-3072",
+        "888"
+      ],
+      [
+        "0",
+        "1056",
+        "-1506"
+      ]
+    ],
+    "F7": [
+      [
+        "207600",
+        "-538080",
+        "223920"
+      ]
+    ],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 10,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "target_weight": 9,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 4,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 6,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 3,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "-232",
+            "512",
+            "-148"
+          ],
+          [
+            "0",
+            "-176",
+            "251"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 4,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "812",
+            "-1968",
+            "769"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "-1730",
+            "4484",
+            "-1866"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "m": 4,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "318",
+            "-1644",
+            "984"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [],
+    "gauge_basis": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "coboundary": [
+      [],
+      [],
+      []
+    ],
+    "cohomology_representatives": [],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  },
+  {
+    "weight": 14,
+    "v2_weight": 12,
+    "v2_dual_monomials": [
+      "s^6 t^0",
+      "s^4 t^1",
+      "s^2 t^2",
+      "s^0 t^3"
+    ],
+    "v2_dimension": 4,
+    "F5_rank": 2,
+    "F5_F7_rank": 3,
+    "full_cocycle_rank": 3,
+    "cocycle_dimension": 1,
+    "residual_coboundary_rank": 1,
+    "H1_dimension": 0,
+    "F5": [
+      [
+        "1794",
+        "-4440",
+        "1836",
+        "-48"
+      ],
+      [
+        "0",
+        "1392",
+        "-2460",
+        "336"
+      ]
+    ],
+    "F7": [
+      [
+        "346320",
+        "-1096080",
+        "749880",
+        "-61680"
+      ]
+    ],
+    "full_pair_equations": [
+      {
+        "n": 1,
+        "m": 2,
+        "target_weight": 11,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "target_weight": 10,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 4,
+        "target_weight": 9,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 6,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "m": 7,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 3,
+        "target_weight": 9,
+        "matrix": [
+          [
+            "-299",
+            "740",
+            "-306",
+            "8"
+          ],
+          [
+            "0",
+            "-232",
+            "410",
+            "-56"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 4,
+        "target_weight": 8,
+        "matrix": [
+          [
+            "1196",
+            "-3424",
+            "2044",
+            "-144"
+          ],
+          [
+            "0",
+            "812",
+            "-1435",
+            "196"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "-2886",
+            "9134",
+            "-6249",
+            "514"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "m": 6,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "4472",
+            "-14606",
+            "10158",
+            "-842"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "m": 4,
+        "target_weight": 7,
+        "matrix": [
+          [
+            "286",
+            "-1810",
+            "1569",
+            "-142"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "m": 5,
+        "target_weight": 6,
+        "matrix": [
+          [
+            "-572",
+            "3620",
+            "-3138",
+            "284"
+          ]
+        ]
+      }
+    ],
+    "cocycle_kernel_basis": [
+      [
+        "1100",
+        "1339",
+        "2496",
+        "12727"
+      ]
+    ],
+    "gauge_basis": [
+      [
+        "14/143"
+      ],
+      [
+        "1/11"
+      ],
+      [
+        "6/55"
+      ],
+      [
+        "1/5"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "coboundary": [
+      [
+        "-20/13"
+      ],
+      [
+        "-103/55"
+      ],
+      [
+        "-192/55"
+      ],
+      [
+        "-89/5"
+      ]
+    ],
+    "cohomology_representatives": [],
+    "presentation_check": "The F5,F7 kernel equals the kernel of every admissible positive-half pair equation at this weight."
+  }
+]
