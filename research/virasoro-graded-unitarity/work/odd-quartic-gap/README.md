@@ -1,6 +1,6 @@
 # Odd quartic comparison
 
-**Status: analytic result, not independently reviewed.** The degree-four orthogonal quasiprimary layer has the required positive sign for \(q=9\) at every odd quasiprimary weight. This fills the \(q=9\) case left open in the earlier [odd-weight argument](../quartic/odd-weight.md). It does not address even quasiprimary weights at \(q=9\), and the corresponding \(q=7\) odd case remains open.
+**Status: analytic result, not independently reviewed.** The degree-four orthogonal quasiprimary layer has the required positive sign for \(q=9\) at every odd quasiprimary weight. This fills the \(q=9\) case left open in the earlier [odd-weight argument](../quartic/odd-weight.md). The \(q=7\) operator gap identified below was subsequently closed by [the all-weight recoupling proof](../q7-recoupling/README.md). This note does not address even quasiprimary weights.
 
 ## Completed argument
 
@@ -40,7 +40,7 @@ At \(q=9\), \(t=-c_9=46/3\), the comparison margin is exactly
 
 Thus the raw quartic form is strictly positive on every odd quasiprimary symbol. The quadratic quasiprimary is absent there. Removing the negative cubic layer increases the form, and the previously established quotient argument gives the claimed positive orthogonal layer in the simple VOA. Descendants of these odd quasiprimaries inherit its sign.
 
-## Remaining parameter seven
+## Parameter seven reduction
 
 For \(q=7\), the symbol complement is the simultaneous kernel of all lowest triple projections. At odd weight, the triangle estimate and the vanishing of disjoint pair products give only
 
@@ -48,13 +48,13 @@ For \(q=7\), the symbol complement is the simultaneous kernel of all lowest trip
 \sum P_{ij}\preceq\frac{19}{9}I.
 \]
 
-The sharper bound \(\sum P_{ij}\preceq14I/9\) would suffice. It would give \(\mathcal R_4\preceq304I/35\) and \(\sum\eta\preceq164I/35\); at \(t=68/7\), the remaining comparison margin would be
+The sharper bound \(\sum P_{ij}\preceq14I/9\), now proved in the linked recoupling work, gives \(\mathcal R_4\preceq304I/35\) and \(\sum\eta\preceq164I/35\). At \(t=68/7\), the comparison margin is
 
 \[
 \frac{23004}{245}-\frac{284}{15}\frac{164}{35}
 =\frac{19028}{3675}>0.
 \]
 
-That projector bound is not proved. The [pair reduction](pair/README.md) expresses it as a specific mixed-spin three-body inequality, with no remaining VOA normalization ambiguity. A favorable correction from eliminating the negative cubic block is another possible way to cover the gap, but no estimate using that correction was established in this batch.
+The [pair reduction](pair/README.md) expresses the projector bound as a specific mixed-spin three-body inequality. The [new proof](../q7-recoupling/kernel/sharp.md) combines exact Racah moments with a uniform tail estimate and a finite rational certificate, establishing it at every odd degree. No quantitative use of the favorable cubic Schur correction is needed.
 
 The auxiliary [exterior spectrum](exterior/spectrum.md) investigates the Gaussian map itself and suggests stronger constants. Those finite spectra are kept separate from the analytic result and are not premises of the proof above.

@@ -1,6 +1,6 @@
 # Graded unitarity research report
 
-The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. **All weights and \(p\le3\) are proved for every odd \(q\ge5\); all weights and \(p\le4\) are now proved for \(q=5\) and every odd \(q\ge11\).** The quartic proofs combine analytic estimates with exact finite certificates. At \(q=9\), every odd-weight new quartic quasiprimary layer has the required sign. The \(q=7\) quartic case, even quartic quasiprimary weights at \(q=9\), and higher degree remain open. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
+The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither a fixed-model all-degree proof nor a counterexample. **All weights and \(p\le3\) are proved for every odd \(q\ge5\); all weights and \(p\le4\) are proved for every allowed \(q\ne7\).** At \(q=7\), every odd-weight new quartic quasiprimary layer has the required sign, while even quasiprimary weights remain open. A separate analytic theorem proves all weights through any finite degree \(P\) whenever \(c\le-8192P^2\); this sufficient region does not cover arbitrarily high degree at fixed \(q\). The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
 
 This report records the exploration begun on 2026-11-15. [ENTRY.md](../ENTRY.md) was read in full at the start of each batch. The derivation and computation below have not undergone a separate independent review.
 
@@ -81,7 +81,21 @@ Classical freeness supplies the [actual cluster quotient](../work/fermion-anchor
 
 The same raw estimates also prove a [large-negative-charge quartic theorem](../work/quartic/large-q/theorem.md). Without clustering, a weaker auxiliary bound suffices for every real \(c\le-232/11\) above weight nineteen. The [low-weight determinant certificate](../work/quartic/large-q/finite/certificate.json) supplies the complementary finite range using a root-free charge interval. This proves every weight and \(p\le4\) for every odd \(q\ge11\).
 
-For \(q=9\), retaining the positive six-current sector of the \(c=1\) anchor improves the negative-sector estimate. Together with a sharper odd-weight pair bound, it proves the [odd-quasiprimary quartic result](../work/odd-quartic-gap/README.md). It does not yet settle the even quasiprimary layers. At \(q=7\), a precise mixed-spin operator inequality remains open.
+For \(q=9\), the [complete quartic theorem](../work/even-quartic/theorem.md) combines the earlier odd argument with a sharper even pair estimate and a combined quadratic Schur bound. The analytic even tail starts at weight twenty-eight. The original certificate covers weights through twenty-two, and exact positive Schur pivots at weights twenty-four and twenty-six fill the gap. The proof retains positive current sectors that earlier estimates discarded.
+
+For \(q=7\), the [sharp mixed-spin recoupling theorem](../work/q7-recoupling/README.md) proves \(K_z+K_w\preceq5I/18\), hence \(\sum P_{ij}\preceq14I/9\) on the odd clustered symbol space. An analytic Racah-resolvent tail and eleven exact finite certificates cover every odd degree. This proves the odd-quasiprimary quartic sign. At even weight a double-pair channel survives; the parity argument does not remove it.
+
+## Sufficient region at arbitrary degree
+
+The [degree-dependent negative-charge theorem](../work/uniform-degree/README.md) proves, for every integer \(P\ge1\), nondegeneracy and the required layer signs through \(p=P\) at every weight under the condition
+
+\[
+c\le-8192P^2.
+\]
+
+The [general normal-map bound](../work/general-tail/README.md) gives explicit weight-uniform constants in every degree without finite-prefix calculations. Its cycle constant is \(d_p=p![z^p]J_0(2\sqrt z)^{-2}\le(23/9)p!\). In normalized finite-degree Fock spaces, the exact Gaussian cycle expansion approaches the alternating oscillator involution uniformly. The real triangular Bochner map also approaches its tangent embedding. Their combined operator error is strictly below one, fixing every prefix's inertia and proving all the required signs.
+
+For the models in the question, this applies whenever \(3q-13+12/q\ge8192P^2\). The quantifier is significant: it allows arbitrary finite \(P\), but increasing \(P\) eventually violates the condition at any fixed \(q\). The [linear-gap analysis](../work/uniform-degree/linear-gap/README.md) explains the quadratic loss in this absolute-norm method. A [moment obstruction](../work/uniform-degree/interpolation-obstruction.md) also prevents a simple universal positive-anchor interpolation from extending the quartic template to all degrees.
 
 ## Lee–Yang induction lemma
 
@@ -134,6 +148,6 @@ The proposed abstract energy-equation closure also has a [concrete limitation](.
 
 ## Next step
 
-The former Lee–Yang scalar-bound bottleneck is closed. Concrete remaining quartic targets are the \(q=7\) inequality \(K_z+K_w\preceq5I/18\) on the [specified mixed-spin cluster space](../work/odd-quartic-gap/pair/README.md), and the even-quasiprimary \(q=9\) layers. A broader route must control all filtration degrees, including \(p\ge5\); the determinant/cumulant structure and exact FNO algebra may support such an argument. Any parameter-continuity argument must exclude restriction degeneracy and control singular-ideal kernels.
+The remaining quartic case is even quasiprimary weight at \(q=7\). The [target note](../work/even-quartic/parameter-seven-target.md) isolates its surviving double-pair channel and explains why the odd argument does not apply. The full objective also requires every higher degree at every fixed model parameter. The explicit degree-dependent criterion is a new uniform tool, but it does not replace the needed control of singular-ideal quotients outside its region. Any parameter-continuity argument must exclude restriction degeneracy and control those kernels.
 
 For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could select the missing Riccati branch. A higher-particle integral model would need a connected interaction derived from the Virasoro identities, rather than further fitted constants. A positive auxiliary metric proves the conjecture only after its identification with the actual Shapovalov quotient metric is established.

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "arithmetic": "exact FLINT rational",
+  "q": 9,
+  "central_charge": "-46/3",
+  "new_quasiprimary_weights": [
+    24,
+    26
+  ],
+  "quartic_dimensions": [
+    10,
+    12
+  ],
+  "conclusion": "The universal quasiprimary length<=4 restrictions are nondegenerate; the new quartic Schur forms are positive definite.",
+  "quotient_argument": "Restricted nondegeneracy forces zero intersection with the full Shapovalov radical at these quasiprimary weights.",
+  "existing_prefix_weights": [
+    0,
+    22
+  ],
+  "q9_data_sha256": "0202a4ad656e08a40054748eb27a11333e8a8516746f6d45091887844bb10398",
+  "existing_scan_sha256": "71ffb4ceb13babfd3805d988fb7de5297564fce47284c7ea8d7f7866c733815e",
+  "scope": "This completes only the two missing even quasiprimary checks; the separate odd-weight and h>=28 analytic arguments supply the rest.",
+  "review_status": "computer-assisted proof prefix; not independently reviewed"
+}

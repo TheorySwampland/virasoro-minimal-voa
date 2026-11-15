@@ -1,6 +1,6 @@
 # Odd clustered pair reduction
 
-**Status: exact operator reduction and the bound \(19/9\) are proved below; the sharper bound \(14/9\) remains conjectural.** Proving that sharper estimate would complete the odd quasiprimary quartic argument for \(q=7\), using the [combined anchor estimate](../exterior/analytic.md). The reduction does not use a finite-weight unitarity scan.
+**Status: exact operator reduction; the sharp bound \(14/9\) is now proved in [the Racah argument](../../q7-recoupling/racah/README.md), not independently reviewed.** Together with the [combined anchor estimate](../exterior/analytic.md), it completes the odd quasiprimary quartic argument for \(q=7\). The reduction below is algebraic. The bound uses an exact rational tail covering every odd degree from 29 onward, with exact finite certificates for the remainder.
 
 ## Space
 
@@ -101,11 +101,11 @@ This is the same three-particle recoupling coefficient as in the cubic calculati
 K_z+K_w\preceq\frac59I,\qquad A\preceq\frac{19}{9}I.
 \]
 
-The unresolved step is the factor-of-two improvement for the sum. The two operators are not mutually orthogonal projections, so their separate bounds cannot simply be replaced by a maximum.
+Obtaining the factor-of-two improvement for the sum requires the [Racah resolvent argument](../../q7-recoupling/racah/README.md). The two operators are not mutually orthogonal projections, so their separate bounds cannot simply be replaced by a maximum.
 
 The same rigorous \(19/9\) estimate follows from the triangle relation: on a triple-ground-free vector, each triple's pair sum \(A_T\) obeys \(A_T^2\preceq(14/9)A_T\). Disjoint products vanish at odd total degree, giving \(A^2=\sum_TA_T^2-A\preceq(19/9)A\).
 
-## Conditional quartic margin
+## Quartic margin
 
 For \(t=-c_7=68/7\), the combined-anchor constant is \(\gamma=18+10/(t+1)=284/15\). The elementary pair bounds give
 
@@ -115,7 +115,7 @@ For \(t=-c_7=68/7\), the combined-anchor constant is \(\gamma=18+10/(t+1)=284/15
 \sum_{i<j}\eta(C_{ij})\preceq\frac97I+\frac{153}{70}A.
 \]
 
-If \(A\preceq14I/9\), these become \(\mathcal R_4\preceq304I/35\) and \(\sum\eta\preceq164I/35\). The resulting normalized quartic lower bound is strictly positive:
+The proved bound \(A\preceq14I/9\) gives \(\mathcal R_4\preceq304I/35\) and \(\sum\eta\preceq164I/35\). The resulting normalized quartic lower bound is strictly positive:
 
 \[
 6(t-2)\left(t+1-\frac{304}{35}\right)
@@ -123,4 +123,4 @@ If \(A\preceq14I/9\), these become \(\mathcal R_4\preceq304I/35\) and \(\sum\eta
 =\frac{19028}{3675}>0.
 \]
 
-More generally any uniform bound \(A\preceq aI\) with \(a<36395/23057\approx1.57848\) suffices. The proved value \(19/9\) does not meet this threshold. No all-weight proof of the sharper transfer-operator inequality has been obtained in this batch.
+More generally any uniform bound \(A\preceq aI\) with \(a<36395/23057\approx1.57848\) suffices. The elementary value \(19/9\) does not meet this threshold; the sharp Racah estimate does. Including the quartic prefactor \(t(t+1)/6\) gives the raw oscillator lower bound \(646952/7203\).

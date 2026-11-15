@@ -1,6 +1,6 @@
 # Quartic continuation target
 
-Degree four remains incompletely controlled, but the [Lee–Yang theorem](../quartic/lee-yang-theorem.md) and [large-negative-charge theorem](../quartic/large-q/theorem.md) now cover every weight at \(q=5\) and odd \(q\ge11\). The [parameter-nine argument](../odd-quartic-gap/README.md) covers its odd quasiprimary layers. This note retains the exact expansion that exposed the obstacle to directly iterating the cubic proof; the completed cases overcome it using two anchors and certified scalar bounds. The \(q=7\) case, even quasiprimary weights at \(q=9\), and higher degree remain open.
+The only remaining degree-four case is [even quasiprimary weight at \(q=7\)](../even-quartic/parameter-seven-target.md). The [Lee–Yang theorem](../quartic/lee-yang-theorem.md), [parameter-nine theorem](../even-quartic/theorem.md), and [large-negative-charge theorem](../quartic/large-q/theorem.md) prove the proposition through filtration degree four at every weight for \(q=5,9\) and odd \(q\ge11\). The [sharp recoupling theorem](../q7-recoupling/README.md) completes odd quasiprimary weights at \(q=7\). These results await independent review. This note retains the exact expansion that exposed the obstacle to directly iterating the cubic proof; the completed cases overcome it using two anchors and certified bounds. Higher filtration degree remains part of the original goal.
 
 ## Exact expansion
 
@@ -43,6 +43,8 @@ The positive \(c=1\) Fock form bounds \(F_{44}\) from below by the negative of t
 
 ## Next mechanism
 
-One route is an upper bound for the connected quartic operator, together with control of the unfavorable quadratic Schur subtraction. Another is a factorization using the full positive-charge Gram matrix that preserves the signs of both elimination steps. Either argument must act on quasiprimary multiplicity spaces and respect the singular-ideal quotient at \(q=5,7,9\). The [higher-degree pair bound](../degree-three/next-target.md) already controls the pair part on the Lee–Yang clustering sector by \(\binom p2(29/70)I\); the connected term is the missing part.
+The [parameter-seven even target](../even-quartic/parameter-seven-target.md) isolates the surviving double-pair channel and its coupling to the kernel of the double-diagonal restriction. The odd-degree recoupling argument does not remove that channel. Retaining positive normal-normal contributions or the favorable cubic Schur correction may control it.
+
+An upper bound for the connected quartic operator, together with control of the unfavorable quadratic Schur subtraction, remains another possible route. A factorization using the full positive-charge Gram matrix would need to preserve the signs of both elimination steps. Any general argument must act on quasiprimary multiplicity spaces and respect the singular-ideal quotient. For higher degree, the [pair bound](../degree-three/next-target.md) already controls the pair part on the Lee–Yang clustering sector by \(\binom p2(29/70)I\); the higher connected terms still need control.
 
 For the Lee–Yang model, the already derived positive two-particle disk density does not simply multiply into the three-particle metric; the [pair-model calculation](../pair-model/README.md) records the discrepancy. A general integral construction therefore needs a connected interaction fixed by the Virasoro identities, rather than additional fitted constants. This remains an alternative to bounding the quartic cumulants.

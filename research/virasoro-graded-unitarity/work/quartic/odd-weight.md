@@ -1,6 +1,6 @@
 # Odd quasiprimary quartic positivity
 
-**Status: analytic partial result, not independently reviewed.** This original argument covers odd quasiprimary weights at \(q=5\) and odd \(q\ge11\). It is now subsumed in those cases by the [Lee–Yang](lee-yang-theorem.md) and [large-negative-charge](large-q/theorem.md) all-weight quartic theorems. A [separate argument](../odd-quartic-gap/README.md) also proves the odd quasiprimary case at \(q=9\). An odd-quasiprimary argument alone does not control full odd-weight spaces, which also contain descendants of even-weight quasiprimaries.
+**Status: the odd quasiprimary quartic case is complete for every odd \(q\ge5\), not independently reviewed.** This original derivation covers \(q=5\) and odd \(q\ge11\); the later [Lee–Yang](lee-yang-theorem.md) and [large-negative-charge](large-q/theorem.md) theorems cover every weight in those cases. The [parameter-nine theorem](../even-quartic/theorem.md) now proves the proposition through filtration degree four at every weight, and the [sharp recoupling theorem](../q7-recoupling/README.md) completes the \(q=7\) odd quasiprimary case. Only [even quasiprimary weights at \(q=7\)](../even-quartic/parameter-seven-target.md) remain in degree four. An odd-quasiprimary argument alone does not control full odd-weight spaces, which also contain descendants of even-weight quasiprimaries.
 
 ## Statement and quotient
 
@@ -92,4 +92,4 @@ At even quasiprimary weight, both the two-fermion component and the quadratic qu
 \frac{7344}{175}-\frac{216}{7}=\frac{1944}{175}.
 \]
 
-That direct corrected two-fermion bound remains unproved, but the later [combined-sector proof](lee-yang-theorem.md) bypasses it and settles every Lee–Yang quartic weight. The [large-negative-charge proof](large-q/theorem.md) also settles every quartic weight for odd \(q\ge11\), and the separate parameter-nine result covers its odd quasiprimary layers. The remaining quartic cases are \(q=7\) and even quasiprimary weights at \(q=9\).
+That direct corrected two-fermion bound remains unproved, but the later [combined-sector proof](lee-yang-theorem.md) bypasses it and settles every Lee–Yang quartic weight. The [large-negative-charge proof](large-q/theorem.md) and [parameter-nine theorem](../even-quartic/theorem.md) also settle every quartic weight in their respective cases. With the [\(q=7\) odd quasiprimary proof](../q7-recoupling/README.md) complete, the sole degree-four frontier is [even quasiprimary weight at \(q=7\)](../even-quartic/parameter-seven-target.md), where a double-pair channel survives the cluster quotient. Higher filtration degree remains part of the original research goal.

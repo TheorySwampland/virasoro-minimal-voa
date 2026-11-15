@@ -1,6 +1,6 @@
 # Research status
 
-The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. All weights and \(p\le3\) are proved for every odd \(q\ge5\). All weights and \(p\le4\) are now proved for \(q=5\) and every odd \(q\ge11\), using analytic estimates plus exact finite certificates. At \(q=9\), the new quartic quasiprimary sign is proved at every odd quasiprimary weight. The \(q=7\) quartic case, even quartic quasiprimary weights at \(q=9\), and higher degree remain open. All new arguments await independent review.
+The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. All weights and \(p\le3\) are proved for every odd \(q\ge5\). All weights and \(p\le4\) are proved for every allowed \(q\ne7\); at \(q=7\), every odd-weight new quartic quasiprimary layer is proved positive, while the even quasiprimary case remains open. An additional analytic theorem covers every finite degree \(P\) and every weight when \(c\le-8192P^2\). Its degree-dependent range does not prove the fixed-\(q\), all-degree proposition. All new arguments await independent review.
 
 Start with the [research report](output/report.md). The main reduction identifies the specified two-point problem exactly with the vacuum case of Kaufmann's 1994 filtered-sign conjecture.
 
@@ -23,7 +23,10 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Quartic target](work/degree-four/target.md) | Exact next-layer expansion and the sign reversal preventing automatic iteration of the cubic proof. |
 | [Lee–Yang quartic theorem](work/quartic/lee-yang-theorem.md) | Every weight and \(p\le4\) at \(q=5\); analytic tail plus exact scalar prefix and Schur comparison. |
 | [Large-parameter quartic theorem](work/quartic/large-q/theorem.md) | Every weight and \(p\le4\) for all real \(c\le-232/11\), hence every odd \(q\ge11\). |
-| [Parameter-nine odd theorem](work/odd-quartic-gap/README.md) | Every odd-weight new quartic quasiprimary at \(q=9\), and an explicit remaining mixed-spin bound for \(q=7\). |
+| [Parameter-nine quartic theorem](work/even-quartic/theorem.md) | Every weight and \(p\le4\) at \(q=9\), joining the analytic odd result, even tail, and exact missing prefix. |
+| [Parameter-seven odd theorem](work/q7-recoupling/README.md) | Sharp mixed-spin bound and every odd-weight quartic quasiprimary at \(q=7\); the even double-pair channel remains. |
+| [Degree-dependent region](work/uniform-degree/README.md) | Every finite degree \(P\), all weights, and real \(c\le-8192P^2\), with no weight prefix. |
+| [All-degree normal map](work/general-tail/README.md) | Explicit weight-uniform operator bounds at every degree and the exact Bessel cycle constants. |
 | [Initial odd quartic theorem](work/quartic/odd-weight.md) | Earlier odd-quasiprimary result, now subsumed in the complete quartic statements at \(q=5\) and odd \(q\ge11\). |
 | [Quartic comparison](work/quartic/comparison/README.md) | Exact two-anchor reduction to a bound at \(c=-2\), with representative exact calculations in the parent directory. |
 | [Fermion sector bound](work/fermion-anchor/sector-bound.md) | Uniform negative six-fermion bound \(216/7\) used in the quartic proof. |
@@ -35,10 +38,12 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Compressed energy](work/energy-branch/null-mode.md) | Reduction of the full quasiprimary energy identity to a weighted \(L_2\) contraction problem. |
 | [Cherednik and AFLT](work/cherednik/README.md) | Exact obstructions to importing the canonical positive Cherednik form or the auxiliary-Heisenberg AFLT sign. |
 | [Closure obstruction](work/branch-closure/one-particle-obstruction.md) | A smaller-character compression satisfies both Virasoro halves and the energy equation but fails a mixed commutator; full FNO growth is essential. |
+| [Interpolation obstruction](work/uniform-degree/interpolation-obstruction.md) | Why universal positive-anchor interpolation retaining only the two highest coefficients cannot automatically extend the quartic method. |
+| [Remaining quartic target](work/even-quartic/parameter-seven-target.md) | The surviving even \(q=7\) double-pair channel and concrete possible reductions. |
 
 ## Continuation
 
-Read ENTRY.md in full on resumption. Reuse completed proofs and certificates. The former Lee–Yang scalar-bound bottleneck is closed; do not repeat its prefix or tail calculations. Concrete remaining quartic targets are the \(q=7\) mixed-spin estimate \(K_z+K_w\preceq5I/18\) on the specified cluster space and even quasiprimary weights at \(q=9\). For an all-degree route, the determinant/cumulant structure and exact FNO algebra remain available, but the energy equation and the two Virasoro halves alone do not force mixed closure. The full objective still includes every \(q\), weight, and filtration degree, in particular \(p\ge5\).
+Read ENTRY.md in full on resumption. Reuse completed proofs and certificates: the scalar bottleneck, \(q=9\) quartic case, and odd \(q=7\) mixed-spin estimate are closed. The remaining quartic case is even quasiprimary weight at \(q=7\); its double-pair channel survives, so the odd restriction argument cannot be reused. For an all-degree route, the explicit negative-charge criterion now covers arbitrary finite degree, but its quadratic threshold leaves the fixed-model high-degree range uncontrolled. Exact singular-ideal relations and FNO growth remain essential. The full objective still includes every \(q\), weight, and filtration degree, in particular \(p\ge5\).
 
 All computations and research subagents in this batch have finished; no background job needs resuming.
 
