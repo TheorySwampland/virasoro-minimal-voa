@@ -56,4 +56,4 @@ The saved rational LDL pivots are strictly positive. The full universal quasipri
 
 Every quasiprimary weight is now covered by the analytic odd argument, the analytic even tail, or the exact finite prefix. The global decomposition respects the filtration and has positive descendant norm multipliers. Thus the signs and nondegeneracy hold on every full weight space. The comparison with \(B_h\) completes the stated theorem.
 
-This joins the existing all-weight quartic results for \(q=5\) and odd \(q\ge11\). Only the even-quasiprimary quartic problem at \(q=7\) remains within degree four. The full research goal still requires all higher filtration degrees for every allowed \(q\).
+Together with the all-weight quartic results for \(q=5\), odd \(q\ge11\), and the completed [parameter-seven theorem](../q7-even-sector/theorem.md), this establishes the prescribed proposition through degree four for every odd \(q\ge5\). These results await independent review. The full research goal still requires filtration degree \(p\ge5\) for every allowed \(q\).

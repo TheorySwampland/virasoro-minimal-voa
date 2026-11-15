@@ -1,6 +1,6 @@
 # Odd quasiprimary quartic positivity
 
-**Status: the odd quasiprimary quartic case is complete for every odd \(q\ge5\), not independently reviewed.** This original derivation covers \(q=5\) and odd \(q\ge11\); the later [Lee–Yang](lee-yang-theorem.md) and [large-negative-charge](large-q/theorem.md) theorems cover every weight in those cases. The [parameter-nine theorem](../even-quartic/theorem.md) now proves the proposition through filtration degree four at every weight, and the [sharp recoupling theorem](../q7-recoupling/README.md) completes the \(q=7\) odd quasiprimary case. Only [even quasiprimary weights at \(q=7\)](../even-quartic/parameter-seven-target.md) remain in degree four. An odd-quasiprimary argument alone does not control full odd-weight spaces, which also contain descendants of even-weight quasiprimaries.
+**Status: degree four is complete at every weight for every odd \(q\ge5\), pending independent review.** This original odd-quasiprimary derivation covers \(q=5\) and odd \(q\ge11\); the later [Lee–Yang](lee-yang-theorem.md) and [large-negative-charge](large-q/theorem.md) theorems cover every weight in those cases. The [parameter-nine theorem](../even-quartic/theorem.md) and [parameter-seven theorem](../q7-even-sector/theorem.md) complete the other models. The latter incorporates the [sharp odd recoupling argument](../q7-recoupling/README.md) preserved separately. An odd-quasiprimary argument alone does not control full odd-weight spaces, which also contain descendants of even-weight quasiprimaries. The remaining research frontier is filtration degree \(p\ge5\).
 
 ## Statement and quotient
 
@@ -84,7 +84,7 @@ on every nonlowest quartic quasiprimary; all nonzero odd-weight quartic quasipri
 
 The left side is increasing on this range. Thus the raw quartic form is positive on the entire odd-weight quasiprimary symbol space for every odd \(q\ge11\). Removing the negative cubic layer improves it. Any full-module radical would be contained in the restricted radical, which is zero here, so the conclusion passes to the simple quotient without an additional relation. This proves the asserted extension to these model parameters.
 
-## Remaining even weight
+## Even-weight continuation
 
 At even quasiprimary weight, both the two-fermion component and the quadratic quasiprimary subtraction are present. The same argument would work if their combined rank-one negative contribution were bounded uniformly by any constant strictly smaller than
 
@@ -92,4 +92,4 @@ At even quasiprimary weight, both the two-fermion component and the quadratic qu
 \frac{7344}{175}-\frac{216}{7}=\frac{1944}{175}.
 \]
 
-That direct corrected two-fermion bound remains unproved, but the later [combined-sector proof](lee-yang-theorem.md) bypasses it and settles every Lee–Yang quartic weight. The [large-negative-charge proof](large-q/theorem.md) and [parameter-nine theorem](../even-quartic/theorem.md) also settle every quartic weight in their respective cases. With the [\(q=7\) odd quasiprimary proof](../q7-recoupling/README.md) complete, the sole degree-four frontier is [even quasiprimary weight at \(q=7\)](../even-quartic/parameter-seven-target.md), where a double-pair channel survives the cluster quotient. Higher filtration degree remains part of the original research goal.
+That direct corrected two-fermion bound remains unproved, but the later [combined-sector proof](lee-yang-theorem.md) bypasses it and settles every Lee–Yang quartic weight. The [large-negative-charge proof](large-q/theorem.md), [parameter-nine theorem](../even-quartic/theorem.md), and [parameter-seven theorem](../q7-even-sector/theorem.md) settle every quartic weight in the remaining cases. The parameter-seven proof treats the surviving double-pair channel separately and joins its analytic even tail to exact finite certificates. Filtration degree \(p\ge5\) remains part of the original research goal.

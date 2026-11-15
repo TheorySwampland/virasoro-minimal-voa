@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "q": 7,
+  "central_charge": "-68/7",
+  "new_even_quasiprimary_weights": [
+    24,
+    26,
+    28
+  ],
+  "arithmetic": "exact rational and rational-polynomial",
+  "cluster_dimensions": [
+    9,
+    11,
+    13
+  ],
+  "conclusion": "The quartic Schur form has exactly the triple-channel radical and is positive definite on its oscillator-orthogonal cluster complement.",
+  "double_pair_scalar_schur_positive": true,
+  "data_sha256": "588ebb9a2ca325064ff62b3ac1037db8e40de199dc124c872e43d757a397475d",
+  "scope": "Only the requested new structural sample weights; no all-weight rational fit or analytic sign claim is inferred.",
+  "review_status": "exact exploration result; not independently reviewed"
+}

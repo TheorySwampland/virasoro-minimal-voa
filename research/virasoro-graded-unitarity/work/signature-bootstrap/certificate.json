@@ -1,0 +1,228 @@
+{
+  "q": 5,
+  "source": "virasoro-graded-unitarity/work/algebraic/signature-comparison.json",
+  "source_sha256": "229fccfc054369a25027c2acb54c377fbc0b263b2edae3c58028115189e01df6",
+  "source_record_completed": true,
+  "new_full_filtration_weight_range": [
+    23,
+    43
+  ],
+  "bootstrap_signature_range": [
+    30,
+    43
+  ],
+  "rows": [
+    {
+      "weight": 30,
+      "dimension_by_length": [
+        0,
+        1,
+        13,
+        37,
+        23,
+        1,
+        0
+      ],
+      "kent_signature": -3,
+      "signed_dimension": -3,
+      "match": true
+    },
+    {
+      "weight": 31,
+      "dimension_by_length": [
+        0,
+        1,
+        13,
+        40,
+        27,
+        1,
+        0
+      ],
+      "kent_signature": -2,
+      "signed_dimension": -2,
+      "match": true
+    },
+    {
+      "weight": 32,
+      "dimension_by_length": [
+        0,
+        1,
+        14,
+        44,
+        34,
+        2,
+        0
+      ],
+      "kent_signature": 1,
+      "signed_dimension": 1,
+      "match": true
+    },
+    {
+      "weight": 33,
+      "dimension_by_length": [
+        0,
+        1,
+        14,
+        48,
+        39,
+        3,
+        0
+      ],
+      "kent_signature": 1,
+      "signed_dimension": 1,
+      "match": true
+    },
+    {
+      "weight": 34,
+      "dimension_by_length": [
+        0,
+        1,
+        15,
+        52,
+        47,
+        5,
+        0
+      ],
+      "kent_signature": 4,
+      "signed_dimension": 4,
+      "match": true
+    },
+    {
+      "weight": 35,
+      "dimension_by_length": [
+        0,
+        1,
+        15,
+        56,
+        54,
+        7,
+        0
+      ],
+      "kent_signature": 5,
+      "signed_dimension": 5,
+      "match": true
+    },
+    {
+      "weight": 36,
+      "dimension_by_length": [
+        0,
+        1,
+        16,
+        61,
+        64,
+        10,
+        0
+      ],
+      "kent_signature": 8,
+      "signed_dimension": 8,
+      "match": true
+    },
+    {
+      "weight": 37,
+      "dimension_by_length": [
+        0,
+        1,
+        16,
+        65,
+        72,
+        13,
+        0
+      ],
+      "kent_signature": 9,
+      "signed_dimension": 9,
+      "match": true
+    },
+    {
+      "weight": 38,
+      "dimension_by_length": [
+        0,
+        1,
+        17,
+        70,
+        84,
+        18,
+        0
+      ],
+      "kent_signature": 12,
+      "signed_dimension": 12,
+      "match": true
+    },
+    {
+      "weight": 39,
+      "dimension_by_length": [
+        0,
+        1,
+        17,
+        75,
+        94,
+        23,
+        0
+      ],
+      "kent_signature": 12,
+      "signed_dimension": 12,
+      "match": true
+    },
+    {
+      "weight": 40,
+      "dimension_by_length": [
+        0,
+        1,
+        18,
+        80,
+        108,
+        30,
+        0
+      ],
+      "kent_signature": 15,
+      "signed_dimension": 15,
+      "match": true
+    },
+    {
+      "weight": 41,
+      "dimension_by_length": [
+        0,
+        1,
+        18,
+        85,
+        120,
+        37,
+        0
+      ],
+      "kent_signature": 15,
+      "signed_dimension": 15,
+      "match": true
+    },
+    {
+      "weight": 42,
+      "dimension_by_length": [
+        0,
+        1,
+        19,
+        91,
+        136,
+        47,
+        1
+      ],
+      "kent_signature": 17,
+      "signed_dimension": 17,
+      "match": true
+    },
+    {
+      "weight": 43,
+      "dimension_by_length": [
+        0,
+        1,
+        19,
+        96,
+        150,
+        57,
+        1
+      ],
+      "kent_signature": 16,
+      "signed_dimension": 16,
+      "match": true
+    }
+  ],
+  "passed": true,
+  "scope": "Dimension/signature extraction; analytic nondegeneracy and sign deduction in README.md."
+}

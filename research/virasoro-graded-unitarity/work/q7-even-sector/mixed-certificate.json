@@ -1,0 +1,29 @@
+{
+  "weight_endpoint": 30,
+  "cycle_constant": "17585/3",
+  "P_G_endpoint": "3257240374960",
+  "G_shift": [
+    529035206400,
+    2481708240,
+    4365132,
+    3412,
+    1
+  ],
+  "log_derivative_shift": [
+    42945343200,
+    150204960,
+    175056,
+    68
+  ],
+  "squared_norm_bound": "8510704139596800/6884050132350391",
+  "checks": {
+    "G_shift_positive": true,
+    "log_derivative_shift_positive": true,
+    "log_30_less_than_7_over_2": true,
+    "e_less_than_11_over_4": true,
+    "exponential_endpoint_less_than_3": true,
+    "norm_endpoint_less_than_5_over_4": true,
+    "cluster_projection_factor": true
+  },
+  "passed": true
+}

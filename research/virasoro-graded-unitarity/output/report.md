@@ -1,6 +1,6 @@
 # Graded unitarity research report
 
-The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither a fixed-model all-degree proof nor a counterexample. **All weights and \(p\le3\) are proved for every odd \(q\ge5\); all weights and \(p\le4\) are proved for every allowed \(q\ne7\).** At \(q=7\), every odd-weight new quartic quasiprimary layer has the required sign, while even quasiprimary weights remain open. A separate analytic theorem proves all weights through any finite degree \(P\) whenever \(c\le-8192P^2\); this sufficient region does not cover arbitrarily high degree at fixed \(q\). The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
+The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither a fixed-model all-degree proof nor a counterexample. **All weights and \(p\le4\) are proved for every odd \(q\ge5\).** At \(q=5\), every filtration degree is also proved through weight 43. A separate analytic theorem proves all weights through any finite degree \(P\) whenever \(c\le-8192P^2\); this sufficient region does not cover arbitrarily high degree at fixed \(q\). New cluster-exclusion bounds and an exact positive quotient reference address the all-degree problem, but the required comparison with the actual form remains missing. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
 
 This report records the exploration begun on 2026-11-15. [ENTRY.md](../ENTRY.md) was read in full at the start of each batch. The derivation and computation below have not undergone a separate independent review.
 
@@ -83,7 +83,7 @@ The same raw estimates also prove a [large-negative-charge quartic theorem](../w
 
 For \(q=9\), the [complete quartic theorem](../work/even-quartic/theorem.md) combines the earlier odd argument with a sharper even pair estimate and a combined quadratic Schur bound. The analytic even tail starts at weight twenty-eight. The original certificate covers weights through twenty-two, and exact positive Schur pivots at weights twenty-four and twenty-six fill the gap. The proof retains positive current sectors that earlier estimates discarded.
 
-For \(q=7\), the [sharp mixed-spin recoupling theorem](../work/q7-recoupling/README.md) proves \(K_z+K_w\preceq5I/18\), hence \(\sum P_{ij}\preceq14I/9\) on the odd clustered symbol space. An analytic Racah-resolvent tail and eleven exact finite certificates cover every odd degree. This proves the odd-quasiprimary quartic sign. At even weight a double-pair channel survives; the parity argument does not remove it.
+For \(q=7\), the [complete quartic theorem](../work/q7-even-sector/theorem.md) closes the final model parameter. The [sharp mixed-spin estimate](../work/q7-recoupling/README.md) supplies every odd quasiprimary weight. At even weight, the [exact cluster compression](../work/q7-even-recoupling/README.md) isolates one surviving double-pair line and proves a uniform positive bound on its complementary kernel. A rational \(Q_4Q_4\) four-point function gives a positive line norm. The mixed functional splits into two small smooth terms and one endpoint integral; an analytic endpoint tail and nineteen exact scalar bounds control the coupling. A two-block Schur estimate proves positivity for every even weight at least thirty, and the initial certificate plus the new exact cases at 24, 26, and 28 cover the remaining prefix. This proof keeps the actual quotient projection and consistent representatives throughout; it does not extend the odd parity argument to the surviving even channel.
 
 ## Sufficient region at arbitrary degree
 
@@ -96,6 +96,21 @@ c\le-8192P^2.
 The [general normal-map bound](../work/general-tail/README.md) gives explicit weight-uniform constants in every degree without finite-prefix calculations. Its cycle constant is \(d_p=p![z^p]J_0(2\sqrt z)^{-2}\le(23/9)p!\). In normalized finite-degree Fock spaces, the exact Gaussian cycle expansion approaches the alternating oscillator involution uniformly. The real triangular Bochner map also approaches its tangent embedding. Their combined operator error is strictly below one, fixing every prefix's inertia and proving all the required signs.
 
 For the models in the question, this applies whenever \(3q-13+12/q\ge8192P^2\). The quantifier is significant: it allows arbitrary finite \(P\), but increasing \(P\) eventually violates the condition at any fixed \(q\). The [linear-gap analysis](../work/uniform-degree/linear-gap/README.md) explains the quadratic loss in this absolute-norm method. A [moment obstruction](../work/uniform-degree/interpolation-obstruction.md) also prevents a simple universal positive-anchor interpolation from extending the quartic template to all degrees.
+
+## Cluster comparison at arbitrary degree
+
+The [cluster-exclusion theorem](../work/cluster-exclusion/README.md) now improves the pair estimate to
+
+\[
+B_p\preceq49pI\quad(q=5),\qquad
+B_p\prec86kpI\quad(k=(q-3)/2),
+\]
+
+uniformly in conformal weight, in the positive oscillator metric. Coincidence relations bound occupation of every transported finite jet space. A pair-annihilator estimate, exact Clebsch–Gordan Schmidt coefficients, and coherent-state integration turn this exclusion into a summable channel bound. The first connected correction therefore grows only linearly in degree on the true cluster sector. Higher connected terms and the actual Schur form still require control.
+
+An [exact colored-exterior construction](../work/cluster-resummation/README.md) supplies a positive reference on the entire associated-graded quotient. For \(q=2m+3\), the linear Gaussian determinant \(\det(I+PP^*)^m\) has radical exactly the coefficient ideal of \(x(z)^{m+1}\). Balanced straightening and a diagonal tensor injection prove the radical identity at every length and weight. At Lee–Yang length two, the actual metric equals a rescaling of this reference times a strictly positive Casimir correction. Three new finite operator comparisons also support a stronger inequality, without proving it generally.
+
+The actual nonlinear determinant kernel has negative Gaussian channels that survive every nonzero cluster symbol; a triangular algebraic-injectivity argument proves this obstruction. Thus positivity cannot follow by deleting those channels. The reference preserves the genuine singular ideal and gives a concrete denominator for a comparison, but no all-degree positive relative operator has yet been established.
 
 ## Lee–Yang induction lemma
 
@@ -124,6 +139,10 @@ Two other calculations provide complementary evidence:
 
 The full Gram scan compares the restricted rank with the rank of the same rows against the entire weight space, so it detects accidental restriction degeneracy. The [signature calculation](../work/algebraic/signature-note.md) does not establish such nondegeneracy or locate signs by filtration degree. Neither finite calculation establishes the full conjecture. The determinant certificate checks generated factor data; it is not an independent implementation of the Gram calculation.
 
+A [signature bootstrap](../work/signature-bootstrap/README.md) now combines the existing evidence with the all-weight quartic theorem and the Lee–Yang null-field lemma to prove **every filtration degree through weight 43 at \(q=5\)**. Below weight 42, only length five remains beyond the proved quartic layers, so the total signature fixes its sign. At weight 42 the new length-six layer has the required positive sign by the energy identity; at weight 43 it is its translation. Conditional nondegeneracy then allows signature additivity to determine length five at both weights. No large new Gram calculation is used. At weight 44, a new length-six quasiprimary leaves two unknown layers, and this bootstrap alone no longer separates their signs.
+
+The [new signature reformulation](../work/signature-identity/README.md) gives an exact rational-charge Kent recurrence without perturbed sampling. The signed Lee–Yang series also has a Jacobi Fredholm determinant and a Bailey numerator expansion. Their all-weight equality remains a specific resummation target. Infinitely many real zeros rule out a finite eta-product identification, but do not obstruct graded positivity.
+
 ## Polynomial metric route
 
 For \(q=5\), the canonical dual of the degree-\(p\) quotient is represented by symmetric polynomials divisible by \(\Delta^2\). The [kernel investigation](../work/kernel/README.md) makes the metric-identification problem explicit. At degree two, the actual corrected dual metric is a positive rational function of the global conformal Casimir applied to a product weighted-disk Bergman form. An inverse Legendre transform further gives an [explicit positive local two-disk density](../work/kernel/jack/README.md), with a proof that its integral reproduces the full degree-two metric.
@@ -146,8 +165,10 @@ The [Ward-kernel route](../work/ward-kernel/README.md) derives an exact Hardy bo
 
 The proposed abstract energy-equation closure also has a [concrete limitation](../work/branch-closure/one-particle-obstruction.md): compressing Lee–Yang to its one-particle filtration preserves both Virasoro halves, global symmetry, and the zero-mode energy identity, but violates a mixed commutator. This smaller-character model is not a counterexample to the research proposition; it shows that a closure proof must use the full FNO algebra and its growth.
 
+The [geometric investigation](../work/geometric-hodge/README.md) identifies the actual Shapovalov form and the prescribed length filtration in the equivariant intersection-cohomology framework for Uhlenbeck spaces. A compatible polarization after specialization to the minimal-model quotient remains missing. A shifted cusp Jacobian also has the correct \(C_2\) algebra, but its ordinary cohomology and arc topology do not provide the required metric. Explicit form and dimension obstructions prevent an automatic Hodge-theoretic positivity inference.
+
 ## Next step
 
-The remaining quartic case is even quasiprimary weight at \(q=7\). The [target note](../work/even-quartic/parameter-seven-target.md) isolates its surviving double-pair channel and explains why the odd argument does not apply. The full objective also requires every higher degree at every fixed model parameter. The explicit degree-dependent criterion is a new uniform tool, but it does not replace the needed control of singular-ideal quotients outside its region. Any parameter-continuity argument must exclude restriction degeneracy and control those kernels.
+Degree four is complete for every model parameter and weight. The essential remaining objective is every higher degree at each fixed model parameter. The exact quotient determinant reference and the linear cluster-exclusion estimate now retain more of the singular-ideal structure than the earlier absolute oscillator bounds. A promising next step is to control higher connected terms relative to that reference, or prove a contraction of the negative Gaussian features against the positive ones. The degree-dependent negative-charge criterion does not replace this fixed-model problem. Any parameter-continuity argument must exclude restriction degeneracy and control the actual quotient kernels.
 
 For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could select the missing Riccati branch. A higher-particle integral model would need a connected interaction derived from the Virasoro identities, rather than further fitted constants. A positive auxiliary metric proves the conjecture only after its identification with the actual Shapovalov quotient metric is established.

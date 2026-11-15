@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "first_weight": 68,
+  "endpoint_squared_bound": "224367309728571907335382700207332645810429661759625/8659027248193049641327455877246876039015038976",
+  "endpoint_target": 26000,
+  "combined_squared_bound": 26896,
+  "combined_target": 30000,
+  "growth_shift": [
+    571980549600,
+    2631913200,
+    4540188,
+    3480,
+    1
+  ],
+  "logarithmic_derivative_shift": [
+    270,
+    85,
+    3
+  ]
+}

@@ -1,6 +1,6 @@
 # Research status
 
-The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. All weights and \(p\le3\) are proved for every odd \(q\ge5\). All weights and \(p\le4\) are proved for every allowed \(q\ne7\); at \(q=7\), every odd-weight new quartic quasiprimary layer is proved positive, while the even quasiprimary case remains open. An additional analytic theorem covers every finite degree \(P\) and every weight when \(c\le-8192P^2\). Its degree-dependent range does not prove the fixed-\(q\), all-degree proposition. All new arguments await independent review.
+The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. **All weights and \(p\le4\) are proved for every odd \(q\ge5\).** At \(q=5\), every filtration degree is also proved through weight 43. An additional analytic theorem covers every finite degree \(P\) and every weight when \(c\le-8192P^2\). New all-degree tools include a positive determinant reference with the exact FNO quotient and a pair-interaction bound linear in degree on clustered symbols. None yet proves the actual fixed-\(q\), all-degree proposition. All new arguments await independent review.
 
 Start with the [research report](output/report.md). The main reduction identifies the specified two-point problem exactly with the vacuum case of Kaufmann's 1994 filtered-sign conjecture.
 
@@ -15,6 +15,7 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Energy identity](work/algebraic/energy-identity.md) | Conditional next-weight nondegeneracy for \(q=5\), with the unresolved sign step made explicit. |
 | [Spectral reduction](work/energy/spectral-reduction.md) | Matrix Riccati branch problem, mixed creation identity, and projected \(L_{-2}\) generation. |
 | [Total signature](work/algebraic/signature-note.md) | Exact Kent/FNO comparison for odd \(5\le q\le35\), through weight 200; a necessary-condition check. |
+| [Signature bootstrap](work/signature-bootstrap/README.md) | At \(q=5\), every filtration degree through weight 43, combining existing signature data with the quartic theorem and null-field nondegeneracy. |
 | [Historical connection](work/pathspace/README.md) | Equality with Kaufmann's vacuum filtration and the limitation of later pathspace constructions. |
 | [Polynomial kernel](work/kernel/README.md) | Explicit degree-two positive disk integral and exact obstructions to product Bergman, fixed Jack parameter, and scalar-Casimir extensions. |
 | [Pair-model test](work/pair-model/README.md) | Numerical rejection of a direct pair-product density and a one-parameter connected correction. |
@@ -24,7 +25,11 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Lee–Yang quartic theorem](work/quartic/lee-yang-theorem.md) | Every weight and \(p\le4\) at \(q=5\); analytic tail plus exact scalar prefix and Schur comparison. |
 | [Large-parameter quartic theorem](work/quartic/large-q/theorem.md) | Every weight and \(p\le4\) for all real \(c\le-232/11\), hence every odd \(q\ge11\). |
 | [Parameter-nine quartic theorem](work/even-quartic/theorem.md) | Every weight and \(p\le4\) at \(q=9\), joining the analytic odd result, even tail, and exact missing prefix. |
-| [Parameter-seven odd theorem](work/q7-recoupling/README.md) | Sharp mixed-spin bound and every odd-weight quartic quasiprimary at \(q=7\); the even double-pair channel remains. |
+| [Parameter-seven quartic theorem](work/q7-even-sector/theorem.md) | Every weight and \(p\le4\) at \(q=7\); exact double-pair line and mixed-functional bounds close the final quartic case. |
+| [Parameter-seven odd theorem](work/q7-recoupling/README.md) | Sharp mixed-spin bound supplying every odd-weight quartic quasiprimary at \(q=7\). |
+| [Even cluster compression](work/q7-even-recoupling/README.md) | Exact cluster and double-pair projection, with a uniform positive quartic bound on the complementary kernel. |
+| [Cluster exclusion](work/cluster-exclusion/README.md) | All-degree pair bounds \(B_p\le49pI\) for Lee–Yang and \(B_p<86kpI\) for \((k,2)\) clustering, in the oscillator metric. |
+| [Determinant reference](work/cluster-resummation/README.md) | Positive all-degree reference on exactly the FNO quotient, exact length-two comparison, and obstruction to deleting negative Gaussian channels. |
 | [Degree-dependent region](work/uniform-degree/README.md) | Every finite degree \(P\), all weights, and real \(c\le-8192P^2\), with no weight prefix. |
 | [All-degree normal map](work/general-tail/README.md) | Explicit weight-uniform operator bounds at every degree and the exact Bessel cycle constants. |
 | [Initial odd quartic theorem](work/quartic/odd-weight.md) | Earlier odd-quasiprimary result, now subsumed in the complete quartic statements at \(q=5\) and odd \(q\ge11\). |
@@ -38,12 +43,14 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [Compressed energy](work/energy-branch/null-mode.md) | Reduction of the full quasiprimary energy identity to a weighted \(L_2\) contraction problem. |
 | [Cherednik and AFLT](work/cherednik/README.md) | Exact obstructions to importing the canonical positive Cherednik form or the auxiliary-Heisenberg AFLT sign. |
 | [Closure obstruction](work/branch-closure/one-particle-obstruction.md) | A smaller-character compression satisfies both Virasoro halves and the energy equation but fails a mixed commutator; full FNO growth is essential. |
+| [Signature identity target](work/signature-identity/README.md) | Exact rational-charge Kent recurrence and signed-series determinant; their all-weight equality remains unproved. |
+| [Geometric form](work/geometric-hodge/README.md) | Equivariant intersection-cohomology realization of the form and length filtration, with the missing specialized polarization made explicit. |
 | [Interpolation obstruction](work/uniform-degree/interpolation-obstruction.md) | Why universal positive-anchor interpolation retaining only the two highest coefficients cannot automatically extend the quartic method. |
-| [Remaining quartic target](work/even-quartic/parameter-seven-target.md) | The surviving even \(q=7\) double-pair channel and concrete possible reductions. |
+| [Original even quartic target](work/even-quartic/parameter-seven-target.md) | The double-pair obstruction that led to the completed parameter-seven proof. |
 
 ## Continuation
 
-Read ENTRY.md in full on resumption. Reuse completed proofs and certificates: the scalar bottleneck, \(q=9\) quartic case, and odd \(q=7\) mixed-spin estimate are closed. The remaining quartic case is even quasiprimary weight at \(q=7\); its double-pair channel survives, so the odd restriction argument cannot be reused. For an all-degree route, the explicit negative-charge criterion now covers arbitrary finite degree, but its quadratic threshold leaves the fixed-model high-degree range uncontrolled. Exact singular-ideal relations and FNO growth remain essential. The full objective still includes every \(q\), weight, and filtration degree, in particular \(p\ge5\).
+Read ENTRY.md in full on resumption. Reuse completed proofs and certificates: degree four is now closed at every weight and every model parameter. The next essential issue is \(p\ge5\) at fixed \(q\). The exact colored-exterior determinant reference preserves the whole singular ideal before estimating a remainder; an all-degree comparison with the actual Schur form is still missing. Coherent-jet exclusion now bounds pair corrections linearly in degree, so the next operator target is higher connected terms or a reference-relative contraction. The sufficient negative-charge region still has a degree-dependent threshold. The geometric and signature reformulations give alternative precise targets, but neither supplies the missing positivity identification.
 
 All computations and research subagents in this batch have finished; no background job needs resuming.
 

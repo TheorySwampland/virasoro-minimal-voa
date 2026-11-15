@@ -1,6 +1,6 @@
 # Parameter-seven even quartic target
 
-The odd quasiprimary case is settled by the [sharp recoupling theorem](../q7-recoupling/README.md). The even case has an additional channel that cannot be removed by the same parity argument. No even-weight positivity theorem is asserted here.
+**Status: this quartic target is resolved by the [parameter-seven theorem](../q7-even-sector/theorem.md), pending independent review.** Its all-weight argument combines the [odd recoupling theorem](../q7-recoupling/README.md), an analytic even tail from weight 68, and exact finite certificates. The channel analysis below records why the even case required an additional argument. Degree four is now complete for every allowed model parameter; the remaining research frontier is \(p\ge5\).
 
 ## Surviving channel
 
@@ -14,10 +14,10 @@ and all products of disjoint lowest-pair projectors vanish. For even \(N\), this
 
 Consequently the double-pair channel survives after compression to the actual cluster quotient. The pair-image embedding also needs its cluster projection: the argument that made it automatically preserve triple clustering at odd degree used the now-missing spectator-diagonal zero. Importing either odd-degree simplification would be invalid.
 
-## Concrete continuation
+## Completed continuation
 
-One possible reduction is to split off the kernel of the map \(F\mapsto F(X,X,Y,Y)\), whose complement has dimension at most one at each quasiprimary weight. The kernel again has vanishing disjoint-pair projections, but its even-degree mixed-spin recoupler still needs its own estimate. The surviving line and its coupling to that kernel require a separate Schur calculation.
+The [even cluster compression](../q7-even-recoupling/README.md) splits off the kernel of \(F\mapsto F(X,X,Y,Y)\), whose complement has dimension at most one at each quasiprimary weight. Its even mixed-spin estimate controls the kernel, while exact endpoint moments describe the surviving line and its coupling. These component results preserve the actual cluster and line projections.
 
-The two-anchor proof has deliberately discarded positive quartic normal-normal contributions and the favorable cubic Schur subtraction. Retaining them may control precisely this surviving double-pair line. Another source of exact data is the quasiprimary expansion of the product of the degree-two field with itself: its global coefficients can be extracted from a rational stress-tensor correlation function, provided its prescribed-filtration projections are tracked.
+The [completed sector theorem](../q7-even-sector/theorem.md) supplies the additional control needed for the surviving channel. Its analytic tail covers every even weight at least 68; nineteen exact certificates cover weights 30 through 66, joined to the earlier weights 24, 26, and 28 and the original low-weight prefix. The quasiprimary expansion of the degree-two field's self-product remains a possible source of structural information, provided its prescribed-filtration projections are tracked.
 
-These are targets for new arguments, not conclusions from the finite evidence. Existing completed proofs and certificates should not be rerun without a concrete need. Beyond this last quartic case, the original goal still includes every higher filtration degree; the [degree-dependent negative-charge theorem](../uniform-degree/README.md) does not cover arbitrarily high degree at a fixed minimal-model charge.
+The completion uses an analytic tail together with a finite prefix, so its scope is not inferred by extrapolating finite evidence. Existing completed proofs and certificates should not be rerun without a concrete need. The original goal still includes every filtration degree \(p\ge5\); the [degree-dependent negative-charge theorem](../uniform-degree/README.md) does not cover arbitrarily high degree at a fixed minimal-model charge.
