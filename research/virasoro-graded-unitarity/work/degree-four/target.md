@@ -1,6 +1,6 @@
 # Quartic continuation target
 
-The all-weight [degree-three theorem](../degree-three/theorem.md) leaves degree four as the first incompletely controlled filtration layer. A later [Lee–Yang result](../quartic/odd-weight.md) settles its odd quasiprimary weights, while even quasiprimary weights and other model parameters remain open. The cubic comparison does not automatically iterate: at degree four the unknown connected coefficient has the opposite sign in the desired negative-charge form. The formulas below isolate this issue without assuming general quartic positivity.
+Degree four remains incompletely controlled, but the [Lee–Yang theorem](../quartic/lee-yang-theorem.md) and [large-negative-charge theorem](../quartic/large-q/theorem.md) now cover every weight at \(q=5\) and odd \(q\ge11\). The [parameter-nine argument](../odd-quartic-gap/README.md) covers its odd quasiprimary layers. This note retains the exact expansion that exposed the obstacle to directly iterating the cubic proof; the completed cases overcome it using two anchors and certified scalar bounds. The \(q=7\) case, even quasiprimary weights at \(q=9\), and higher degree remain open.
 
 ## Exact expansion
 

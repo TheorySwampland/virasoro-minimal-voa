@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "arithmetic": "exact FLINT rational",
+  "cubic": {
+    "first_even_weight": 12,
+    "last_even_weight": 56,
+    "checked_weight_count": 23,
+    "bound": "2",
+    "maximum": "1239262/875875",
+    "maximum_weight": 12
+  },
+  "quartic": {
+    "first_even_weight": 20,
+    "last_even_weight": 210,
+    "checked_weight_count": 96,
+    "bound": "41/4",
+    "maximum": "174240121771981/17331260596650",
+    "maximum_weight": 20
+  },
+  "analytic_tail_start": {
+    "cubic": 58,
+    "quartic": 212
+  },
+  "analytic_tail_constant": {
+    "cubic": "3174",
+    "quartic": "1374987/32"
+  },
+  "analytic_tail_formula": "C_p*exp(1+p*(4*p-1)/(h*h-4*p*p-1))*(1+2*log(h))**(p-1)/((h-1)*h*(2*h-1))",
+  "tail_dependency": "Tail bounds are mathematical inputs proved in the kernel note; this script certifies only the finite prefix.",
+  "normalization_overlap_weights": [
+    8,
+    60
+  ],
+  "cubic_sha256": "5090c5692b12760992ca02bf1302931b51756e25c2160b043e8545e9c321bd07",
+  "quartic_sha256": "5e52eedd0cfb97175621f02aa97c780c6d6e1b2114eed4e94b7e78a74ed3ffdd",
+  "reference_sha256": "d4d98e696c2adb303ebe1c22aea9bccd38f1590143d1533b9753f0e45884504d",
+  "review_status": "computer-assisted scalar bound; not independently reviewed"
+}

@@ -1,6 +1,6 @@
 # Quartic anchor comparison
 
-This note gives an exact operator identity that reduces all-weight length-four positivity at the Lee–Yang charge to a focused anchor inequality at $c=-2$. The full anchor inequality is not proved here. Combined with the uniform fermion-sector bound, it proves the [odd quasiprimary quartic theorem](../odd-weight.md); even quasiprimary weights remain open. No finite-weight calculation is used in the identities or pair bound below.
+This note gives the exact two-anchor identity used in the [all-weight Lee–Yang theorem](../lee-yang-theorem.md). Full positivity of the auxiliary form at $c=-2$ remains unproved, but the weaker sufficient bound is now established by the combined fermion-sector argument. No finite-weight calculation is used in the identities or pair bound below; the separate scalar estimates use an analytic tail and exact finite prefix.
 
 ## Polynomial identity
 
@@ -144,7 +144,7 @@ Thus any uniform lower bound with $\eta<7344/175\approx41.966$ suffices. For exa
 
 After that step, removal of the length-three block helps: the all-weight length-three theorem makes that block negative definite after its genuine radical is quotiented out, so its Schur subtraction is a positive-semidefinite correction. This is the appropriate order of elimination. At the target charge, lower-length null vectors are actual Shapovalov-radical vectors and hence have zero pairing with the quartic states.
 
-The [cluster-quotient note](../../fermion-anchor/cluster-quotient.md) supplies the top-symbol identification with the actual Lee–Yang quotient using classical freeness. The remaining input for a complete length-four theorem is the even-weight joint anchor, or the stated weaker bound; finite evidence alone does not establish it.
+The [cluster-quotient note](../../fermion-anchor/cluster-quotient.md) supplies the actual quotient identification. The [completed quartic theorem](../lee-yang-theorem.md) proves the weaker sufficient bound at every weight; it does not assume full positivity of the auxiliary anchor.
 
 ## General anchor
 
@@ -165,6 +165,6 @@ $$
 
 Other anchors can therefore improve the numerical margin if their joint positivity is available. The special choice $s=2,u=1$ uses the simplest negative symplectic-fermion candidate and ordinary free-boson positivity. Extending this interpolation to higher filtration degree would require additional anchor information or control of additional coefficient operators; the quartic identity alone is not an all-degree theorem.
 
-## Remaining target
+## Stronger anchor target
 
-Prove, at every weight, that the $c=-2$ ordinary Shapovalov form is positive semidefinite on the joint space consisting of the length-two quasiprimary and the selected quartic cluster lift, or establish the weaker normalized Schur lower bound $Q(-2)\ge-40I$. At even weight the exact positivity target is equivalent to positivity of the quartic Schur complement. A symplectic-fermion realization is a candidate mechanism, but ordinary positivity of the full $c=-2$ Virasoro module is false and cannot be used. The chosen joint subspace and its lift must be controlled explicitly.
+Full positive semidefiniteness of the $c=-2$ joint quadratic/cluster-quartic form is an optional strengthening. The completed proof only needs and establishes $Q(-2)>-293I/7$, which is sufficient for the charge comparison. Ordinary positivity of the full $c=-2$ Virasoro module is false and cannot be substituted for a statement about this chosen subspace.

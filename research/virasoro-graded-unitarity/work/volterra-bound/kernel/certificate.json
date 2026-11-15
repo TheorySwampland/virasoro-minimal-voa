@@ -1,0 +1,30 @@
+{
+  "cycle_trace": {
+    "1": "1",
+    "2": "1/2",
+    "3": "1/3",
+    "4": "11/48"
+  },
+  "endpoint": [
+    {
+      "p": 3,
+      "first_weight": 58,
+      "posterior_size": 3327,
+      "cycle_envelope": "46/3",
+      "constant": "3174",
+      "rational_tail_bound": "1348237/705280",
+      "target": "2",
+      "passed": true
+    },
+    {
+      "p": 4,
+      "first_weight": 212,
+      "posterior_size": 44879,
+      "cycle_envelope": "677/12",
+      "constant": "1374987/32",
+      "rational_tail_bound": "11136936371/1099333632",
+      "target": "41/4",
+      "passed": true
+    }
+  ]
+}

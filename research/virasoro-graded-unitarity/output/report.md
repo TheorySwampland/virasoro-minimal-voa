@@ -1,6 +1,6 @@
 # Graded unitarity research report
 
-The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. The strongest uniform result is an **analytic all-weight proof through filtration degree three, for every odd model parameter \(q\ge5\)**. A further analytic result establishes the quartic quasiprimary sign at every odd quasiprimary weight for \(q=5\) and odd \(q\ge11\). Even quartic quasiprimary weights, the uncovered \(q=7,9\) cases, and higher degree remain open. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
+The [specified proposition](../input/28-virasoro-graded-unitarity.md) remains unresolved: this exploration has obtained neither an all-degree proof nor a counterexample. **All weights and \(p\le3\) are proved for every odd \(q\ge5\); all weights and \(p\le4\) are now proved for \(q=5\) and every odd \(q\ge11\).** The quartic proofs combine analytic estimates with exact finite certificates. At \(q=9\), every odd-weight new quartic quasiprimary layer has the required sign. The \(q=7\) quartic case, even quartic quasiprimary weights at \(q=9\), and higher degree remain open. The earlier degree-two theorem has a literature antecedent; its self-contained derivation is retained.
 
 This report records the exploration begun on 2026-11-15. [ENTRY.md](../ENTRY.md) was read in full at the start of each batch. The derivation and computation below have not undergone a separate independent review.
 
@@ -63,15 +63,25 @@ At every \(h\ge8\), the pair bound is \(\mathcal R\preceq521I/70\), which proves
 
 Since the cubic Shapovalov layer is \(c\mathcal F_h(c)\) and \(c<0\), it has precisely the required negative sign after quotienting by its genuine radical. Together with the lower-degree theorem and the form reduction, this proves the stated all-weight result.
 
-## Lee–Yang quartic progress
+## All-weight quartic result
 
-The [quartic comparison](../work/quartic/comparison/README.md) uses the exact polynomial values at \(c=1\) and \(c=-2\), together with the cluster pair bound, to reduce positivity at \(c=-22/5\) to a lower bound at \(c=-2\). Full positivity of that auxiliary form is unnecessary: a normalized lower bound \(-\eta I\), with \(\eta<7344/175\), suffices.
+The [Lee–Yang quartic theorem](../work/quartic/lee-yang-theorem.md) proves the prescribed conclusion through \(p=4\), at every weight. The [two-anchor comparison](../work/quartic/comparison/README.md) uses exact polynomial values at \(c=1\) and \(c=-2\) to reduce the claim to a lower bound at \(c=-2\). Full positivity of the auxiliary form is unnecessary: a normalized lower bound \(-\eta I\), with \(\eta<7344/175\), suffices.
 
 An [exact symplectic-fermion realization](../work/fermion-anchor/kernel.md) gives \(K_c=\det(I-ZZ^*)^{-c/2}\). Its quartic vectors have positive four- and eight-fermion components and negative two- and six-fermion components. The [uniform six-fermion estimate](../work/fermion-anchor/sector-bound.md) bounds the latter six-fermion norm by \((216/7)g_4\). The remaining two-fermion part is a rank-one functional on each even-weight quasiprimary space, changed by quadratic Schur subtraction.
 
-At odd quasiprimary weights, both that two-fermion component and the quadratic lower layer vanish. The comparison therefore proves the [odd quasiprimary quartic theorem](../work/quartic/odd-weight.md), with strict oscillator lower bound \(192456/4375\) at \(q=5\). Classical freeness supplies the [actual cluster-quotient identification](../work/fermion-anchor/cluster-quotient.md), and removing the already negative cubic layer improves the bound. A weaker unrestricted six-fermion bound and the general pair bound extend this odd-quasiprimary result to every odd \(q\ge11\). The argument does not settle full odd-weight state spaces, which also contain descendants of uncontrolled even-weight quartic quasiprimaries, and does not cover \(q=7,9\).
+At odd quasiprimary weights, the two-fermion component and quadratic lower layer vanish, giving the earlier [odd-weight argument](../work/quartic/odd-weight.md). The even-weight obstruction is now resolved by two uniform raw bounds:
 
-For even quasiprimary weights, the missing rank-one contribution must be bounded uniformly by a constant below \(1944/175\). Exact representative calculations at weights twenty and twenty-four lie below that allowance, but do not prove the uniform estimate. The [Schwarzian and Volterra representation](../work/fermion-anchor/volterra.md) supplies a positive integral density for the raw functional; its quadratic projection correction must also be controlled.
+\[
+R_3(h)<2\quad(h\ge12),\qquad R_4(h)<41/4\quad(h\ge20).
+\]
+
+The [Jacobi tail proof](../work/volterra-bound/kernel/README.md) preserves the quasiprimary projection exactly, transforms the Volterra integral to one fixed simplex density, and estimates it through a pointwise nonnegative posterior kernel. Sharp cycle bounds give tails starting at weights 58 and 212. An [exact finite certificate](../work/volterra-bound/scalar/certificate.json) checks the remaining 23 cubic and 96 quartic even weights. The [quadratic-correction estimate](../work/volterra-bound/correction/README.md) then bounds the combined two- and four-fermion subtraction below by \(-11g_4\). Including the six-fermion bound gives \(Q(-2)>-293I/7\), which meets the comparison requirement.
+
+Classical freeness supplies the [actual cluster quotient](../work/fermion-anchor/cluster-quotient.md). The resulting Lee–Yang quartic Schur form has the strict lower bound \(1881g_4/4375\). Removing the negative cubic layer improves it, and positive translation multipliers extend the conclusion to all weight spaces.
+
+The same raw estimates also prove a [large-negative-charge quartic theorem](../work/quartic/large-q/theorem.md). Without clustering, a weaker auxiliary bound suffices for every real \(c\le-232/11\) above weight nineteen. The [low-weight determinant certificate](../work/quartic/large-q/finite/certificate.json) supplies the complementary finite range using a root-free charge interval. This proves every weight and \(p\le4\) for every odd \(q\ge11\).
+
+For \(q=9\), retaining the positive six-current sector of the \(c=1\) anchor improves the negative-sector estimate. Together with a sharper odd-weight pair bound, it proves the [odd-quasiprimary quartic result](../work/odd-quartic-gap/README.md). It does not yet settle the even quasiprimary layers. At \(q=7\), a precise mixed-spin operator inequality remains open.
 
 ## Lee–Yang induction lemma
 
@@ -120,8 +130,10 @@ The [Cherednik and AFLT investigation](../work/cherednik/README.md) gives exact 
 
 The [Ward-kernel route](../work/ward-kernel/README.md) derives an exact Hardy boundary-energy hierarchy for the canonical polynomial metric. Weighted holomorphic projections make it nonlinear and nonlocal. A finite exact mixed-moment test found no obstruction to a more general positive scalar measure in the tested range, but supplies no general existence theorem.
 
+The proposed abstract energy-equation closure also has a [concrete limitation](../work/branch-closure/one-particle-obstruction.md): compressing Lee–Yang to its one-particle filtration preserves both Virasoro halves, global symmetry, and the zero-mode energy identity, but violates a mixed commutator. This smaller-character model is not a counterexample to the research proposition; it shows that a closure proof must use the full FNO algebra and its growth.
+
 ## Next step
 
-The nearest quantitative target is the even-weight Lee–Yang quartic rank-one estimate below \(1944/175\). The [normalized integral target](../work/fermion-anchor/volterra/README.md) fixes the exact functional, projection correction, and sufficient inequality. The remaining challenge is to retain quasiprimary cancellation and clustering while bounding that integral uniformly. A completed Lee–Yang quartic proof would still leave other model parameters and higher degree; the [general quartic target](../work/degree-four/target.md) records that broader scope. Any parameter-continuity argument must exclude restriction degeneracy and control singular-ideal kernels.
+The former Lee–Yang scalar-bound bottleneck is closed. Concrete remaining quartic targets are the \(q=7\) inequality \(K_z+K_w\preceq5I/18\) on the [specified mixed-spin cluster space](../work/odd-quartic-gap/pair/README.md), and the even-quasiprimary \(q=9\) layers. A broader route must control all filtration degrees, including \(p\ge5\); the determinant/cumulant structure and exact FNO algebra may support such an argument. Any parameter-continuity argument must exclude restriction degeneracy and control singular-ideal kernels.
 
 For \(q=5\), the null-field energy identity offers a separate route: an inequality controlling the degree-\(p-1\) parts of positive-mode images could select the missing Riccati branch. A higher-particle integral model would need a connected interaction derived from the Virasoro identities, rather than further fitted constants. A positive auxiliary metric proves the conjecture only after its identification with the actual Shapovalov quotient metric is established.

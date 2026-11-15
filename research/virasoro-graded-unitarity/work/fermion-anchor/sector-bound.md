@@ -1,6 +1,6 @@
 # Sector bound
 
-Status: exact all-weight bound for the negative six-fermion contribution of a hard-core quartic Bochner vector. The remaining two-fermion contribution, including quadratic Schur subtraction, still needs a uniform bound at even quasiprimary weights. It vanishes at odd quasiprimary weights, giving the [odd quartic theorem](../quartic/odd-weight.md).
+Status: exact all-weight bound for the negative six-fermion contribution of a hard-core quartic Bochner vector. The later [quadratic-correction proof](../volterra-bound/correction/README.md), using certified raw scalar bounds, controls the combined two- and four-fermion contribution and completes the [Lee–Yang quartic theorem](../quartic/lee-yang-theorem.md). The direct corrected two-fermion estimate discussed below was an intermediate target; it is not required by the completed combined-sector proof.
 
 ## Quadratic normal map
 
@@ -79,11 +79,11 @@ Composing with the exterior map yields the all-weight bound
 
 Thus the negative six-fermion contribution is bounded below by \(-216/7\) times the oscillator form. Quadratic Schur subtraction changes only the two- and four-fermion components, so this bound also applies after that subtraction.
 
-## Remaining estimate
+## Original remaining estimate
 
 The quartic comparison argument allows a lower bound considerably weaker than positivity at \(c=-2\). The estimate above uses approximately \(30.86\) of the available negative allowance. What remains is a bound on the rank-one two-fermion map, including its change under projection away from the positive quadratic quasiprimary.
 
-The bounded calculations in [sector.json](sector.json) show that this remaining contribution is small at weights 20 and 24, but they do not supply an all-weight estimate. Their exact matrices are reproduced by
+The bounded calculations in [sector.json](sector.json) showed that this contribution is small at weights 20 and 24, but did not supply an all-weight estimate. The later combined-sector argument linked above closes the quartic theorem without proving this stronger isolated-sector bound. The original exact matrices are reproduced by
 
 ```sh
 uv run python research/virasoro-graded-unitarity/work/fermion-anchor/sector.py

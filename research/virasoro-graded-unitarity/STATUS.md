@@ -1,6 +1,6 @@
 # Research status
 
-The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. The strongest uniform result is an analytic proof for every odd \(q\ge5\), every weight, and \(p\le3\), independent of the earlier finite certificate. For \(q=5\) and every odd \(q\ge11\), the new quartic quasiprimary layer is also positive at every odd quasiprimary weight. Even quartic quasiprimary weights, the uncovered \(q=7,9\) quartic cases, and higher degree remain open. All new arguments await independent review.
+The full proposition is unresolved. Exploration began on 2026-11-15; [ENTRY.md](ENTRY.md) has been read in full at each resumption. No counterexample has been found. All weights and \(p\le3\) are proved for every odd \(q\ge5\). All weights and \(p\le4\) are now proved for \(q=5\) and every odd \(q\ge11\), using analytic estimates plus exact finite certificates. At \(q=9\), the new quartic quasiprimary sign is proved at every odd quasiprimary weight. The \(q=7\) quartic case, even quartic quasiprimary weights at \(q=9\), and higher degree remain open. All new arguments await independent review.
 
 Start with the [research report](output/report.md). The main reduction identifies the specified two-point problem exactly with the vacuum case of Kaufmann's 1994 filtered-sign conjecture.
 
@@ -21,18 +21,24 @@ Start with the [research report](output/report.md). The main reduction identifie
 | [SLE route](work/sle/README.md) | Obstructions to identifying geometric loop reflection with the prescribed filtration sign. |
 | [Deformation route](work/energy/deformation-feasibility.md) | Why the known crystal sign anchor does not retain the minimal quotient or the required filtration. |
 | [Quartic target](work/degree-four/target.md) | Exact next-layer expansion and the sign reversal preventing automatic iteration of the cubic proof. |
-| [Odd quartic theorem](work/quartic/odd-weight.md) | Positivity of every odd-weight new quartic quasiprimary for \(q=5\) and odd \(q\ge11\); does not claim full odd-weight-space positivity. |
+| [Lee–Yang quartic theorem](work/quartic/lee-yang-theorem.md) | Every weight and \(p\le4\) at \(q=5\); analytic tail plus exact scalar prefix and Schur comparison. |
+| [Large-parameter quartic theorem](work/quartic/large-q/theorem.md) | Every weight and \(p\le4\) for all real \(c\le-232/11\), hence every odd \(q\ge11\). |
+| [Parameter-nine odd theorem](work/odd-quartic-gap/README.md) | Every odd-weight new quartic quasiprimary at \(q=9\), and an explicit remaining mixed-spin bound for \(q=7\). |
+| [Initial odd quartic theorem](work/quartic/odd-weight.md) | Earlier odd-quasiprimary result, now subsumed in the complete quartic statements at \(q=5\) and odd \(q\ge11\). |
 | [Quartic comparison](work/quartic/comparison/README.md) | Exact two-anchor reduction to a bound at \(c=-2\), with representative exact calculations in the parent directory. |
-| [Fermion sector bound](work/fermion-anchor/sector-bound.md) | Uniform negative six-fermion bound \(216/7\); the remaining even-weight rank-one allowance is \(1944/175\). |
-| [Normalized integral target](work/fermion-anchor/volterra/README.md) | Exact Volterra functional, quadratic correction, and the remaining uniform inequality with all constants fixed. |
+| [Fermion sector bound](work/fermion-anchor/sector-bound.md) | Uniform negative six-fermion bound \(216/7\) used in the quartic proof. |
+| [Jacobi tail bound](work/volterra-bound/kernel/README.md) | Uniform raw cubic and quartic map estimates above weights 58 and 212, joined to an exact 119-case prefix. |
+| [Quadratic correction](work/volterra-bound/correction/README.md) | The proved raw estimates control the combined two- and four-fermion subtraction. |
+| [Normalized integral target](work/fermion-anchor/volterra/README.md) | Exact Volterra functional and a stronger direct target; quartic positivity was closed by the combined-sector route. |
 | [Cluster quotient](work/fermion-anchor/cluster-quotient.md) | Classical-freeness identification of the actual Lee–Yang associated-graded quotient with the oscillator cluster complement. |
 | [Boundary hierarchy](work/ward-kernel/README.md) | Exact nonlinear Hardy boundary equation; no finite local differential closure or all-degree positivity claim. |
 | [Compressed energy](work/energy-branch/null-mode.md) | Reduction of the full quasiprimary energy identity to a weighted \(L_2\) contraction problem. |
 | [Cherednik and AFLT](work/cherednik/README.md) | Exact obstructions to importing the canonical positive Cherednik form or the auxiliary-Heisenberg AFLT sign. |
+| [Closure obstruction](work/branch-closure/one-particle-obstruction.md) | A smaller-character compression satisfies both Virasoro halves and the energy equation but fails a mixed commutator; full FNO growth is essential. |
 
 ## Continuation
 
-Read ENTRY.md in full on resumption. Reuse completed work; do not rerun unchanged calculations without a concrete reason. The nearest quantitative target is the even-weight Lee–Yang quartic two-fermion rank-one bound, including quadratic Schur subtraction, strictly below \(1944/175\) in oscillator normalization. The six-fermion term is already bounded uniformly, and odd quasiprimary weights are settled. The Schwarzian/Hill representation gives a positive Volterra density for the raw functional; the quadratic correction must also be controlled. Current coarse evaluation bounds are not strong enough. Alternatives are the weighted \(L_2\) contraction or a genuinely all-degree construction. The full objective still includes every \(q\), weight, and filtration degree.
+Read ENTRY.md in full on resumption. Reuse completed proofs and certificates. The former Lee–Yang scalar-bound bottleneck is closed; do not repeat its prefix or tail calculations. Concrete remaining quartic targets are the \(q=7\) mixed-spin estimate \(K_z+K_w\preceq5I/18\) on the specified cluster space and even quasiprimary weights at \(q=9\). For an all-degree route, the determinant/cumulant structure and exact FNO algebra remain available, but the energy equation and the two Virasoro halves alone do not force mixed closure. The full objective still includes every \(q\), weight, and filtration degree, in particular \(p\ge5\).
 
 All computations and research subagents in this batch have finished; no background job needs resuming.
 

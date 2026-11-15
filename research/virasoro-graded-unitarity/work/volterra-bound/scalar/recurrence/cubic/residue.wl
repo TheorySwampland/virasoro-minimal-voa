@@ -1,0 +1,41 @@
+(* Symmetry-reduced exact inner partial fraction decomposition. *)
+directory=DirectoryName[$InputFileName];
+Clear[a,b,c,h];
+bracket=1+a*b/((a+b)*(a+b+1))+a*c/((a+c)*(a+c+1))+
+    b*c/((b+c)*(b+c+1))+
+    a*b*c/(h*(h+1))*(1/(a+b+1)+1/(a+c+1)+1/(b+c+1));
+summand=288/(h-1)^2*(a-1)/(a*(a+1))*(b-1)/(b*(b+1))*
+    (c-1)/(c*(c+1))*bracket^2;
+summand=ReplaceAll[summand,c->h-a-b]//Together;
+coefficient[root_,order_]:=Module[{reduced},
+    reduced=(b-root)^order*summand//Cancel;
+    If[order===2,
+        {ReplaceAll[reduced,b->root]//Factor,
+        ReplaceAll[D[reduced,b],b->root]//Factor},
+        ReplaceAll[reduced,b->root]//Factor
+    ]
+];
+a0=coefficient[0,1];
+a1=coefficient[-1,1];
+{d0,b0}=coefficient[-a,2];
+{d1,b1}=coefficient[-a-1,2];
+s=h-a;
+partial=a0*(1/b+1/(s-b))+a1*(1/(b+1)+1/(s-b+1))+
+    b0*(1/(a+b)+1/(h-b))+b1*(1/(a+b+1)+1/(h-b+1))+
+    d0*(1/(a+b)^2+1/(h-b)^2)+d1*(1/(a+b+1)^2+1/(h-b+1)^2);
+polynomial=summand-partial//Cancel;
+p2=-Coefficient[polynomial,b,2]//Factor;
+p0=Coefficient[polynomial,b,0]//Factor;
+Print["Identity: ",(polynomial-p0-p2*b*(s-b)//Factor)===0];
+data=<|"P0"->p0,"P2"->p2,"A0"->a0,"A1"->a1,
+    "B0"->b0,"B1"->b1,"D0"->d0,"D1"->d1|>;
+Put[data,FileNameJoin[{directory,"coefficient.wl"}]];
+inner=(s-3)*p0+(s-1)*(s+4)*(s-3)/6*p2+
+    2*a0*(HarmonicNumber[s-2]-1)+
+    2*a1*(HarmonicNumber[s-1]-3/2)+
+    2*b0*(HarmonicNumber[h-2]-HarmonicNumber[a+1])+
+    2*b1*(HarmonicNumber[h-1]-HarmonicNumber[a+2])+
+    2*d0*(HarmonicNumber[h-2,2]-HarmonicNumber[a+1,2])+
+    2*d1*(HarmonicNumber[h-1,2]-HarmonicNumber[a+2,2]);
+Put[inner,FileNameJoin[{directory,"inner-harmonic.wl"}]];
+Print["Coefficient leaf count: ",LeafCount[data],"; inner count: ",LeafCount[inner]];

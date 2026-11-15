@@ -1,6 +1,6 @@
 # Normalized Volterra functional
 
-Status: the remaining quartic two-fermion contribution is reduced to an explicit positive-density integral functional on the Gaussian quasiprimary symbol space, with all factorial and current normalizations fixed. No uniform bound meeting the even-weight target has been obtained. Odd quasiprimary weights have no two-fermion component and therefore need no such estimate.
+Status: exact positive-density integral representation with all factorial and current normalizations fixed. The direct corrected-functional estimate (6) remains unproved, but is no longer needed to close Lee–Yang degree four: the [Jacobi tail and prefix proof](../../volterra-bound/kernel/README.md) bounds the raw maps, and the [combined-sector correction](../../volterra-bound/correction/README.md) controls their Schur subtraction. This yields the [all-weight quartic theorem](../../quartic/lee-yang-theorem.md). The stronger direct target below is retained as an unused route.
 
 ## Schwarzian determinant
 

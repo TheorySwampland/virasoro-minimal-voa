@@ -1,6 +1,6 @@
 # Odd quasiprimary quartic positivity
 
-**Status: analytic partial result, not independently reviewed.** For \(q=5\) and every odd \(q\ge11\), the new degree-four quasiprimary layer has the required positive sign at every odd quasiprimary weight. Its descendants have the same sign. This does not prove nondegeneracy of the full \(G_4\cap V_h\) at every odd \(h\), since that full space also contains descendants of even-weight quartic quasiprimaries, whose signs remain uncontrolled. The cases \(q=7,9\) are not covered by this argument.
+**Status: analytic partial result, not independently reviewed.** This original argument covers odd quasiprimary weights at \(q=5\) and odd \(q\ge11\). It is now subsumed in those cases by the [Lee–Yang](lee-yang-theorem.md) and [large-negative-charge](large-q/theorem.md) all-weight quartic theorems. A [separate argument](../odd-quartic-gap/README.md) also proves the odd quasiprimary case at \(q=9\). An odd-quasiprimary argument alone does not control full odd-weight spaces, which also contain descendants of even-weight quasiprimaries.
 
 ## Statement and quotient
 
@@ -92,4 +92,4 @@ At even quasiprimary weight, both the two-fermion component and the quadratic qu
 \frac{7344}{175}-\frac{216}{7}=\frac{1944}{175}.
 \]
 
-The existing exact checks and positive Volterra representation do not yet prove that bound. This is the remaining estimate for the present Lee–Yang quartic route. Even quasiprimary weights at the other parameters, odd quasiprimary weights at \(q=7,9\), and higher filtration degree still require additional arguments.
+That direct corrected two-fermion bound remains unproved, but the later [combined-sector proof](lee-yang-theorem.md) bypasses it and settles every Lee–Yang quartic weight. The [large-negative-charge proof](large-q/theorem.md) also settles every quartic weight for odd \(q\ge11\), and the separate parameter-nine result covers its odd quasiprimary layers. The remaining quartic cases are \(q=7\) and even quasiprimary weights at \(q=9\).

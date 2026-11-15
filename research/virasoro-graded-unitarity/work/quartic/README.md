@@ -1,6 +1,6 @@
 # Quartic anchor route
 
-Status: an exact all-weight comparison reduces Yang–Lee degree-four positivity to a uniform bound at $c=-2$. The [odd quasiprimary theorem](odd-weight.md) is proved; the required even-weight bound remains open. The odd result also extends to odd model parameters $q\ge11$. Exact calculations at two representative weights supply explicit vectors for the remaining fermion-sector analysis. This batch does not establish degree-four positivity at every weight and does not extend the earlier determinant cutoff.
+Status: the anchor route is now completed by the [all-weight Lee–Yang theorem](lee-yang-theorem.md) and the [large-negative-charge theorem](large-q/theorem.md). Both use the uniform scalar estimates proved later by analytic tails and exact finite prefixes. This note retains the original reduction and representative calculations that identified the mechanism; those finite examples alone were not the all-weight proof.
 
 ## Structural reduction
 
