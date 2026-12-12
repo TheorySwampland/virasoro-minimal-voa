@@ -1,0 +1,57 @@
+\section{分次商上奇异向量的权重界}\label{sec:input}
+
+非负流模作用在分次商 $(\gr_{\mathcal{R}}^{p} U)_h=R_{p,h}/R_{p-1,h}$ 上，模编号 $n$ 将权降低 $n$。取 $j\ge0$ 为整数，定义
+\begin{equation}\label{eq:sing}
+    D_{p,h,j}=
+    \bigl\{\bar{v}\in(\gr_{\mathcal{R}}^{p} U)_h
+      \ \big|\ J^a_n\bar{v}=0\ (n>0,\ 1\le a\le3),\
+      f_0\bar{v}=0,\ H_0\bar{v}=-2j\bar{v}\bigr\}.
+\end{equation}
+横线表示分次商中的类。这里的正模可以将代表元送入前一步而不将其杀死。因此 $D_{p,h,j}$ 的消失与否不能由简单性直接判定。
+
+\begin{lemma}[由 Popov 与 Rastelli 的计数推出]\label{lem:count}
+对字 $x=(x_1,\ldots,x_j)\in\{0,\ldots,m-1\}^{j}$，记 $c_s=\#\{i:x_i\ge s\}$，$\inv(x)=\#\{(i,l): i<l,\ x_i>x_l\}$。空间 $D_{p,h,j}$ 的维数至多是满足下列两个等式的字数。
+\begin{equation}\label{eq:wordcount}
+    \sum_{i=1}^{j}(x_i+1)=p,\qquad
+    h=j+\sum_{s=1}^{m-1} c_s(c_s+1)+\inv(x).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+为说明这里没有假定仿射正性，我们把文献~\cite[第 L29 章]{leanvoa} 中所需的两个结果和它们的组合写出。第一项是\upfile{TwoSeriesStrictEndpoint}{严格模型映射}。对每个 $m\ge1$ 和 $p\ge0$，有一个保持共形权、交织 $\slg[z]$ 作用的线性单射
+\begin{equation}\label{eq:strict}
+    \iota_p:\gr_{\mathcal{R}}^{p} U\hookrightarrow \mathcal{B}_{m,p}.
+\end{equation}
+为确定右端，取形式级数 $x(z),y(z),W(z)$，系数分别记为 $x_i,y_i,W_i$。在以 $W(z)^m$ 的所有系数为关系的多项式环中，$\mathcal{B}_{m,p}$ 由下列四个级数的系数的 $p$ 重乘积张成，其中撇号表示对 $z$ 求导。
+\begin{equation}\label{eq:model}
+    x^2,\qquad -y^2,\qquad -2xy,\qquad W+xy'-x'y .
+\end{equation}
+流按标准二重态作用在 $x,y$ 上，在 $W$ 上作用为零，详见\app{app:interpolation}。单射的构造用到了 \upfile{TwoSeriesArakawaUnconditional}{Drinfeld--Sokolov 切片}上的\upfile{TwoSeriesDSSlice}{消失性}和\upfile{TwoSeriesModelCharEndpoint}{模型特征标界}。前者从仿射极大理想的符号在切片基点处为零开始，经非负流作用，将消失性传给整个符号。它使用前一个模型 $M(2,2m+1)$ 的代数关系。后者比较分次维数，保证下降到简单商的映射单射。这一步只用逐层的线性映射。
+
+第二项是\upfile{TwoSeriesModelSocleEndpoint}{模型中的维数上界}。文献~\cite{leanvoa} 由\upfile{TwoSeriesGenIncl}{排列理想的包含关系}得到\upfile{TwoSeriesArrangementSym}{受限范围的结论}，再经\upfile{TwoSeriesPoincareZero}{零阶射流}与\upfile{TwoSeriesHighDegSucc}{其余次数}的推导，利用射流理想的 \upfile{TwoSeriesHighEndpoint}{Poincaré 引理}控制满足式~\eqref{eq:sing} 中诸条件的模型向量，得到\upfile{TwoSeriesInvariantsSocle}{字标号}的计数。每个标号的电荷是字长的 $-2$ 倍，总大小和共形权分别由式~\eqref{eq:wordcount} 给定。这项估计只计水平最低权向量。
+
+将 $\iota_p$ 限制在 $D_{p,h,j}$ 上。它交织全部正模和 $f_0,H_0$，所以把该空间单射到相同权和电荷的模型奇异空间。由第二项得所求上界。这是两项结果的\upfile{TwoSeriesSpectrumModel}{拉回}，不需要仿射正交分解，也没有使用转移定理的结论。
+\end{proof}
+
+\begin{lemma}\label{lem:height}
+若 $h>0$ 且 $D_{p,h,j}\ne0$，则 $j>0$ 且
+\begin{equation}\label{eq:height}
+    h\le j+(j+1)(p-j)\le j+(m-1)j(j+1),\qquad
+    (k+2)h-j(j+1)<0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+由引理~\ref{lem:count}，可选满足式~\eqref{eq:wordcount} 的字。每一逆序对 $i<l$ 至少跨过一个阈值 $x_l<s\le x_i$。给定 $s$，至多有 $c_s(j-c_s)$ 对跨过它，所以
+\begin{equation*}
+    h\le j+\sum_{s=1}^{m-1}\bigl(c_s(c_s+1)+c_s(j-c_s)\bigr)
+      = j+(j+1)(p-j),
+\end{equation*}
+这里使用了 $\sum_s c_s=\sum_i x_i=p-j\le(m-1)j$。当 $m=1$ 时求和为空。若 $j=0$ 则 $h=0$，故 $j>0$。最后，$q=2m+1$ 给出
+\begin{equation*}
+    q\bigl((k+2)h-j(j+1)\bigr)
+       =2h-qj(j+1)\le -j(3j+1)<0. \qedhere
+\end{equation*}
+\end{proof}
+
+以下定号只用式~\eqref{eq:height} 中的严格不等式。\app{app:interpolation} 从同一单射~\eqref{eq:strict} 出发，用外代数插值直接证明这个界，可以略过模型中详细的字标号计数。

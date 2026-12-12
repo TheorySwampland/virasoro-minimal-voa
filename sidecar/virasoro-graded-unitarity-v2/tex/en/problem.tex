@@ -1,0 +1,52 @@
+\section{The length sign rule in the vacuum algebra}\label{sec:problem}
+
+In a nonunitary two-dimensional conformal field theory, negative norms can occur at the first positive weight. For odd $Q\ge 5$ consider the simple Virasoro vacuum vertex operator algebra
+\begin{equation}\label{eq:charge}
+    V_Q=M(2,Q)=L(c_Q,0),\qquad
+    c_Q=1-\frac{3(Q-2)^2}{Q}=13-\frac{12}{Q}-3Q.
+\end{equation}
+Write $\Omega$ for the vacuum and $T=L_{-2}\Omega$ for the conformal vector. The radial form has value $c_Q/2<0$ on $T$. Graded unitarity asks a finer question. As we allow successively more factors of the stress tensor and its derivatives, does the parity of their number determine the sign on each new orthogonal summand? This question occurs both in Kaufmann's study of Virasoro representations~\cite{Kaufmann} and in the graded unitarity conditions motivated by four-dimensional superconformal field theory~\cite{ABLR}.
+
+Use $[L_r,L_s]=(r-s)L_{r+s}+\delta_{r+s,0}(r^3-r)c_Q/12$ and write $V_{Q,h}=\ker(L_0-h)$. Conjugation of the coefficients of vacuum words defines the unique antilinear automorphism $\rho$ fixing $\Omega,T$. Indeed, the vacuum module has real defining relations and conjugation preserves its unique maximal proper graded submodule, so it descends to the simple quotient. Fixing $T$ forces $\rho$ to commute with every $L_r$, giving uniqueness. All Hermitian forms below are linear in their first variable.
+
+Set $G_p V_Q=0$ for $p<0$. For $p\ge0$ define
+\begin{equation}\label{eq:length}
+    \begin{aligned}
+        G_p V_Q&=\operatorname{span}_{\C}
+        \bigl\{ L_{-2-u_1}\cdots L_{-2-u_r}\Omega
+           \ \big|\ 0\le r\le p,\ u_i\in\Z_{\ge0}\bigr\},\\
+        F_{p,h}&=G_p V_Q\cap V_{Q,h}.
+    \end{aligned}
+\end{equation}
+The empty word gives $\Omega$. Normalize the vacuum expectation by $\langle\Omega\rangle=1$. With $Y$ denoting the state-field map, evaluate the following two-point function by rational continuation to distinct insertions.
+\begin{equation}\label{eq:twopoint}
+    B_h(a,b)=
+    \left\langle Y(a,\mathrm{i}/2)\,Y(\rho b,-\mathrm{i}/2)\right\rangle,
+    \qquad a,b\in V_{Q,h}.
+\end{equation}
+
+\begin{theorem}\label{thm:main}
+For every odd $Q\ge5$ and all integers $h,p\ge0$, the Hermitian form $B_h$ restricts nondegenerately to $F_{p,h}$. Put
+\begin{equation}\label{eq:layer}
+    W_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{B_h}}.
+\end{equation}
+Then $(-1)^p B_h(a,a)>0$ for every nonzero $a\in W_{p,h}$. Consequently $\sigma|_{W_{p,h}}=(-1)^p\operatorname{id}$ defines an involution on $V_{Q,h}=\bigoplus_p W_{p,h}$ and $H_h(a,b)=B_h(a,\sigma b)$ is positive definite.
+\end{theorem}
+
+\lead{Two parities.}
+Theorem~\ref{thm:main} uses the repaired formulation in~\cite{Atlas}. All states have internal degree $d=0$. Equation (2.10) of~\cite{ABLR} gives $s=(-1)^{2h+d}=1$, so only the even sector occurs and $\rho^2=1$. Definition 2.2(i) there prints $(-1)^{h+d/2}$. The latter is $-1$ on $L_{-3}\Omega$, a real state fixed by $\rho$ and nonzero because $L_1 L_{-3}\Omega=4T\ne0$. We specify the former convention without attributing an erratum to the authors. The separate sign on \eqref{eq:layer} depends only on length $p$.
+
+\lead{Why nondegeneracy is a separate assertion.}
+Even when the form is nondegenerate on a weight space, a subspace may intersect its own orthogonal complement. Conversely, before passage to the quotient a Gram kernel may simply record relations among words. At weight four put $c=c_Q$, $v=L_{-4}\Omega$, $w=L_{-2}^2\Omega$. The commutation relations and $L_n^\sharp=L_{-n}$ give the matrix of the normalized radial form $S$ on these words and the orthogonalization
+\begin{equation}\label{eq:four}
+    \begin{pmatrix}5c&3c\\3c&c(c+8)/2\end{pmatrix},
+    \qquad u=w-\tfrac{3}{5}v,\qquad
+    S(u,u)=\frac{c(5c+22)}{10}.
+\end{equation}
+For $Q=5$, $u$ is orthogonal to both words, which span the entire weight space, so it vanishes in the simple quotient. For $Q>5$ the same formula gives a positive second layer. A total signature alone cannot locate that sign. \app{app:word} distinguishes the full word radical from the restricted radical in every weight.
+
+\subsection{Prior work and strategy}
+
+Kaufmann~\cite[Sections 3 and 4.2]{Kaufmann} conjectured alternating definiteness for a splitting by length. Reversing his mode indices for creation operators and using $L_{-1}\Omega=0$ identifies the radial assertion here with its vacuum sector. Kent's signature character~\cite{Kent} records the difference of the positive and negative indices at each weight. Arabi Ardehali, Beem, Lemos and Rastelli~\cite[Sections 3.3 and 4.3]{ABLR} constrain possible central charges and affine levels using, in particular, determinants. Kulkarni~\cite{Kulkarni} develops further necessary conditions for affine algebras under filtration hypotheses. The semi-infinite cohomology theorem of Beem and Garner~\cite[Theorem 4.1]{BG} requires graded unitarity of the input in the appropriate sense. Jiang~\cite{Jiang} uses physical unitarity to study the index. These results leave a separate sufficiency question about the sign on each layer.
+
+Popov and Rastelli have already proved the \upfile{VirasoroLengthTwoLayerPositive}{radial result through $p=2$} at every weight in LeanVOA. Our starting point is their conditional transfer for arbitrary length~\cite{PR,leanvoa}. We identify its affine hypothesis in \sect{sec:affine} and extract an independent estimate for singular vectors from their work in \sect{sec:input}. The main steps here are the sum of squares in \sect{sec:square} and the sign argument in \sect{sec:sign}. The Sugawara identity gives a difference of two nonnegative quantities. By itself it cannot fix the sign. The sum of squares excludes a wrong sign when both terms are nonzero, and different representation-theoretic arguments control the two kernels. \sect{sec:plane} returns to the prescribed two-point function. This is a proposed proof for review. The scope of the partial formalization is recorded separately.

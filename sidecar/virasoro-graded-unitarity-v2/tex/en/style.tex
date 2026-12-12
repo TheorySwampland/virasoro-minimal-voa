@@ -1,0 +1,104 @@
+% Shared article design. The language switch is expandable in bookmarks.
+\usepackage[a4paper,top=27mm,bottom=26mm,left=26mm,right=26mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[ItalicFont=STIXTwoText-Italic.otf,BoldFont=STIXTwoText-Bold.otf,BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf,Scale=0.98]
+\ifNote\linespread{1.066}\else\linespread{1.030}\fi
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{xcolor,etoolbox,booktabs,tabularx,needspace}
+\usepackage{microtype}
+\usepackage{titlesec,fancyhdr}
+\definecolor{ink}{HTML}{192D41}
+\definecolor{accent}{HTML}{00665C}
+\definecolor{muted}{HTML}{496172}
+\definecolor{fine}{HTML}{A9BCBB}
+\newcommand{\papername}{Graded unitarity of the (2,Q) Virasoro minimal models}
+\newcommand{\shortname}{Graded unitarity of Virasoro minimal models}
+\newcommand{\notename}{Significance}
+\newcommand{\reviewname}{Anonymous review draft}
+\usepackage[unicode,bookmarksnumbered=true,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\ifNote\notename\space\textendash\space\fi\papername},pdfsubject={\reviewname},pdfauthor={},pdfcreator={XeLaTeX},pdfkeywords={},pdfdisplaydoctitle=true}
+\hypersetup{pdflang=en}
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
+    \usepackage{amsthm}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{lemma}[definition]{Lemma}
+    \newtheorem{theorem}[definition]{Theorem}
+    \theoremstyle{remark}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{1}
+\setlength{\parindent}{1.35em}
+\setlength{\parskip}{1.8pt plus 0.5pt minus 0.4pt}
+\setlength{\emergencystretch}{1.6em}
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=9000
+\allowdisplaybreaks[0]
+\raggedbottom
+\AtBeginDocument{%
+    \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\abovedisplayshortskip}{2pt plus 2pt}%
+    \setlength{\belowdisplayshortskip}{4pt plus 1pt}%
+    \setlength{\jot}{3.5pt}%
+}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{0.67em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 3pt}{5pt}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 2pt}{3pt}
+\newcommand{\lead}[1]{\par\noindent\textbf{\color{ink}#1}\enspace}
+\newcommand{\sect}[1]{Section~\ref{#1}}
+\newcommand{\app}[1]{Appendix~\ref{#1}}
+\newcommand{\slg}{\mathfrak{sl}_{2}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\formrad}{rad}
+\DeclareMathOperator{\sgnchar}{sig}
+\newcommand{\preprint}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doiurl}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\voasource}[2]{\href{https://github.com/Fedor-Popov/Lean_VOA/blob/faedf8eb9e3fe275d3ac09e645aac694e496e965/#1}{#2}}
+\newcommand{\upfile}[2]{\voasource{VOA/Examples/#1.lean}{#2}}
+\newcommand{\hdrtitle}{\ifNote\notename\else\shortname\fi}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}\hdrtitle}
+\fancyhead[R]{\sffamily\small\color{accent}\reviewname}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{fine}\hrule width \headwidth height \headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{opening}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small\color{muted}\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+\newcommand{\opening}{%
+    \thispagestyle{opening}
+    \phantomsection\pdfbookmark[0]{\ifNote\notename\space\textendash\space\fi\papername}{opening}
+    \noindent{\sffamily\small\color{accent}\ifNote\textbf{\notename}\else Mathematical physics\fi\hfill\reviewname\par}
+    \vspace{2pt}{\color{fine}\hrule height 0.6pt}\vspace{14pt}
+    {\centering\color{ink}\bfseries\fontsize{20.5}{25}\selectfont
+        Graded unitarity of the $(2,Q)$\\Virasoro minimal models\par}
+    \vspace{9pt}
+}
+\newenvironment{abstracttext}{%
+    \begin{list}{}{\setlength{\leftmargin}{1.35em}\setlength{\rightmargin}{1.35em}\setlength{\topsep}{2pt}\setlength{\parsep}{3pt}}
+    \item[]\small\textbf{\color{accent}Abstract}\enspace\ignorespaces
+}{%
+    \end{list}
+}
+\ifNote
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{5pt plus 1pt minus 1pt}
+    \titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{3pt}
+\fi

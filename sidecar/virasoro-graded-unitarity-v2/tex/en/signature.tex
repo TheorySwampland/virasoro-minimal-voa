@@ -1,0 +1,35 @@
+\section{The vacuum signature character and scope}\label{sec:signature}
+
+Let $\sgnchar B_h$ be the positive index minus the negative index. Using conformal weights without a shift by $-c_Q/24$, put
+\begin{equation*}
+    \chi_Q(y,z)=\sum_{h,p\ge0}\dim(F_{p,h}/F_{p-1,h})\,y^p z^h,
+    \qquad (z)_r=\prod_{l=1}^{r}(1-z^l).
+\end{equation*}
+
+\begin{theorem}[Signature formula in the vacuum sector]\label{thm:signature}
+For $Q=2m+3$, $m\ge1$, the following identity of formal series in $z$ holds with $N_{m+1}=0$,
+\begin{equation}\label{eq:signature}
+    \sum_{h\ge0}\sgnchar B_h\,z^h
+    =\chi_Q(-1,z)
+    =\sum_{N_1\ge\cdots\ge N_m\ge0}
+      \frac{(-1)^{\sum_{i=1}^{m}N_i}\,
+             z^{\sum_{i=1}^{m}(N_i^2+N_i)}}
+           {\prod_{i=1}^{m}(z)_{N_i-N_{i+1}}}.
+\end{equation}
+Replacing $B_h$ by the restriction of the radial form to the same weight leaves the left side unchanged.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:main} and its proof, $W_{p,h}=W^S_{p,h}$ maps isomorphically onto $F_{p,h}/F_{p-1,h}$ and has sign $(-1)^p$ for both forms. Summing over layers gives the first equality. Each coefficient of $z^h$ is polynomial in $y$, so evaluation at $-1$ is legitimate.
+
+The second equality uses Salazar's refined character formula~\cite[Theorem 0.1]{Salazar}. Take $s=m+1$ and $i=1$ in his notation, giving lowest weight zero. His Poincaré--Birkhoff--Witt length is \eqref{eq:length} on the vacuum module because $L_{-1}$ can be commuted to the right and discarded without increasing length. Set $r_i=N_i-N_{i+1}$. The length and quadratic terms in that formula are
+\begin{equation*}
+    \sum_{i=1}^{m} i r_i=\sum_{i=1}^{m}N_i,\qquad
+    \sum_{i,l=1}^{m}\min(i,l)r_i r_l=\sum_{i=1}^{m}N_i^2.
+\end{equation*}
+In the vacuum case the linear term in the exponent of $z$ equals the length. This gives \eqref{eq:signature}.
+\end{proof}
+
+In the basis of Feigin, Nakanishi and Ooguri~\cite{FNO}, admissible partitions of weight $h$ have $\lambda_1\ge\cdots\ge\lambda_p\ge2$, $\sum_i\lambda_i=h$, and $\lambda_i-\lambda_{i+m}\ge2$ whenever defined. The number of such partitions of length $p$ gives the dimension of the corresponding layer~\cite[Theorems 0.1, 0.2 and Section 5]{Salazar}. For instance at $m=1$ the right side of \eqref{eq:signature} is $\sum_{r\ge0}(-1)^r z^{r^2+r}/(z)_r$. Its coefficient of $z^4$ is $-1$, consistent with the disappearance of the second layer in \eqref{eq:four}.
+
+Signed series of this kind occur in the discussions of Nahm's conjecture by Kaufmann~\cite[Section 4.2]{Kaufmann} and Rösgen and Varnhagen~\cite[Eq. (3.5)]{RV}. Here the vacuum formula follows from the separate layer signs. The result concerns the vacuum algebra with the specified filtration. It gives no sign rule for other irreducible modules, conventional Virasoro unitarity or classification of four-dimensional superconformal field theories. The argument does not assume the existence of a four-dimensional theory.

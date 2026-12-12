@@ -1,0 +1,74 @@
+\section{From the radial form to the plane two-point form}\label{sec:plane}
+
+Take $q=Q-2$. Theorem~\ref{thm:affine} supplies the affine hypothesis of Theorem~\ref{thm:transfer}. Thus the radial form $S$ on $V_Q$ restricts nondegenerately to every step $F_{p,h}$. Writing $W^{S}_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{S}}$ for the radial orthogonal layers, we have
+\begin{equation*}
+    F_{p,h}=\bigoplus_{r=0}^{p}W^{S}_{r,h},
+    \qquad
+    (-1)^p S(a,a)>0 \quad (0\ne a\in W^{S}_{p,h}).
+\end{equation*}
+
+Put $D=L_{-1}$ and $E=L_1$. Since $T$ is quasiprimary of weight two and fixed by $\rho$, comparing modes in the invariance identity for $T$ gives $\beta(L_n a,b)=\beta(a,L_{-n}b)$ and $L_n^\sharp=L_{-n}$. In particular, $D^\sharp=E$.
+
+\begin{lemma}\label{lem:plane}
+For any $a,b\in V_{Q,h}$, the plane two-point form satisfies
+\begin{equation}\label{eq:plane}
+    B_h(a,b)=\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Set $x=z-w$, initially expanding in nonnegative powers of $w$. The creation formula $Y(\rho b,w)\Omega=e^{wD}\rho b$ and translation covariance $Y(a,z)e^{wD}=e^{wD}Y(a,x)$ move the second insertion to the origin, since $E\Omega=0$ makes the vacuum expectation translation invariant. Invariance of $\beta$, creation and symmetry of $\beta$ then give
+\begin{align*}
+    \langle Y(a,z)Y(\rho b,w)\rangle
+    &=\beta(Y(a,x)\rho b,\Omega)\\
+    &=\beta\bigl(\rho b,Y(e^{xE}(-x^{-2})^{L_0}a,x^{-1})\Omega\bigr)\\
+    &=(-1)^h x^{-2h}S(e^{D/x}e^{xE}a,b).
+\end{align*}
+As $L_0$ is self-adjoint, only terms of weight $h$ pair with $b$. Hence the powers of $D$ and $E$ must agree. Since $E^{h+1}a=0$, we obtain
+\begin{equation*}
+    S(e^{D/x}e^{xE}a,b)
+    =\sum_{s=0}^{h}\frac{S(D^s E^s a,b)}{(s!)^2}
+    =\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation*}
+This gives the rational continuation of the two-point function to $z\ne w$. At $(z,w)=(\mathrm{i}/2,-\mathrm{i}/2)$ we have $(-1)^h\mathrm{i}^{-2h}=1$, proving~\eqref{eq:plane}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Both $D$ and $E$ preserve the length filtration. Indeed, for $n\ge 2$ we have
+\begin{equation*}
+    [D,L_{-n}]=(n-1)L_{-n-1},
+    \qquad
+    [E,L_{-n}]=(n+1)L_{1-n}.
+\end{equation*}
+Commuting either operator to the right replaces a single mode by a single mode. The $D$ produced by the second identity at $n=2$ can itself be moved to the right, and $D\Omega=E\Omega=0$. Thus for $a\in W^{S}_{p,h}$ and $h\ge 1$ we have $Ea\in F_{p,h-1}$ and
+\begin{equation*}
+    S(Ea,b)=S(a,Db)=0
+    \qquad (b\in F_{p-1,h-1}).
+\end{equation*}
+Thus $E$ takes radial layer $p$ into the same layer one weight lower. By~\eqref{eq:plane}, $B_h$ is Hermitian and keeps distinct radial layers orthogonal. For a nonzero $a$ in any one layer, multiplication by $(-1)^p$ makes every summand nonnegative and the first strictly positive. Hence
+\begin{equation*}
+    (-1)^p B_h(a,a)\ge (-1)^p S(a,a)>0.
+\end{equation*}
+
+Each step $F_{p,h}$ is therefore a $B_h$-orthogonal direct sum of definite subspaces, so the radical of the restriction is zero. Taking the orthogonal complement of $F_{p-1,h}$ in this sum gives $W_{p,h}=W^{S}_{p,h}$. Coincident successive steps give a zero layer. Weight zero has only the vacuum layer, with $B_0(\Omega,\Omega)=1$, and $V_{Q,1}=0$.
+
+Each mode in a spanning word raises the weight by at least two, so $F_{\lfloor h/2\rfloor,h}=V_{Q,h}$. On the resulting finite orthogonal decomposition set $\sigma|_{W_{p,h}}=(-1)^p$. Write $a=\sum_p a_p$ and $b=\sum_p b_p$ with $a_p,b_p\in W_{p,h}$. Then
+\begin{equation*}
+    H_h(a,b)=B_h(a,\sigma b)=\sum_p(-1)^p B_h(a_p,b_p).
+\end{equation*}
+The right-hand side is a direct sum of positive definite Hermitian forms. Hence $H_h$ is positive definite.
+\end{proof}
+
+\begin{remark}[Derivatives of quasiprimary states]
+Let $u,v$ be quasiprimary states of weight $\Delta>0$, so $Eu=Ev=0$. Since $[E,D]=2L_0$ gives $ED^r u=r(2\Delta+r-1)D^{r-1}u$ for $r\ge 1$, we can compute the radial form recursively by adjointness. For an independent calculation of the plane form, use $Y(Du,z)=\partial_z Y(u,z)$. Differentiate $(-1)^\Delta S(u,v)(z-w)^{-2\Delta}$ in $z$ and $w$ each $r$ times and set $z-w=\mathrm{i}$. The two calculations give
+\begin{align*}
+    S(D^r u,D^r v)&=r!(2\Delta)_r S(u,v),\\
+    B_{\Delta+r}(D^r u,D^r v)&=(2\Delta)_{2r} S(u,v).
+\end{align*}
+Here $(x)_r$ denotes the rising factorial. The second formula uses $(-1)^{\Delta+r}\mathrm{i}^{-2(\Delta+r)}=1$. The ratio $(2\Delta)_{2r}/(r!(2\Delta)_r)$ is strictly positive. In particular, $L_2 T=(c_Q/2)\Omega$ gives
+\begin{equation*}
+    S(T,T)=B_2(T,T)=\frac{c_Q}{2},
+    \qquad S(DT,DT)=2c_Q,
+    \qquad B_3(DT,DT)=10c_Q.
+\end{equation*}
+\end{remark}

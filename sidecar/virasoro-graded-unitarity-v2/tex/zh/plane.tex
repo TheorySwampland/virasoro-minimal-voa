@@ -1,0 +1,74 @@
+\section{从径向型到平面两点型}\label{sec:plane}
+
+取 $q=Q-2$。由定理~\ref{thm:affine}，定理~\ref{thm:transfer} 的仿射假设成立。因此 $V_Q$ 的径向型 $S$ 在每个滤过步 $F_{p,h}$ 上的限制都非退化。记径向正交层为 $W^{S}_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{S}}$，则有
+\begin{equation*}
+    F_{p,h}=\bigoplus_{r=0}^{p}W^{S}_{r,h},
+    \qquad
+    (-1)^p S(a,a)>0 \quad (0\ne a\in W^{S}_{p,h}).
+\end{equation*}
+
+记 $D=L_{-1}$，$E=L_1$。由于 $T$ 是 $\rho$ 固定的权二准初级态，将不变型公式用于 $T$ 并比较模的系数，得到 $\beta(L_n a,b)=\beta(a,L_{-n}b)$ 及 $L_n^\sharp=L_{-n}$。特别地，$D^\sharp=E$。
+
+\begin{lemma}\label{lem:plane}
+对任意 $a,b\in V_{Q,h}$，平面两点型满足
+\begin{equation}\label{eq:plane}
+    B_h(a,b)=\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+令 $x=z-w$，先按 $w$ 的非负幂展开。由创生公式 $Y(\rho b,w)\Omega=e^{wD}\rho b$ 和平移协变性 $Y(a,z)e^{wD}=e^{wD}Y(a,x)$，可将第二个插入点移到原点，因为 $E\Omega=0$ 使真空期望在平移下不变。再用 $\beta$ 的不变性、创生公式和 $\beta$ 的对称性，得到
+\begin{align*}
+    \langle Y(a,z)Y(\rho b,w)\rangle
+    &=\beta(Y(a,x)\rho b,\Omega)\\
+    &=\beta\bigl(\rho b,Y(e^{xE}(-x^{-2})^{L_0}a,x^{-1})\Omega\bigr)\\
+    &=(-1)^h x^{-2h}S(e^{D/x}e^{xE}a,b).
+\end{align*}
+由于 $L_0$ 自伴，只有权为 $h$ 的项能与 $b$ 配对。因此两个指数中 $D$ 和 $E$ 的次数必须相同。又因 $E^{h+1}a=0$，故
+\begin{equation*}
+    S(e^{D/x}e^{xE}a,b)
+    =\sum_{s=0}^{h}\frac{S(D^s E^s a,b)}{(s!)^2}
+    =\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation*}
+这就给出了两点函数在 $z\ne w$ 处的有理延拓。取 $(z,w)=(\mathrm{i}/2,-\mathrm{i}/2)$，因 $(-1)^h\mathrm{i}^{-2h}=1$，即得式~\eqref{eq:plane}。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:main} 的证明]
+算子 $D$ 与 $E$ 都保持长度滤过。事实上，对 $n\ge 2$ 有
+\begin{equation*}
+    [D,L_{-n}]=(n-1)L_{-n-1},
+    \qquad
+    [E,L_{-n}]=(n+1)L_{1-n}.
+\end{equation*}
+将这两个算子逐次向右移，产生的每个对易子都只含一个模。第二式在 $n=2$ 时产生的 $D$ 也可继续右移，且 $D\Omega=E\Omega=0$。因此，若 $a\in W^{S}_{p,h}$ 且 $h\ge 1$，则 $Ea\in F_{p,h-1}$，并且
+\begin{equation*}
+    S(Ea,b)=S(a,Db)=0
+    \qquad (b\in F_{p-1,h-1}).
+\end{equation*}
+故 $E$ 将第 $p$ 个径向正交层映入低一权的同一层。由式~\eqref{eq:plane}，$B_h$ 是 Hermitian 型，且不同径向层对它仍然正交。对同一层中的非零向量 $a$，乘以 $(-1)^p$ 后，和式的每一项均非负，首项严格为正，故
+\begin{equation*}
+    (-1)^p B_h(a,a)\ge (-1)^p S(a,a)>0.
+\end{equation*}
+
+于是每一步 $F_{p,h}$ 都是若干定号子空间关于 $B_h$ 的正交直和，限制根为零。在此直和中取 $F_{p-1,h}$ 的正交补，得到 $W_{p,h}=W^{S}_{p,h}$。若相邻两步相同，该层即为零。权零只有真空层，$B_0(\Omega,\Omega)=1$，而 $V_{Q,1}=0$。
+
+生成字中的每个模至少将权提高二，故 $F_{\lfloor h/2\rfloor,h}=V_{Q,h}$。在所得有限正交分解上令 $\sigma|_{W_{p,h}}=(-1)^p$。写 $a=\sum_p a_p$，$b=\sum_p b_p$，其中 $a_p,b_p\in W_{p,h}$。于是
+\begin{equation*}
+    H_h(a,b)=B_h(a,\sigma b)=\sum_p(-1)^p B_h(a_p,b_p).
+\end{equation*}
+右端是各层正定 Hermitian 型的直和，故 $H_h$ 正定。
+\end{proof}
+
+\begin{remark}[准初级态的导数]
+设 $u,v$ 是权 $\Delta>0$ 的准初级态，即 $Eu=Ev=0$。由 $[E,D]=2L_0$ 得 $ED^r u=r(2\Delta+r-1)D^{r-1}u$（$r\ge 1$），故可用伴随关系递推计算径向型。平面两点型则可独立地由 $Y(Du,z)=\partial_z Y(u,z)$ 计算。对 $(-1)^\Delta S(u,v)(z-w)^{-2\Delta}$ 关于 $z$ 和 $w$ 各求 $r$ 次导数后取 $z-w=\mathrm{i}$。两种计算分别给出
+\begin{align*}
+    S(D^r u,D^r v)&=r!(2\Delta)_r S(u,v),\\
+    B_{\Delta+r}(D^r u,D^r v)&=(2\Delta)_{2r} S(u,v).
+\end{align*}
+这里 $(x)_r$ 表示上升阶乘。第二式用到了 $(-1)^{\Delta+r}\mathrm{i}^{-2(\Delta+r)}=1$。两个系数之比 $(2\Delta)_{2r}/(r!(2\Delta)_r)$ 恒正。特别地，由 $L_2 T=(c_Q/2)\Omega$ 得
+\begin{equation*}
+    S(T,T)=B_2(T,T)=\frac{c_Q}{2},
+    \qquad S(DT,DT)=2c_Q,
+    \qquad B_3(DT,DT)=10c_Q.
+\end{equation*}
+\end{remark}

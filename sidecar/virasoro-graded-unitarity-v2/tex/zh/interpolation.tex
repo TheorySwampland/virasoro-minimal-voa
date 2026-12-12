@@ -1,0 +1,91 @@
+\section{用插值估计奇异符号的权}\label{app:interpolation}
+
+下面从严格模型直接推出引理~\ref{lem:height} 中的权重界。只用第~\ref{sec:input} 节中奇异空间计数所依赖的线性嵌入。我们将选取一族带参数的形式幂级数，使模型的生成元在每个参数单独趋于零时都正则。由此可用水平自旋限制奇异符号中出现的导数阶数。
+
+用普通幂级数 $W(z)=\sum_{i\ge0}W_i z^i$，同样记 $x(z),y(z)$。令
+\begin{equation*}
+    A_m=\mathbb{C}[W_i\mid i\ge0]\big/\bigl([z^n]W(z)^m\mid n\ge0\bigr).
+\end{equation*}
+在 $A_m[x_i,y_i\mid i\ge0]$ 中，用下列记号表示式~\eqref{eq:model} 中的级数。
+\begin{equation*}
+    \mathsf{e}=x^2,\qquad \mathsf{f}=-y^2,\qquad
+    \mathsf{H}=-2xy,\qquad \mathsf{T}=W+xy'-x'y.
+\end{equation*}
+赋予 $x_i,y_i$ 共形权 $i+\tfrac{1}{2}$、长度 $\tfrac{1}{2}$，赋予 $W_i$ 共形权 $i+2$、长度 $1$。非负流模按 $A_m$-线性导子作用，其作用由下式逐系数确定。
+\begin{equation*}
+    e_n(x,y)=z^n(0,x),\qquad f_n(x,y)=z^n(y,0),\qquad
+    H_n(x,y)=z^n(x,-y).
+\end{equation*}
+特别地，$J_n\mathsf{T}=n z^{n-1}\mathsf{J}$（$n>0$），$J_0\mathsf{T}=0$，其中 $J=e,f,H$。单射~\eqref{eq:strict} 交织这些模并保权。
+设共形权为 $h$ 的非零符号被所有正流模及 $f_0$ 杀死，电荷为 $-2j$。它的像仍是满足同样条件的非零向量。下文的乘法和代入都在目标多项式环中进行，无需假定单射保乘法。
+
+Weyl 元 $(x,y)\mapsto(y,-x)$ 固定 $W$，保持 $\mathcal{B}_{m,p}$ 及权，并将 $(e_n,f_n,H_n)$ 共轭为 $(-f_n,-e_n,-H_n)$。它将上述最低权向量送到电荷为 $2j$ 的最高权向量，后者仍被所有正流模杀死。
+
+若该向量中出现的 $x_i,y_i$ 的最大下标为 $N>0$，则 $e_N,f_N$ 在其上分别作用为 $x_0\partial_{y_N},y_0\partial_{x_N}$。即使 $A_m$ 含幂零元，多项式变量 $x_0,y_0$ 仍非零因子。故两个偏导数均为零。依次递降 $N$ 可消去所有正下标的 $x_i,y_i$，再由 $e_0=x_0\partial_{y_0}$ 消去 $y_0$。由电荷、长度和共形权得
+\begin{equation*}
+    0\ne x_0^{2j}P(W)\in\mathcal{B}_{m,p},\qquad
+    p=j+r,\qquad h=j+2r+d,
+\end{equation*}
+其中 $P\in A_m$ 的每个单项式都含 $r$ 个 $W_i$，下标和为 $d$。这两个次数在 $A_m$ 中都有定义，因为每条关系对它们都齐次。若 $r=0$，则 $h=j$。这也涵盖 $m=1$，因为 $A_1=\mathbb{C}$。以下设 $r>0$，故 $t=m-1\ge1$。
+
+\begin{lemma}\label{lem:interpolation}
+在上述条件下，$r\le tj$ 且 $d\le r(j-1)$。
+\end{lemma}
+
+\begin{proof}
+关于下标的间距条件和按模 $m-1$ 分组的外代数分离法，参见 Ait El Manssour 与 Pogudin~\cite[命题 4.2 的证明，式 (6)]{AEP}。这里把一族奇级数取为具有简单极点的有理函数，以便同时控制四个模型生成级数。
+
+先将 $P$ 写成下标满足下列条件的单项式 $W_{n_1}\cdots W_{n_r}$ 的线性组合。
+\begin{equation*}
+    0\le n_1\le\cdots\le n_r,\qquad n_{i+t}\ge n_i+2\quad(i+t\le r).
+\end{equation*}
+若第二个条件失效，就有 $m$ 个下标至多相差一。设它们的和为 $b$，则这组下标在 $[z^b]W(z)^m=0$ 中给出唯一使平方和最小的单项式，系数非零。用其余项替换它，平方和严格增加，而总和 $d$ 固定，故过程终止。合并同类项后，因 $P\ne0$，至少剩下一项。将每项的下标从大到小排列，按字典序选取最小的列表。以 $(n_1,\ldots,n_r)$ 记所选列表的逆序。
+
+将位置 $1,\ldots,r$ 按模 $t$ 的剩余类分为 $I_1,\ldots,I_t$。在每组 $I_\alpha=\{i_1<\cdots<i_\ell\}$ 内，令 $u_{i_\nu}=n_{i_\nu}-(\nu-1)$。由下标间距可知，组内的 $u_i$ 是严格递增的非负整数。
+
+取独立参数 $a_1,\ldots,a_r$，记 $\zeta_i=a_i^{-1}$。在 $\mathbb{C}(a_1,\ldots,a_r)$ 上取以 $\sigma_i$ 及 $\eta_{\alpha,s}$ 为生成元的外代数，其中 $1\le i\le r$，$0\le s<|I_\alpha|$。令
+\begin{equation*}
+    \chi_\alpha(z)=\sum_{0\le s<|I_\alpha|}\eta_{\alpha,s}z^s,\qquad
+    \mathcal{W}(z)=\sum_{\alpha=1}^{t}
+    \biggl(\sum_{i\in I_\alpha}\frac{\sigma_i}{z-a_i}\biggr)\chi_\alpha(z).
+\end{equation*}
+每组给出两个奇元之积，平方为零，各组的贡献彼此交换。故 $\mathcal{W}^m=0$，在 $z=0$ 展开即可将 $W$ 代为 $\mathcal{W}$。按固定次序取 $P(\mathcal{W})$ 中全部外代数生成元之积的系数 $D$。由下式知 $D$ 是 $\zeta_i$ 的多项式。
+\begin{equation*}
+    [z^n]\mathcal{W}(z)=-\sum_{\alpha=1}^{t}\sum_{i\in I_\alpha}
+    \sum_{\substack{0\le s<|I_\alpha|\\s\le n}}
+    \sigma_i\eta_{\alpha,s}\zeta_i^{n-s+1}.
+\end{equation*}
+
+断言 $D$ 中 $\prod_i\zeta_i^{u_i+1}$ 的系数非零。要得到此项，与 $\sigma_i$ 配对的 $\eta_{\alpha,s_i}$ 必须来自因子 $W_{u_i+s_i}$，且在每组内 $s_i$ 恰好遍历 $0,\ldots,\ell-1$。若同组的 $i<i'$ 满足 $s_i>s_{i'}$，交换这两个 $s$ 值就使新的下标 $u_{i'}+s_i$ 大于原来的两个下标，从而严格增大整个降序列表的字典序。因此最大列表只在各组都取 $s_{i_\nu}=\nu-1$ 时出现，此时恰为所选列表。由选择的最小性，其他单项式都无贡献。所选单项式的各项贡献仅相差偶元 $\sigma_i\eta_{\alpha,s_i}$ 的次序，故同号。
+
+下面用插值限制 $D$ 对每个变量的次数。令
+\begin{equation*}
+    g(z)=\prod_{i=1}^{r}(z-a_i),\qquad
+    \Delta=\prod_{i<i'}(a_i-a_{i'}),\qquad
+    C_\Delta=\mathbb{C}[a_1,\ldots,a_r,\Delta^{-1}].
+\end{equation*}
+用 Lagrange 插值取次数小于 $r$ 的多项式 $b(z)$，使 $b(a_i)=\sigma_i\chi_\alpha(a_i)$（$i\in I_\alpha$）。插值只需倒置根差，故其系数属于 $C_\Delta$ 上外代数的偶部。由于各 $b(a_i)^2=0$ 且 $z-a_i$ 两两互素，$g$ 整除 $b^2$。在系数域中添入 $\sqrt{g(0)}$ 后，在 $z=0$ 处取形式幂级数 $x^2=g$，$y=b/x$。四个生成级数变为
+\begin{equation*}
+    g,\qquad -b^2/g,\qquad -2b,\qquad
+    \mathcal{W}+b'-b\,g'/g
+    =b'+\sum_{\alpha=1}^{t}\sum_{i\in I_\alpha}
+    \frac{\sigma_i\chi_\alpha(z)-b(z)}{z-a_i}.
+\end{equation*}
+最后一式的各分子在 $z=a_i$ 处为零。所有除式都是首一的，故四个级数都是 $C_\Delta$ 上外代数中的多项式。由于 $x_0^{2j}P(W)\in\mathcal{B}_{m,p}$，代入后取同一外代数系数便得
+\begin{equation*}
+    g(0)^j D(a_1^{-1},\ldots,a_r^{-1})\in C_\Delta.
+\end{equation*}
+由于 $\Delta$ 不被任何 $a_i$ 整除，该 Laurent 多项式中每个 $a_i$ 的指数均非负。故 $\deg_{\zeta_i}D\le j$，从而 $u_i+1\le j$。每组的 $\ell$ 个 $u_i$ 在 $0,\ldots,j-1$ 中严格递增，故 $\ell\le j$，且
+\begin{equation*}
+    \sum_{\nu=1}^{\ell}n_{i_\nu}
+    =\sum_{\nu=1}^{\ell}(u_{i_\nu}+\nu-1)
+    \le\sum_{\nu=1}^{\ell}(j-\ell+2\nu-2)
+    =\ell(j-1).
+\end{equation*}
+对 $t$ 组求和即得两条不等式。
+\end{proof}
+
+因此在所有情形下都得到所需的权重界
+\begin{equation*}
+    h=j+2r+d\le j+r(j+1)\le j+(m-1)j(j+1).
+\end{equation*}

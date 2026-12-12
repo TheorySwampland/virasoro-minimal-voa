@@ -1,0 +1,117 @@
+% Shared article design. The language switch is expandable in bookmarks.
+\usepackage[a4paper,top=27mm,bottom=26mm,left=26mm,right=26mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[ItalicFont=STIXTwoText-Italic.otf,BoldFont=STIXTwoText-Bold.otf,BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf,Scale=0.98]
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,Script=Default]
+\setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+\xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+\linespread{1.202}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{xcolor,etoolbox,booktabs,tabularx,needspace}
+\usepackage{microtype}
+\usepackage{titlesec,fancyhdr}
+\definecolor{ink}{HTML}{192D41}
+\definecolor{accent}{HTML}{00665C}
+\definecolor{muted}{HTML}{496172}
+\definecolor{fine}{HTML}{A9BCBB}
+\newcommand{\papername}{Virasoro 极小模型 (2,Q) 的分级幺正性}
+\newcommand{\shortname}{Virasoro 极小模型的分级幺正性}
+\newcommand{\notename}{研究意义}
+\newcommand{\reviewname}{匿名审阅稿}
+\usepackage[unicode,bookmarksnumbered=true,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\ifNote\notename\space\textendash\space\fi\papername},pdfsubject={\reviewname},pdfauthor={},pdfcreator={XeLaTeX},pdfkeywords={},pdfdisplaydoctitle=true}
+\hypersetup{pdflang=zh-CN}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\tablename}{表}
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
+    \usepackage{amsthm}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{lemma}[definition]{Lemma}
+    \newtheorem{theorem}[definition]{Theorem}
+    \theoremstyle{remark}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+}
+\patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Cannot localize theorem}{}}
+\patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Cannot localize lemma}{}}
+\patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Cannot localize definition}{}}
+\patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Cannot localize remark}{}}
+\patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Cannot localize fact}{}}
+\renewcommand{\proofname}{证明}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{1}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{1.8pt plus 0.5pt minus 0.4pt}
+\setlength{\emergencystretch}{1.6em}
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=9000
+\allowdisplaybreaks[0]
+\raggedbottom
+\AtBeginDocument{%
+    \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\abovedisplayshortskip}{2pt plus 2pt}%
+    \setlength{\belowdisplayshortskip}{4pt plus 1pt}%
+    \setlength{\jot}{3.5pt}%
+}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{0.67em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 3pt}{5pt}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 2pt}{3pt}
+\newcommand{\lead}[1]{\par\noindent\textbf{\color{ink}#1}\enspace}
+\newcommand{\sect}[1]{第~\ref{#1} 节}
+\newcommand{\app}[1]{附录~\ref{#1}}
+\newcommand{\slg}{\mathfrak{sl}_{2}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\formrad}{rad}
+\DeclareMathOperator{\sgnchar}{sig}
+\newcommand{\preprint}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doiurl}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\voasource}[2]{\href{https://github.com/Fedor-Popov/Lean_VOA/blob/faedf8eb9e3fe275d3ac09e645aac694e496e965/#1}{#2}}
+\newcommand{\upfile}[2]{\voasource{VOA/Examples/#1.lean}{#2}}
+\newcommand{\hdrtitle}{\ifNote\notename\else\shortname\fi}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}\hdrtitle}
+\fancyhead[R]{\sffamily\small\color{accent}\reviewname}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{fine}\hrule width \headwidth height \headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{opening}{%
+    \fancyhf{}
+    \fancyfoot[C]{\small\color{muted}\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+\newcommand{\opening}{%
+    \thispagestyle{opening}
+    \phantomsection\pdfbookmark[0]{\ifNote\notename\space\textendash\space\fi\papername}{opening}
+    \noindent{\sffamily\small\color{accent}\ifNote\textbf{\notename}\else 数学物理\fi\hfill\reviewname\par}
+    \vspace{2pt}{\color{fine}\hrule height 0.6pt}\vspace{14pt}
+    {\centering\color{ink}\bfseries\fontsize{20.5}{25}\selectfont
+        Virasoro 极小模型 $(2,Q)$ 的分级幺正性\par}
+    \vspace{9pt}
+}
+\newenvironment{abstracttext}{%
+    \begin{list}{}{\setlength{\leftmargin}{1.35em}\setlength{\rightmargin}{1.35em}\setlength{\topsep}{2pt}\setlength{\parsep}{3pt}}
+    \item[]\small\textbf{\color{accent}摘要}\enspace\ignorespaces
+}{%
+    \end{list}
+}
+\ifNote
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{5pt plus 1pt minus 1pt}
+    \titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{3pt}
+\fi

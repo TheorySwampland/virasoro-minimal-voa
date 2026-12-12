@@ -1,0 +1,106 @@
+\section{A sum of squares for positive current modes}\label{sec:square}
+
+We argue by induction on conformal weight $d$, proving that the radial form $S$ is nondegenerate on every filtration step $R_{p,d}$ and that $(-1)^p S$ is positive definite on the corresponding layer $P_{p,d}=R_{p,d}\cap R_{p-1,d}^{\perp_S}$. At weight zero there is only the vacuum layer, with $S(\Omega,\Omega)=1$. Fix $h>0$ and assume both assertions for all $d<h$.
+
+% LeanVOA, CurrentSystem.layerNondegenerate_of_lower.
+To show that the radical of the restriction vanishes, we use the argument of the nondegeneracy lemma for current systems in LeanVOA~\cite{leanvoa}.
+
+\begin{lemma}\label{lem:radical}
+The positive current modes have zero common kernel on the whole of $U_h$. For every $p$ the restriction of $S$ to $R_{p,h}$ has zero radical.
+\end{lemma}
+
+\begin{proof}
+The negative current modes acting on the vacuum generate $U$, so $U_h=\sum_{a,\,1\le n\le h}J^a_{-n}U_{h-n}$. By adjointness the common kernel is orthogonal to this sum. The radical of the radial form is an ideal that excludes the vacuum, hence zero in the simple quotient. Distinct weights are orthogonal, so $S$ is nondegenerate on $U_h$, proving the first assertion.
+
+Take $v\in R_{p,h}$ with $S(v,R_{p,h})=0$. For $n>0$ we have $J^a_n v\in R_{p,h-n}$ and $S(J^a_n v,w)=S(v,J^a_{-n}w)=0$ for $w\in R_{p-1,h-n}$. Thus all $J^a_n v$ lie in layer $p$ at lower weights. Since $C_0$ preserves each filtration step, \eqref{eq:sugawara} gives
+\begin{equation*}
+    0=S\bigl((k+2)hv-\tfrac{1}{2}C_0v,v\bigr)
+      =\sum_{a,\,1\le n\le h} S(J^a_n v,J^a_n v).
+\end{equation*}
+After multiplication by $(-1)^p$, each summand is nonnegative by induction and vanishes only when the corresponding vector is zero. Thus every positive current mode kills $v$, whence $v=0$ by the first assertion.
+\end{proof}
+
+For $0\le d\le h$ we now have orthogonal splittings $R_{p,d}=R_{p-1,d}\oplus^{\perp} P_{p,d}$ with nondegenerate layers. The filtration exhausts $U_d$. Write $\pi_{p,d}$ for the orthogonal projection onto layer $p$. On the sum of these weight spaces define a Hermitian form $G$ by keeping distinct weights orthogonal and setting
+\begin{equation*}
+    G|_{P_{p,d}}=(-1)^p S|_{P_{p,d}},\qquad
+    G(P_{p,d},P_{p',d})=0\quad(p\ne p').
+\end{equation*}
+Thus $G$ is nondegenerate, with positivity known only for $d<h$. Each $J^a_0$ is self-adjoint and preserves every step, so it commutes with the layer projections and is self-adjoint for $G$ as well.
+
+Let $i=(a,n)$ and $u=(b,\ell)$ range independently over $\mathcal{I}_h=\{1,2,3\}\times\{1,\dots,h\}$. For $v\in P_{p,d}$, the vector $J^a_n v$ belongs to step $p$ and is orthogonal to $R_{p-2,d-n}$ since $J^a_{-n}$ takes the latter into $R_{p-1,d}$. Thus a positive mode preserves the layer or lowers it by one. By $S$-adjointness a negative mode preserves the layer or raises it by one. Write
+\begin{equation}\label{eq:splitcurrent}
+    \begin{aligned}
+        J^a_n v&=\underbrace{\pi_{p,d-n}J^a_n v}_{A_i v}
+                  +\underbrace{\pi_{p-1,d-n}J^a_n v}_{B_i v},\\
+        J^a_{-n}v&=\pi_{p,d+n}J^a_{-n}v
+                  +\underbrace{\pi_{p+1,d+n}J^a_{-n}v}_{E_i v}
+                  \qquad(d+n\le h).
+    \end{aligned}
+\end{equation}
+We use negative modes only when the target weight is at most $h$. Any composition passing through a negative weight is zero. The natural map $P_{p,d}\to R_{p,d}/R_{p-1,d}$ is an isomorphism under which $A_i$ represents the positive mode on the associated graded space. For $z\in P_{p-1,d-n}$ the opposite signs of adjacent layers give
+\begin{equation*}
+    G(B_i v,z)=(-1)^{p-1} S(v,J^a_{-n}z)=-G(v,E_i z).
+\end{equation*}
+Thus $B_i^\dagger=-E_i$ for the $G$-adjoint. Since $L_0$ and $C_0$ preserve each layer, the sum of current products in \eqref{eq:sugawara} has zero raising component. Denote by $X$ the sum of the terms that first lower the layer and then raise it. We have
+\begin{equation*}
+    \sum_u E_u A_u=0,\qquad X:=\sum_u E_u B_u
+    \qquad(0\le d\le h).
+\end{equation*}
+
+Write also $B^c_s=B_{(c,s)}$ and $E^c_s=E_{(c,s)}$, with $B^c_s=0$ for $s>h$ and $E^c_s=0$ for $s\le0$. The component of $[J^a_n,J^b_\ell]$ lowering the layer by one gives
+\begin{equation*}
+    A_i B_u+B_i A_u-A_u B_i-B_u A_i=\sum_c f_{abc} B^c_{n+\ell}.
+\end{equation*}
+Thus the operator $F_{iu}$, antisymmetric in $i,u$, admits two expressions.
+\begin{equation}\label{eq:curvature}
+    F_{iu}:=B_u A_i-B_i A_u
+    =A_i B_u-A_u B_i-\sum_c f_{abc} B^c_{n+\ell}.
+\end{equation}
+
+\begin{theorem}\label{thm:square}
+For every $v\in P_{p,h}$ we have
+\begin{equation}\label{eq:square}
+    \begin{aligned}
+        P(v)&:=\frac{1}{2}\sum_{i,u}G(F_{iu}v,F_{iu}v)\\
+            &=\sum_{i,u}G(F_{iu}v,B_u A_i v)
+             =-\sum_i G(A_i Xv,A_i v)\ge 0.
+    \end{aligned}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+We first use the second expression in \eqref{eq:curvature} to prove the contraction identity
+\begin{equation}\label{eq:contract}
+    \sum_u E_u F_{iu}v=A_i Xv.
+\end{equation}
+Apply the mixed commutator $[J^a_n,J^b_{-\ell}]$ to $B_u v$ and take the component raising the layer by one. This gives
+\begin{equation*}
+    (A_i E_u-E_u A_i)B_u v=\sum_c f_{abc} E^c_{\ell-n}B_u v.
+\end{equation*}
+For $\ell=n$ the zero mode and the central term both preserve the layer. For $\ell<n$ a positive mode has no raising component. The two orders of composition pass through the weights
+\begin{equation*}
+    h-\ell\longrightarrow h\longrightarrow h-n,\qquad
+    h-\ell\longrightarrow h-\ell-n\longrightarrow h-n.
+\end{equation*}
+Neither path exceeds weight $h$. If $n+\ell>h$, then $F_{iu}v=0$ and the second path gives zero, but the first can still contribute. We therefore keep the full rectangle $1\le n,\ell\le h$ when commuting the operators.
+
+At weight $h-n$ we have $(\sum_u E_u A_u)B_i v=0$. Dropping this term and then moving $A_i$ to the left of $E_u$ gives
+\begin{equation*}
+    \begin{aligned}
+        \sum_u E_u F_{iu}v
+        &=\sum_u E_u A_i B_u v
+          -\sum_{\ell=1}^{h-n}\sum_{b,c} f_{abc} E^b_\ell B^c_{n+\ell}v\\
+        &=A_i Xv-\sum_{\ell=n+1}^{h}\sum_{b,c} f_{abc} E^c_{\ell-n} B^b_\ell v\\
+        &\phantom{{}=A_i Xv}{}-\sum_{r=1}^{h-n}\sum_{b,c} f_{abc} E^b_r B^c_{n+r}v.
+    \end{aligned}
+\end{equation*}
+In the first correction term set $\ell=n+r$ and interchange $b,c$. Since $f_{acb}=-f_{abc}$, the two corrections cancel term by term, proving \eqref{eq:contract}. This cancellation precedes the pairing, so the structure constants are never conjugated.
+
+Finally substitute the first expression in \eqref{eq:curvature} into the second slot of $G(F_{iu}v,F_{iu}v)$. Interchanging $i,u$ and using $F_{ui}=-F_{iu}$ makes the two contributions to $P(v)$ equal, cancelling the factor $1/2$. Now $B_u^\dagger=-E_u$ and \eqref{eq:contract} give
+\begin{equation*}
+    \sum_{i,u}G(F_{iu}v,B_u A_i v)
+    =-\sum_i G\Bigl(\sum_u E_u F_{iu}v,A_i v\Bigr)
+    =-\sum_i G(A_i Xv,A_i v).
+\end{equation*}
+Each $F_{iu}v$ has weight $h-n-\ell<h$, so $P(v)\ge0$ uses only positivity at lower weights.
+\end{proof}

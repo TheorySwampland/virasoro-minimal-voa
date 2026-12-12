@@ -1,0 +1,91 @@
+\section{Bounding the weight of a singular symbol by interpolation}\label{app:interpolation}
+
+We give a direct proof of the weight bound in Lemma~\ref{lem:height} using only the linear embedding underlying the count of singular vectors in Section~\ref{sec:input}. We choose a family of formal series for which the model generators remain regular as each parameter separately tends to zero. This regularity bounds the orders of derivatives in a singular symbol in terms of its horizontal spin.
+
+Write $W(z)=\sum_{i\ge0}W_i z^i$ and use the same ordinary power series convention for $x(z),y(z)$. Put
+\begin{equation*}
+    A_m=\mathbb{C}[W_i\mid i\ge0]\big/\bigl([z^n]W(z)^m\mid n\ge0\bigr).
+\end{equation*}
+In $A_m[x_i,y_i\mid i\ge0]$ denote the series in \eqref{eq:model} by
+\begin{equation*}
+    \mathsf{e}=x^2,\qquad \mathsf{f}=-y^2,\qquad
+    \mathsf{H}=-2xy,\qquad \mathsf{T}=W+xy'-x'y.
+\end{equation*}
+Give $x_i,y_i$ conformal weight $i+\tfrac{1}{2}$ and length $\tfrac{1}{2}$, and $W_i$ weight $i+2$ and length $1$. The nonnegative current modes act by $A_m$-linear derivations given coefficientwise by
+\begin{equation*}
+    e_n(x,y)=z^n(0,x),\qquad f_n(x,y)=z^n(y,0),\qquad
+    H_n(x,y)=z^n(x,-y).
+\end{equation*}
+In particular $J_n\mathsf{T}=n z^{n-1}\mathsf{J}$ for $n>0$ and $J_0\mathsf{T}=0$, where $J=e,f,H$. The injection \eqref{eq:strict} intertwines these modes and preserves weights.
+Consider a nonzero symbol of conformal weight $h$ and charge $-2j$ killed by all positive current modes and by $f_0$. Its image is nonzero and satisfies the same conditions. All products and substitutions below take place in the target polynomial ring, so multiplicativity of the injection is unnecessary.
+
+The Weyl element $(x,y)\mapsto(y,-x)$ fixes $W$, preserves $\mathcal{B}_{m,p}$ and the conformal weight, and conjugates $(e_n,f_n,H_n)$ to $(-f_n,-e_n,-H_n)$. It takes this lowest weight vector to a highest weight vector of charge $2j$ still killed by all positive current modes.
+
+If $N>0$ is the largest index of any $x_i,y_i$ occurring in this vector, then $e_N,f_N$ act on it as $x_0\partial_{y_N},y_0\partial_{x_N}$, respectively. The indeterminates $x_0,y_0$ are nonzero divisors even when $A_m$ has nilpotents, so both partial derivatives vanish. Descending in $N$ removes all $x_i,y_i$ of positive index, and $e_0=x_0\partial_{y_0}$ then removes $y_0$. Charge, length and conformal weight give
+\begin{equation*}
+    0\ne x_0^{2j}P(W)\in\mathcal{B}_{m,p},\qquad
+    p=j+r,\qquad h=j+2r+d,
+\end{equation*}
+where $P\in A_m$ is homogeneous of degree $r$ in the $W_i$ and index sum $d$. Both gradings descend to $A_m$ since the relations are homogeneous in each. If $r=0$ then $h=j$. This includes $m=1$, since $A_1=\mathbb{C}$. Henceforth $r>0$, so $t=m-1\ge1$.
+
+\begin{lemma}\label{lem:interpolation}
+Under these hypotheses, $r\le tj$ and $d\le r(j-1)$.
+\end{lemma}
+
+\begin{proof}
+For the gap condition and separation by exterior variables grouped modulo $m-1$, compare Ait El Manssour and Pogudin~\cite[proof of Proposition 4.2, (6)]{AEP}. Here we take one family of odd series to be rational functions with simple poles to control all four generating series simultaneously.
+
+First express $P$ as a linear combination of monomials $W_{n_1}\cdots W_{n_r}$ with
+\begin{equation*}
+    0\le n_1\le\cdots\le n_r,\qquad n_{i+t}\ge n_i+2\quad(i+t\le r).
+\end{equation*}
+If the second condition fails, some $m$ indices differ by at most one. Let $b$ be their sum. Their monomial uniquely minimizes the sum of squares in $[z^b]W(z)^m=0$ and has nonzero coefficient. Replacing it by the other terms increases the sum of squares strictly at fixed sum $d$, so the process terminates. After collecting like terms at least one monomial survives since $P\ne0$. Sort the indices of each surviving monomial from largest to smallest and choose the lexicographically least list. Denote its reverse by $(n_1,\ldots,n_r)$.
+
+Group the positions $1,\ldots,r$ by residue modulo $t$ into $I_1,\ldots,I_t$. In each group $I_\alpha=\{i_1<\cdots<i_\ell\}$ set $u_{i_\nu}=n_{i_\nu}-(\nu-1)$. The spacing of the indices makes the $u_i$ strictly increasing nonnegative integers within each group.
+
+Take independent parameters $a_1,\ldots,a_r$ and put $\zeta_i=a_i^{-1}$. Work in the exterior algebra over $\mathbb{C}(a_1,\ldots,a_r)$ on generators $\sigma_i$ and $\eta_{\alpha,s}$ with $1\le i\le r$ and $0\le s<|I_\alpha|$. Put
+\begin{equation*}
+    \chi_\alpha(z)=\sum_{0\le s<|I_\alpha|}\eta_{\alpha,s}z^s,\qquad
+    \mathcal{W}(z)=\sum_{\alpha=1}^{t}
+    \biggl(\sum_{i\in I_\alpha}\frac{\sigma_i}{z-a_i}\biggr)\chi_\alpha(z).
+\end{equation*}
+Each group contributes the product of two odd elements. These products square to zero and commute, so $\mathcal{W}^m=0$ and expansion at $z=0$ allows us to substitute $\mathcal{W}$ for $W$. Let $D$ be the coefficient in $P(\mathcal{W})$ of the product of all exterior generators in a fixed order. The following expansion shows that $D$ is polynomial in the $\zeta_i$,
+\begin{equation*}
+    [z^n]\mathcal{W}(z)=-\sum_{\alpha=1}^{t}\sum_{i\in I_\alpha}
+    \sum_{\substack{0\le s<|I_\alpha|\\s\le n}}
+    \sigma_i\eta_{\alpha,s}\zeta_i^{n-s+1}.
+\end{equation*}
+
+We claim that $\prod_i\zeta_i^{u_i+1}$ has nonzero coefficient in $D$. To contribute, the pair consisting of $\sigma_i$ and $\eta_{\alpha,s_i}$ must come from a factor $W_{u_i+s_i}$, and the $s_i$ in each group must run through $0,\ldots,\ell-1$ exactly once. If $i<i'$ in a group have $s_i>s_{i'}$, swapping their $s$ values produces an index $u_{i'}+s_i$ larger than both old indices. This strictly increases the full decreasing list lexicographically. Thus the largest list occurs only for $s_{i_\nu}=\nu-1$ in every group, giving precisely the chosen list. By its minimality among the surviving monomials, no other monomial contributes. All contributions from the chosen one have the same sign since they merely reorder the even pairs $\sigma_i\eta_{\alpha,s_i}$.
+
+We now bound the degree of $D$ in each variable by interpolation. Put
+\begin{equation*}
+    g(z)=\prod_{i=1}^{r}(z-a_i),\qquad
+    \Delta=\prod_{i<i'}(a_i-a_{i'}),\qquad
+    C_\Delta=\mathbb{C}[a_1,\ldots,a_r,\Delta^{-1}].
+\end{equation*}
+Use Lagrange interpolation to find a polynomial $b(z)$ of degree less than $r$ with $b(a_i)=\sigma_i\chi_\alpha(a_i)$ for $i\in I_\alpha$. Only root differences need to be inverted, so its coefficients lie in the even part of the exterior algebra over $C_\Delta$. Since $b(a_i)^2=0$ and the $z-a_i$ are pairwise coprime, $g$ divides $b^2$. After adjoining $\sqrt{g(0)}$ to the coefficient field, take formal series at $z=0$ with $x^2=g$ and $y=b/x$. The four generating series become
+\begin{equation*}
+    g,\qquad -b^2/g,\qquad -2b,\qquad
+    \mathcal{W}+b'-b\,g'/g
+    =b'+\sum_{\alpha=1}^{t}\sum_{i\in I_\alpha}
+    \frac{\sigma_i\chi_\alpha(z)-b(z)}{z-a_i}.
+\end{equation*}
+Each numerator in the last sum vanishes at $z=a_i$. All divisors are monic, so the four series are polynomials with coefficients in the exterior algebra over $C_\Delta$. Applying the same exterior coefficient extraction to the image of $x_0^{2j}P(W)\in\mathcal{B}_{m,p}$ gives
+\begin{equation*}
+    g(0)^j D(a_1^{-1},\ldots,a_r^{-1})\in C_\Delta.
+\end{equation*}
+Since no $a_i$ divides $\Delta$, every exponent of each $a_i$ in this Laurent polynomial is nonnegative. Thus $\deg_{\zeta_i}D\le j$, so $u_i+1\le j$. The $\ell$ integers $u_i$ in each group increase strictly within $0,\ldots,j-1$, giving $\ell\le j$ and
+\begin{equation*}
+    \sum_{\nu=1}^{\ell}n_{i_\nu}
+    =\sum_{\nu=1}^{\ell}(u_{i_\nu}+\nu-1)
+    \le\sum_{\nu=1}^{\ell}(j-\ell+2\nu-2)
+    =\ell(j-1).
+\end{equation*}
+Summing over the $t$ groups proves both inequalities.
+\end{proof}
+
+In all cases we obtain the required weight bound
+\begin{equation*}
+    h=j+2r+d\le j+r(j+1)\le j+(m-1)j(j+1).
+\end{equation*}

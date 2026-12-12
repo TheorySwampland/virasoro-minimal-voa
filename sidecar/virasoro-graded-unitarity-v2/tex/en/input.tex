@@ -1,0 +1,57 @@
+\section{A weight bound for singular symbols}\label{sec:input}
+
+The nonnegative current modes act on the associated graded space, with mode $n$ lowering weight by $n$. Write $(\gr_{\mathcal{R}}^{p} U)_h=R_{p,h}/R_{p-1,h}$. For an integer $j\ge0$ put
+\begin{equation}\label{eq:sing}
+    D_{p,h,j}=
+    \bigl\{\bar{v}\in(\gr_{\mathcal{R}}^{p} U)_h
+      \ \big|\ J^a_n\bar{v}=0\ (n>0,\ 1\le a\le3),\
+      f_0\bar{v}=0,\ H_0\bar{v}=-2j\bar{v}\bigr\}.
+\end{equation}
+The bar denotes a class in the associated graded space. A positive mode can take a representative to the preceding step without killing it. Simplicity alone therefore gives no vanishing theorem for $D_{p,h,j}$.
+
+\begin{lemma}[Consequence of the count of Popov and Rastelli]\label{lem:count}
+For a word $x=(x_1,\ldots,x_j)\in\{0,\ldots,m-1\}^{j}$, set $c_s=\#\{i:x_i\ge s\}$ and $\inv(x)=\#\{(i,l):i<l,\ x_i>x_l\}$. The dimension of $D_{p,h,j}$ is at most the number of words satisfying both equalities
+\begin{equation}\label{eq:wordcount}
+    \sum_{i=1}^{j}(x_i+1)=p,\qquad
+    h=j+\sum_{s=1}^{m-1} c_s(c_s+1)+\inv(x).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+To make independence from affine positivity explicit, we specify two results of~\cite[Chapter L29]{leanvoa} and how they combine. The first is the \upfile{TwoSeriesStrictEndpoint}{strict model map}. For every $m\ge1$ and $p\ge0$ there is a conformal-weight-preserving linear injection intertwining $\slg[z]$,
+\begin{equation}\label{eq:strict}
+    \iota_p:\gr_{\mathcal{R}}^{p} U\hookrightarrow \mathcal{B}_{m,p}.
+\end{equation}
+To specify the target, take formal series $x(z),y(z),W(z)$ with coefficients $x_i,y_i,W_i$. In the polynomial ring on these coefficients modulo the coefficients of $W(z)^m$, the space $\mathcal{B}_{m,p}$ is spanned by products of $p$ coefficients of the following four series, where a prime denotes differentiation with respect to $z$,
+\begin{equation}\label{eq:model}
+    x^2,\qquad -y^2,\qquad -2xy,\qquad W+xy'-x'y .
+\end{equation}
+The currents act on $x,y$ by the standard doublet and annihilate $W$, as detailed in \app{app:interpolation}. The construction uses \upfile{TwoSeriesDSSlice}{vanishing} on a \upfile{TwoSeriesArakawaUnconditional}{Drinfeld--Sokolov slice} and a \upfile{TwoSeriesModelCharEndpoint}{model character bound}. The first argument starts with vanishing of symbols of the affine maximal ideal at the base point of the slice and uses the nonnegative currents to deduce vanishing of the full symbol. It uses algebraic relations of the preceding model $M(2,2m+1)$. The dimension comparison in the second argument ensures injectivity after descent to the simple quotient. Only the linear map in each degree is needed here.
+
+The second result is a \upfile{TwoSeriesModelSocleEndpoint}{dimension bound in the model}. In~\cite{leanvoa}, an \upfile{TwoSeriesGenIncl}{arrangement ideal inclusion} covers a \upfile{TwoSeriesArrangementSym}{restricted range of degrees}. The \upfile{TwoSeriesPoincareZero}{zeroth-jet argument} and the \upfile{TwoSeriesHighDegSucc}{remaining cases} give a \upfile{TwoSeriesHighEndpoint}{Poincaré lemma for jet ideals}. It bounds the space of model vectors satisfying the conditions in \eqref{eq:sing} by a count of \upfile{TwoSeriesInvariantsSocle}{word labels}. The charge of a label is $-2$ times its word length, and its total size and conformal weight are given by \eqref{eq:wordcount}. This counts only horizontal lowest-weight vectors.
+
+Restrict $\iota_p$ to $D_{p,h,j}$. It intertwines all positive modes and $f_0,H_0$, so it injects this space into the model singular space of the same weight and charge. The second result gives the asserted bound. This \upfile{TwoSeriesSpectrumModel}{pullback} needs neither an orthogonal splitting of the affine filtration nor the conclusion of the transfer theorem.
+\end{proof}
+
+\begin{lemma}\label{lem:height}
+If $h>0$ and $D_{p,h,j}\ne0$, then $j>0$ and
+\begin{equation}\label{eq:height}
+    h\le j+(j+1)(p-j)\le j+(m-1)j(j+1),\qquad
+    (k+2)h-j(j+1)<0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choose a word as in \eqref{eq:wordcount} by Lemma~\ref{lem:count}. Each inversion $i<l$ crosses at least one threshold $x_l<s\le x_i$. At most $c_s(j-c_s)$ pairs cross any fixed $s$. Hence
+\begin{equation*}
+    h\le j+\sum_{s=1}^{m-1}\bigl(c_s(c_s+1)+c_s(j-c_s)\bigr)
+      = j+(j+1)(p-j),
+\end{equation*}
+where $\sum_s c_s=\sum_i x_i=p-j\le(m-1)j$. The sum is empty for $m=1$. Since $j=0$ forces $h=0$, we have $j>0$. Finally $q=2m+1$ gives
+\begin{equation*}
+    q\bigl((k+2)h-j(j+1)\bigr)
+       =2h-qj(j+1)\le -j(3j+1)<0. \qedhere
+\end{equation*}
+\end{proof}
+
+The sign argument will use only the strict inequality in \eqref{eq:height}. Starting from the same injection \eqref{eq:strict}, \app{app:interpolation} derives the bound by exterior algebra interpolation, bypassing the detailed word count in the model.

@@ -1,0 +1,73 @@
+\section{排除负方向}\label{sec:sign}
+
+继续\sect{sec:square} 的归纳，固定当权的一层 $P_{p,h}$。对该层中的 $v,w$ 定义
+\begin{equation}\label{eq:forms}
+    a(v,w)=\sum_i G(A_i v,A_i w),\qquad
+    b(v,w)=\sum_i G(B_i v,B_i w),\qquad g=a+b.
+\end{equation}
+两型 $a$ 和 $b$ 均半正定，因为它们只用到低权的 $G$。两型的根分别是全部 $A_i$ 与全部 $B_i$ 的公共核。由引理~\ref{lem:radical}，两核之交为零，故 $g$ 正定。相邻层在 $S$ 与 $G$ 之间换号，因此式~\eqref{eq:sugawara} 和 $B_i^\dagger=-E_i$ 分别给出
+\begin{equation}\label{eq:difference}
+    (a-b)(v,w)=G\bigl(((k+2)h-C_0/2)v,w\bigr),\qquad
+    G(Xv,w)=-b(v,w).
+\end{equation}
+这里 $a-b$ 来自 $(-1)^p\sum_{n>0,c} S(J^c_n v,J^c_n w)$。保层像与降层像正交，前者贡献 $a$，后者贡献 $-b$。
+
+\begin{lemma}\label{lem:lowest}
+若 $G$ 在 $P_{p,h}$ 上有负方向，则存在非零向量 $v\in P_{p,h}$，某个实数 $\theta<0$ 和整数 $j\ge0$，使
+\begin{equation}\label{eq:lowest}
+    G(v,w)=\theta g(v,w)\quad(w\in P_{p,h}),\qquad
+    f_0v=0,\qquad H_0v=-2jv .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+零模 $J^d_0$ 关于 $G$ 自伴，关于 $g$ 也自伴。为验证后者，由层间正交性写成 $g(v,w)=\sum_{n>0,c}G(J^c_n v,J^c_n w)$。将 $J^d_0$ 移过两侧的 $J^c_n$ 后，$g(J^d_0v,w)-g(v,J^d_0w)$ 中剩下的各项之和为
+\begin{equation*}
+    \sum_{n>0,c,l}
+    \bigl(-f_{dcl}G(J^l_n v,J^c_n w)
+    +\overline{f_{dcl}}G(J^c_n v,J^l_n w)\bigr)=0.
+\end{equation*}
+这里 $\overline{f_{dcl}}=f_{dlc}$。与式~\eqref{eq:contract} 的消项不同，此处第二槽的系数必须取共轭。
+
+写 $G(v,w)=g(Rv,w)$。算子 $R$ 关于正定型 $g$ 自伴，且与所有水平零模交换。由有限维谱定理，负方向给出 $R$ 的负特征值 $\theta$。在相应特征空间中，取 $H_0$ 的最小特征值所对应的非零向量 $v$。该特征值是偶整数，因为 $e,f,H$ 的负模分别带电荷 $2,-2,0$，其字张成整个真空商。$f_0$ 保持 $\theta$ 特征空间并将电荷降低二，故 $f_0 v=0$。又因 $e_0,f_0$ 关于 $g$ 互为伴随，
+\begin{equation*}
+    g(H_0v,v)=g([e_0,f_0]v,v)=-g(e_0v,e_0v)\le0.
+\end{equation*}
+电荷遂可写为 $-2j$，其中 $j\ge0$。
+\end{proof}
+
+\begin{lemma}\label{lem:kernel}
+设 $0\ne v\in P_{p,h}$ 满足 $f_0v=0$、$H_0v=-2jv$，$j\ge0$ 为整数。令 $\lambda=(k+2)h-j(j+1)$。则
+\begin{equation}\label{eq:kernel}
+    a(v,v)=0\ \Longrightarrow\ \lambda<0,\qquad
+    b(v,v)=0\ \Longrightarrow\ j=0\ \Longrightarrow\ \lambda>0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+若 $a(v,v)=0$，则 $A_i v=0$ 对所有 $i$ 成立。由引理~\ref{lem:radical} 后的正交分解，$v$ 在 $R_{p,h}/R_{p-1,h}$ 中的类非零。正模在分次商上的作用由 $A_i$ 表示，且零模与投影交换，故这个类属于 $D_{p,h,j}$。引理~\ref{lem:height} 给出 $\lambda<0$。
+
+若 $b(v,v)=0$，则每个 $B_i v=0$。取负流升层分量的像之和
+\begin{equation*}
+    M=\sum_{(c,n)\in\mathcal{I}_h}E_{(c,n)}P_{p-1,h-n}\subset P_{p,h}.
+\end{equation*}
+由伴随关系有 $v\perp_G M$。我们证明 $J^d_0P_{p,h}\subset M$。在含流的长 $p$ 的字中，把最左的流负模移到所有在它之前的 Sugawara 模左侧。每次换序的对易子 $[L_{-r},J^c_{-n}]=nJ^c_{-r-n}$ 少一个因子，投到第 $p$ 层后为零。移出的流作用于剩余字时，只有剩余字的第 $p-1$ 层分量能贡献到第 $p$ 层。因此含流的字投影后属于 $M$。纯 Sugawara 字被所有 $J^d_0$ 杀死，而零模将含流的字映成仍含流的字的线性组合。因投影与零模交换，所需包含关系成立。
+
+于是对每个 $w\in P_{p,h}$ 有 $G(J^d_0 v,w)=G(v,J^d_0 w)=0$。当层非退化，故 $J^d_0 v=0$。这里无需 $M$ 非退化。特别地 $j=0$，所以 $\lambda=2h/q>0$。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:affine} 的证明]
+若存在负方向，取引理~\ref{lem:lowest} 的 $v$。由 $C_0v=2j(j+1)v$ 和式~\eqref{eq:difference}，对整层中任意 $w$ 有
+\begin{equation*}
+    (a-b)(v,w)=\lambda G(v,w),\qquad
+    (a+b)(v,w)=\theta^{-1}G(v,w).
+\end{equation*}
+由 $G(Xv,w)=-b(v,w)$ 及当层的非退化性得 $Xv=\xi v$，其中
+\begin{equation*}
+    \xi=\frac{\lambda-\theta^{-1}}{2}
+       =-\frac{b(v,v)}{G(v,v)}\ge0 .
+\end{equation*}
+现在平方和恒等式~\eqref{eq:square} 给出 $0\le P(v)=-\xi a(v,v)$。所以 $a(v,v)$ 和 $b(v,v)$ 至少一个为零。又因 $g$ 正定，恰有一个为零。若 $a(v,v)=0$，则 $\lambda G(v,v)=-b(v,v)<0$，迫使 $\lambda>0$。若 $b(v,v)=0$，则 $\lambda G(v,v)=a(v,v)>0$，迫使 $\lambda<0$。两者都与引理~\ref{lem:kernel} 矛盾。即使 $\lambda=0$，此论证仍然适用，因为这时 $a(v,v)=b(v,v)=g(v,v)/2>0$。
+
+因此 $G$ 在每层均无负方向。由引理~\ref{lem:radical} 后的非退化性，每层都正定。归纳至此完成。
+\end{proof}

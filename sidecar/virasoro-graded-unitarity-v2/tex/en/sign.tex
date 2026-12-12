@@ -1,0 +1,73 @@
+\section{Excluding a negative direction}\label{sec:sign}
+
+Continue the induction of \sect{sec:square} and fix a layer $P_{p,h}$ at the current weight. For $v,w$ in this layer put
+\begin{equation}\label{eq:forms}
+    a(v,w)=\sum_i G(A_i v,A_i w),\qquad
+    b(v,w)=\sum_i G(B_i v,B_i w),\qquad g=a+b.
+\end{equation}
+Both $a$ and $b$ are positive semidefinite since they use $G$ only at lower weights. Their null spaces are the common kernels of the $A_i$ and of the $B_i$, respectively. The intersection is zero by Lemma~\ref{lem:radical}, so $g$ is positive definite. The change of sign between adjacent layers when passing from $S$ to $G$ converts \eqref{eq:sugawara} into the first identity below. The second follows from $B_i^\dagger=-E_i$.
+\begin{equation}\label{eq:difference}
+    (a-b)(v,w)=G\bigl(((k+2)h-C_0/2)v,w\bigr),\qquad
+    G(Xv,w)=-b(v,w).
+\end{equation}
+Indeed, the left side $a-b$ comes from $(-1)^p\sum_{n>0,c} S(J^c_n v,J^c_n w)$. The two images are orthogonal. The preserving component contributes $a$ and the lowering component contributes $-b$.
+
+\begin{lemma}\label{lem:lowest}
+If $G$ has a negative direction on $P_{p,h}$, there are a nonzero $v\in P_{p,h}$, a real $\theta<0$ and an integer $j\ge0$ such that
+\begin{equation}\label{eq:lowest}
+    G(v,w)=\theta g(v,w)\quad(w\in P_{p,h}),\qquad
+    f_0v=0,\qquad H_0v=-2jv .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The zero modes $J^d_0$ are self-adjoint for $G$ and also for $g$. To check the latter use orthogonality of the two components to write $g(v,w)=\sum_{n>0,c}G(J^c_n v,J^c_n w)$. Commuting $J^d_0$ past the two copies of $J^c_n$ leaves the following sum in $g(J^d_0v,w)-g(v,J^d_0w)$,
+\begin{equation*}
+    \sum_{n>0,c,l}
+    \bigl(-f_{dcl}G(J^l_n v,J^c_n w)
+    +\overline{f_{dcl}}G(J^c_n v,J^l_n w)\bigr)=0.
+\end{equation*}
+Here $\overline{f_{dcl}}=f_{dlc}$. In this cancellation the coefficient in the second slot must be conjugated, unlike the cancellation in \eqref{eq:contract}.
+
+Write $G(v,w)=g(Rv,w)$. The operator $R$ is self-adjoint for the positive definite form $g$ and commutes with every horizontal zero mode. By the finite-dimensional spectral theorem, a negative direction supplies a negative eigenvalue $\theta$ of $R$. In the corresponding eigenspace choose a nonzero eigenvector $v$ for the smallest eigenvalue of $H_0$. This eigenvalue is an even integer because the negative modes of $e,f,H$ carry charges $2,-2,0$ and their words span the vacuum quotient. The mode $f_0$ preserves the $\theta$-eigenspace and lowers charge by two, so $f_0v=0$. Since $e_0,f_0$ are adjoints for $g$,
+\begin{equation*}
+    g(H_0v,v)=g([e_0,f_0]v,v)=-g(e_0v,e_0v)\le0.
+\end{equation*}
+The charge is therefore $-2j$ with $j\ge0$.
+\end{proof}
+
+\begin{lemma}\label{lem:kernel}
+Suppose $0\ne v\in P_{p,h}$ satisfies $f_0v=0$ and $H_0v=-2jv$ for an integer $j\ge0$. Put $\lambda=(k+2)h-j(j+1)$. Then
+\begin{equation}\label{eq:kernel}
+    a(v,v)=0\ \Longrightarrow\ \lambda<0,\qquad
+    b(v,v)=0\ \Longrightarrow\ j=0\ \Longrightarrow\ \lambda>0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+If $a(v,v)=0$, then $A_i v=0$ for every $i$. By the splitting after Lemma~\ref{lem:radical}, the class of $v$ in $R_{p,h}/R_{p-1,h}$ is nonzero. The positive modes on the associated graded space are represented by $A_i$, and zero modes commute with projection. Thus the class belongs to $D_{p,h,j}$. Lemma~\ref{lem:height} gives $\lambda<0$.
+
+If $b(v,v)=0$, then $B_i v=0$ for every index. Take the sum of the images of the raising parts of the negative currents,
+\begin{equation*}
+    M=\sum_{(c,n)\in\mathcal{I}_h}E_{(c,n)}P_{p-1,h-n}\subset P_{p,h}.
+\end{equation*}
+Adjointness gives $v\perp_G M$. We claim $J^d_0P_{p,h}\subset M$. In a length-$p$ word containing a current, move its leftmost negative current mode past the preceding Sugawara modes. Every commutator $[L_{-r},J^c_{-n}]=nJ^c_{-r-n}$ shortens the word by one factor and vanishes upon projection to layer $p$. Once the current is at the left, only the layer $p-1$ part of the remaining word contributes to layer $p$. Thus the projection of every word containing a current belongs to $M$. The zero modes $J^d_0$ kill pure Sugawara words and send words containing a current to linear combinations of such words. Projection commutes with zero modes, proving the claim.
+
+It follows that $G(J^d_0 v,w)=G(v,J^d_0 w)=0$ for every $w\in P_{p,h}$. Nondegeneracy of the layer yields $J^d_0 v=0$. No nondegeneracy of $M$ is needed. In particular $j=0$, so $\lambda=2h/q>0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:affine}]
+Suppose there is a negative direction and choose $v$ by Lemma~\ref{lem:lowest}. Since $C_0v=2j(j+1)v$, \eqref{eq:difference} gives, for every $w$ in the layer,
+\begin{equation*}
+    (a-b)(v,w)=\lambda G(v,w),\qquad
+    (a+b)(v,w)=\theta^{-1}G(v,w).
+\end{equation*}
+It follows from $G(Xv,w)=-b(v,w)$ and nondegeneracy that $Xv=\xi v$, where
+\begin{equation*}
+    \xi=\frac{\lambda-\theta^{-1}}{2}
+       =-\frac{b(v,v)}{G(v,v)}\ge0 .
+\end{equation*}
+The sum of squares \eqref{eq:square} now gives $0\le P(v)=-\xi a(v,v)$. Thus at least one of $a(v,v)$ and $b(v,v)$ vanishes. Exactly one vanishes since $g$ is positive definite. If $a(v,v)=0$, then $\lambda G(v,v)=-b(v,v)<0$, forcing $\lambda>0$. If $b(v,v)=0$, then $\lambda G(v,v)=a(v,v)>0$, forcing $\lambda<0$. Both conclusions contradict Lemma~\ref{lem:kernel}. The argument also covers $\lambda=0$, when $a(v,v)=b(v,v)=g(v,v)/2>0$.
+
+Thus $G$ has no negative direction on any layer. Nondegeneracy after Lemma~\ref{lem:radical} makes each layer positive definite, completing the induction.
+\end{proof}

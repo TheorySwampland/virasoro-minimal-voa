@@ -1,0 +1,72 @@
+\section{The affine hypothesis of the coset transfer}\label{sec:affine}
+
+We reserve the capital letter $Q$ for the target minimal model. Set
+\begin{equation}\label{eq:level}
+    t=\frac{Q-5}{2},\qquad m=t+1,\qquad q=2m+1=Q-2,\qquad
+    k=-2+\frac{2}{q},\qquad U=L_k(\slg).
+\end{equation}
+Here $m\ge1$. The simple affine vacuum algebra $U$ is denoted by $A$ in~\cite[Chapter L29]{leanvoa}. The coset construction also uses an auxiliary universal affine factor at level $\kappa=-3-2/q$. The parameters obey
+\begin{equation}\label{eq:coset}
+    k+1+\kappa=-4,\qquad
+    1-\frac{6}{(k+2)(k+3)}
+    =1-\frac{3q^2}{q+2}=c_Q .
+\end{equation}
+In particular, $Q=5$ corresponds to $t=0$, $q=3$ and $k=-4/3$.
+
+\subsection{Real structures and radial forms}
+
+On both simple algebras let $\beta$ be the symmetric invariant bilinear form with vacuum value one, and let $\rho$ denote the respective conjugation. The invariance convention for $\beta$ is
+\begin{equation}\label{eq:invariance}
+    \beta(Y(a,z)b,c)
+    =\beta\bigl(b,Y(e^{zL_1}(-z^{-2})^{L_0}a,z^{-1})c\bigr).
+\end{equation}
+These canonical forms can be obtained by descent of the contravariant vacuum forms~\cite[Chapters L19, L28 and L29]{leanvoa}. The radical of an invariant form is an ideal, so the normalized form is nondegenerate on a simple algebra. Uniqueness after normalization gives $\beta(\rho a,\rho b)=\overline{\beta(a,b)}$. Thus
+\begin{equation}\label{eq:real}
+    S(a,b)=\beta(a,\rho b)=K(b,a)=\overline{K(a,b)},\qquad
+    K(a,b)=\beta(\rho a,b).
+\end{equation}
+Our radial Hermitian form is $S$. The convention in~\cite{leanvoa} is $K$. They have the same diagonal and adjoints. When a step $F$ satisfies $\rho F=F$, we have $S(a,F)=0$ exactly when $\beta(a,F)=0$. The restricted radicals and orthogonal layers defined with $\beta$ in that reference therefore agree with those defined with $S$.
+
+Use the standard triple $e,f,H$ of $\slg$ with $[e,f]=H$, $[H,e]=2e$, $[H,f]=-2f$, and normalize $(e,f)=1$, $(H,H)=2$. Compact conjugation sends $(e,f,H)$ antilinearly to $(-f,-e,-H)$ and fixes the vacuum and Sugawara vector. It preserves the maximal proper graded ideal of the real-level vacuum module, so descends to $U$. For a primary current $J$ of weight one, \eqref{eq:invariance} makes the $\beta$-transpose of $J_n$ equal to $-J_{-n}$. Combining the two minus signs gives
+\begin{equation*}
+    e_n^\sharp=f_{-n},\qquad f_n^\sharp=e_{-n},\qquad H_n^\sharp=H_{-n}.
+\end{equation*}
+
+Choose the following orthonormal basis for the complex bilinear form $(\,\cdot\,,\,\cdot\,)$,
+\begin{equation*}
+    J^1=\frac{e+f}{\sqrt{2}},\qquad
+    J^2=\frac{e-f}{\mathrm{i}\sqrt{2}},\qquad
+    J^3=\frac{H}{\sqrt{2}}.
+\end{equation*}
+Then $\rho J^a=-J^a$, $(J^a_n)^\sharp=J^a_{-n}$ and
+\begin{equation}\label{eq:current}
+    [J^a_n,J^b_l]=\sum_c f_{abc}J^c_{n+l}
+        +kn\delta_{ab}\delta_{n,-l},\qquad
+    f_{abc}=\mathrm{i}\sqrt{2}\,\epsilon_{abc},\quad\epsilon_{123}=1.
+\end{equation}
+On the affine side $L_r$ denotes a Virasoro mode of the Sugawara field $T_U=\sum_a\! :\!J^a J^a\!:\,/[2(k+2)]$. In its zero mode, the terms for $n,-n$ and $-n,n$ agree after normal ordering, while the zero-mode square occurs only once. Consequently
+\begin{equation}\label{eq:sugawara}
+    \sum_{n>0,a}J^a_{-n}J^a_n=(k+2)L_0-\frac{1}{2}C_0,
+    \qquad C_0=\sum_a(J^a_0)^2=e_0 f_0+f_0 e_0+\frac{1}{2}H_0^2.
+\end{equation}
+This operator identity is finite on each weight, holds on the vacuum module and descends to the quotient. If $f_0 v=0$ and $H_0 v=-2jv$, then $f_0 e_0v=-H_0v$, giving $C_0v=2j(j+1)v$.
+
+\subsection{Filtration by currents and the stress tensor}
+
+In $U$ let $\mathcal{R}_p U$ be spanned by words acting on the vacuum with at most $p$ letters of the following kinds. Each letter counts once and the empty word is allowed.
+\begin{equation}\label{eq:letters}
+    J^a_{-s-1},\quad L_{-s-2}\qquad (s\ge0).
+\end{equation}
+Write $R_{p,d}=\mathcal{R}_p U\cap U_d$ with $U_d$ the weight-$d$ subspace. Negative weights and negative steps are zero. Since $g_{(-s-1)}=(\partial^s g/s!)_{(-1)}$, these are precisely right-nested normally ordered products of divided derivatives of the currents and $T_U$. Passage to the quotient is graded and commutes with the modes. Thus the steps are exactly the images of the corrected filtration in~\cite{leanvoa}. Both the affine steps and the Virasoro steps in \eqref{eq:length} are stable under their respective conjugations.
+
+A negative current mode raises the filtration by at most one. For $n\ge0$, commuting $J^a_n$ to the right through a word produces a single current mode or a scalar in \eqref{eq:current}, and $[J^a_n,L_{-r}]=nJ^a_{n-r}$. A new nonnegative mode can be treated on a shorter suffix. Thus nonnegative current modes preserve each step. Each weight space is finite dimensional since negative current modes alone generate $U$ and only finitely many words have a given weight.
+
+\begin{theorem}[Transfer of Popov and Rastelli~{\cite{PR,leanvoa}}]\label{thm:transfer}
+Take the parameters in \eqref{eq:level} and the real structures above. Suppose that $S$ is nondegenerate on each $R_{p,h}$ and $(-1)^p S$ is positive definite on $R_{p,h}\cap R_{p-1,h}^{\perp_S}$. Then the radial form of the simple Virasoro algebra $V_Q$ is nondegenerate on each $F_{p,h}$ and $(-1)^p S$ is positive definite on $F_{p,h}\cap F_{p-1,h}^{\perp_S}$. Both sides quantify over all $p,h\ge0$.
+\end{theorem}
+
+More precisely, insert $t=m-1$ in the \upfile{TwoSeriesGenIncl}{final transfer theorem} of~\cite[Chapter L29]{leanvoa}. Its affine denominator is $2t+3$ and its target parameter is $2t+5$. Its target real structure fixes ordered words and so equals $\rho$. Reordering Virasoro modes shortens every commutator term by one factor, so ordered words give the steps in \eqref{eq:length}. Together with \eqref{eq:real} this gives the stated form of the transfer. The known theorem for the universal vacuum algebra at $\kappa<-2$ uses ordinary current length, in which the Sugawara vector counts twice. The hypothesis needed here concerns the simple quotient at $k>-2$.
+
+\begin{theorem}[Affine sign rule]\label{thm:affine}
+For every $m\ge1$, the simple affine vacuum algebra $U$ satisfies the hypothesis of Theorem~\ref{thm:transfer}.
+\end{theorem}
