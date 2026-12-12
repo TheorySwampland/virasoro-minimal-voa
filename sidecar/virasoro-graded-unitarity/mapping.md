@@ -6,7 +6,7 @@
 
 ## Statement · 题面
 
-The [public problem](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/28-virasoro-graded-unitarity.md) uses $q$ for the **target**. The paper writes it as $Q$. The outward-facing tests use the [unchanged word definitions](lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean), with $Q$ again named $q$ in that file. The first test is inclusion of radicals in (A.2), the second is the strict sign implication. The two statement reviews apply to the formulation alone.
+Theoretical Physics Research Atlas problem 28 (corrected parity, revision `a722fedb`) uses $q$ for the **target**. The paper writes it as $Q$. The outward-facing tests use the [unchanged word definitions](lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean), with $Q$ again named $q$ in that file. The first test is inclusion of radicals in (A.2), the second is the strict sign implication. The two statement reviews apply to the formulation alone.
 
 | Position | Identification in the paper | 中文核对 |
 | --- | --- | --- |
