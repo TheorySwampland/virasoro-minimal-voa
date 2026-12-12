@@ -1,0 +1,106 @@
+\section{\bi{正模的平方和恒等式}{A sum of squares for positive current modes}}\label{sec:square}
+
+\bi{对共形权 $d$ 归纳，同时证明径向型 $S$ 在每个滤过步 $R_{p,d}$ 上非退化，且 $(-1)^p S$ 在相应的正交层 $P_{p,d}=R_{p,d}\cap R_{p-1,d}^{\perp_S}$ 上正定。权零时只有真空层，且 $S(\Omega,\Omega)=1$。固定 $h>0$，假设两条结论对所有 $d<h$ 成立。}{We argue by induction on conformal weight $d$, proving that the radial form $S$ is nondegenerate on every filtration step $R_{p,d}$ and that $(-1)^p S$ is positive definite on the corresponding layer $P_{p,d}=R_{p,d}\cap R_{p-1,d}^{\perp_S}$. At weight zero there is only the vacuum layer, with $S(\Omega,\Omega)=1$. Fix $h>0$ and assume both assertions for all $d<h$.}
+
+% LeanVOA, CurrentSystem.layerNondegenerate_of_lower.
+\bi{以下消去限制根的论证取自 LeanVOA~\cite{leanvoa} 中关于流系统的非退化引理。}{To show that the radical of the restriction vanishes, we use the argument of the nondegeneracy lemma for current systems in LeanVOA~\cite{leanvoa}.}
+
+\begin{lemma}\label{lem:radical}
+\bi{在整个 $U_h$ 上，所有流正模的公共核为零。对每个 $p$，$S$ 在 $R_{p,h}$ 上的限制根为零。}{The positive current modes have zero common kernel on the whole of $U_h$. For every $p$ the restriction of $S$ to $R_{p,h}$ has zero radical.}
+\end{lemma}
+
+\begin{proof}
+\bi{流负模作用于真空生成 $U$，故 $U_h=\sum_{a,\,1\le n\le h}J^a_{-n}U_{h-n}$。由伴随关系，公共核与此和正交。径向型的根是一个不含真空的理想，故在简单商上为零。异权正交，因而 $S$ 在 $U_h$ 上也非退化，第一条得证。}{The negative current modes acting on the vacuum generate $U$, so $U_h=\sum_{a,\,1\le n\le h}J^a_{-n}U_{h-n}$. By adjointness the common kernel is orthogonal to this sum. The radical of the radial form is an ideal that excludes the vacuum, hence zero in the simple quotient. Distinct weights are orthogonal, so $S$ is nondegenerate on $U_h$, proving the first assertion.}
+
+\bi{取 $v\in R_{p,h}$ 使 $S(v,R_{p,h})=0$。若 $n>0$，则 $J^a_n v\in R_{p,h-n}$，且对 $w\in R_{p-1,h-n}$ 有 $S(J^a_n v,w)=S(v,J^a_{-n}w)=0$。因此所有 $J^a_n v$ 都在低权的第 $p$ 层。由于 $C_0$ 保持每个滤过步，式~\eqref{eq:sugawara} 给出}{Take $v\in R_{p,h}$ with $S(v,R_{p,h})=0$. For $n>0$ we have $J^a_n v\in R_{p,h-n}$ and $S(J^a_n v,w)=S(v,J^a_{-n}w)=0$ for $w\in R_{p-1,h-n}$. Thus all $J^a_n v$ lie in layer $p$ at lower weights. Since $C_0$ preserves each filtration step, \eqref{eq:sugawara} gives}
+\begin{equation*}
+    0=S\bigl((k+2)hv-\tfrac{1}{2}C_0v,v\bigr)
+      =\sum_{a,\,1\le n\le h} S(J^a_n v,J^a_n v).
+\end{equation*}
+\bi{将各项乘以 $(-1)^p$ 后，归纳假设使每项非负，且仅在相应向量为零时取零。故所有正模都杀死 $v$，由第一条知 $v=0$。}{After multiplication by $(-1)^p$, each summand is nonnegative by induction and vanishes only when the corresponding vector is zero. Thus every positive current mode kills $v$, whence $v=0$ by the first assertion.}
+\end{proof}
+
+\bi{现在对 $0\le d\le h$ 均有正交直和 $R_{p,d}=R_{p-1,d}\oplus^{\perp} P_{p,d}$，其中每层非退化。滤过穷尽 $U_d$，记到第 $p$ 层的正交投影为 $\pi_{p,d}$。在这些权空间的直和上定义 Hermitian 型 $G$，使异权正交，并令}{For $0\le d\le h$ we now have orthogonal splittings $R_{p,d}=R_{p-1,d}\oplus^{\perp} P_{p,d}$ with nondegenerate layers. The filtration exhausts $U_d$. Write $\pi_{p,d}$ for the orthogonal projection onto layer $p$. On the sum of these weight spaces define a Hermitian form $G$ by keeping distinct weights orthogonal and setting}
+\begin{equation*}
+    G|_{P_{p,d}}=(-1)^p S|_{P_{p,d}},\qquad
+    G(P_{p,d},P_{p',d})=0\quad(p\ne p').
+\end{equation*}
+\bi{于是 $G$ 非退化，其正定性仅在 $d<h$ 时已知。零模 $J^a_0$ 自伴且保持每步，故与各层投影交换，对 $G$ 也自伴。}{Thus $G$ is nondegenerate, with positivity known only for $d<h$. Each $J^a_0$ is self-adjoint and preserves every step, so it commutes with the layer projections and is self-adjoint for $G$ as well.}
+
+\bi{令 $i=(a,n)$、$u=(b,\ell)$ 独立遍历 $\mathcal{I}_h=\{1,2,3\}\times\{1,\dots,h\}$。对 $v\in P_{p,d}$，$J^a_n v$ 落在第 $p$ 步且与 $R_{p-2,d-n}$ 正交，因为 $J^a_{-n}$ 将后者送入 $R_{p-1,d}$。故正模只有保层与降一层两部分。由 $S$ 的伴随关系，负模也只有保层与升一层两部分。记}{Let $i=(a,n)$ and $u=(b,\ell)$ range independently over $\mathcal{I}_h=\{1,2,3\}\times\{1,\dots,h\}$. For $v\in P_{p,d}$, the vector $J^a_n v$ belongs to step $p$ and is orthogonal to $R_{p-2,d-n}$ since $J^a_{-n}$ takes the latter into $R_{p-1,d}$. Thus a positive mode preserves the layer or lowers it by one. By $S$-adjointness a negative mode preserves the layer or raises it by one. Write}
+\begin{equation}\label{eq:splitcurrent}
+    \begin{aligned}
+        J^a_n v&=\underbrace{\pi_{p,d-n}J^a_n v}_{A_i v}
+                  +\underbrace{\pi_{p-1,d-n}J^a_n v}_{B_i v},\\
+        J^a_{-n}v&=\pi_{p,d+n}J^a_{-n}v
+                  +\underbrace{\pi_{p+1,d+n}J^a_{-n}v}_{E_i v}
+                  \qquad(d+n\le h).
+    \end{aligned}
+\end{equation}
+\bi{负模只在目标权不超过 $h$ 时使用，经过负权的复合一律为零。自然映射 $P_{p,d}\to R_{p,d}/R_{p-1,d}$ 是同构，在此同构下 $A_i$ 就是正模在分次商上的作用。由于相邻两层符号相反，对 $z\in P_{p-1,d-n}$ 有}{We use negative modes only when the target weight is at most $h$. Any composition passing through a negative weight is zero. The natural map $P_{p,d}\to R_{p,d}/R_{p-1,d}$ is an isomorphism under which $A_i$ represents the positive mode on the associated graded space. For $z\in P_{p-1,d-n}$ the opposite signs of adjacent layers give}
+\begin{equation*}
+    G(B_i v,z)=(-1)^{p-1} S(v,J^a_{-n}z)=-G(v,E_i z).
+\end{equation*}
+\bi{故相对于 $G$ 有 $B_i^\dagger=-E_i$。由于 $L_0$ 和 $C_0$ 均保层，式~\eqref{eq:sugawara} 中流模乘积之和的升一层分量为零。另将先降层再升层的各项之和记为 $X$，于是}{Thus $B_i^\dagger=-E_i$ for the $G$-adjoint. Since $L_0$ and $C_0$ preserve each layer, the sum of current products in \eqref{eq:sugawara} has zero raising component. Denote by $X$ the sum of the terms that first lower the layer and then raise it. We have}
+\begin{equation*}
+    \sum_u E_u A_u=0,\qquad X:=\sum_u E_u B_u
+    \qquad(0\le d\le h).
+\end{equation*}
+
+\bi{也写 $B^c_s=B_{(c,s)}$、$E^c_s=E_{(c,s)}$，约定 $B^c_s=0$ 于 $s>h$，$E^c_s=0$ 于 $s\le0$。取 $[J^a_n,J^b_\ell]$ 的降一层分量，得到}{Write also $B^c_s=B_{(c,s)}$ and $E^c_s=E_{(c,s)}$, with $B^c_s=0$ for $s>h$ and $E^c_s=0$ for $s\le0$. The component of $[J^a_n,J^b_\ell]$ lowering the layer by one gives}
+\begin{equation*}
+    A_i B_u+B_i A_u-A_u B_i-B_u A_i=\sum_c f_{abc} B^c_{n+\ell}.
+\end{equation*}
+\bi{因此可用两种方式写出关于 $i,u$ 反对称的算子 $F_{iu}$。}{Thus the operator $F_{iu}$, antisymmetric in $i,u$, admits two expressions.}
+\begin{equation}\label{eq:curvature}
+    F_{iu}:=B_u A_i-B_i A_u
+    =A_i B_u-A_u B_i-\sum_c f_{abc} B^c_{n+\ell}.
+\end{equation}
+
+\begin{theorem}\label{thm:square}
+\bi{对任意 $v\in P_{p,h}$，有}{For every $v\in P_{p,h}$ we have}
+\begin{equation}\label{eq:square}
+    \begin{aligned}
+        P(v)&:=\frac{1}{2}\sum_{i,u}G(F_{iu}v,F_{iu}v)\\
+            &=\sum_{i,u}G(F_{iu}v,B_u A_i v)
+             =-\sum_i G(A_i Xv,A_i v)\ge 0.
+    \end{aligned}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\bi{先用式~\eqref{eq:curvature} 的第二个表达式证明收缩恒等式}{We first use the second expression in \eqref{eq:curvature} to prove the contraction identity}
+\begin{equation}\label{eq:contract}
+    \sum_u E_u F_{iu}v=A_i Xv.
+\end{equation}
+\bi{在 $B_u v$ 上取混合对易子 $[J^a_n,J^b_{-\ell}]$ 的升一层分量，得到}{Apply the mixed commutator $[J^a_n,J^b_{-\ell}]$ to $B_u v$ and take the component raising the layer by one. This gives}
+\begin{equation*}
+    (A_i E_u-E_u A_i)B_u v=\sum_c f_{abc} E^c_{\ell-n}B_u v.
+\end{equation*}
+\bi{当 $\ell=n$ 时，零模与中心项都保层。当 $\ell<n$ 时，正模没有升层分量。两种次序所经过的权分别为}{For $\ell=n$ the zero mode and the central term both preserve the layer. For $\ell<n$ a positive mode has no raising component. The two orders of composition pass through the weights}
+\begin{equation*}
+    h-\ell\longrightarrow h\longrightarrow h-n,\qquad
+    h-\ell\longrightarrow h-\ell-n\longrightarrow h-n.
+\end{equation*}
+\bi{两条路径均不超出权 $h$。若 $n+\ell>h$，则 $F_{iu}v=0$，且第二条路径给零，第一条仍可能非零。因此换序时保留整个矩形 $1\le n,\ell\le h$。}{Neither path exceeds weight $h$. If $n+\ell>h$, then $F_{iu}v=0$ and the second path gives zero, but the first can still contribute. We therefore keep the full rectangle $1\le n,\ell\le h$ when commuting the operators.}
+
+\bi{在权 $h-n$ 上有 $(\sum_u E_u A_u)B_i v=0$。删去此项，再将 $A_i$ 移到 $E_u$ 左侧，得}{At weight $h-n$ we have $(\sum_u E_u A_u)B_i v=0$. Dropping this term and then moving $A_i$ to the left of $E_u$ gives}
+\begin{equation*}
+    \begin{aligned}
+        \sum_u E_u F_{iu}v
+        &=\sum_u E_u A_i B_u v
+          -\sum_{\ell=1}^{h-n}\sum_{b,c} f_{abc} E^b_\ell B^c_{n+\ell}v\\
+        &=A_i Xv-\sum_{\ell=n+1}^{h}\sum_{b,c} f_{abc} E^c_{\ell-n} B^b_\ell v\\
+        &\phantom{{}=A_i Xv}{}-\sum_{r=1}^{h-n}\sum_{b,c} f_{abc} E^b_r B^c_{n+r}v.
+    \end{aligned}
+\end{equation*}
+\bi{在第一个修正项中令 $\ell=n+r$ 并交换 $b,c$。由于 $f_{acb}=-f_{abc}$，两项逐项抵消，式~\eqref{eq:contract} 得证。抵消发生在取配对之前，无须共轭结构常数。}{In the first correction term set $\ell=n+r$ and interchange $b,c$. Since $f_{acb}=-f_{abc}$, the two corrections cancel term by term, proving \eqref{eq:contract}. This cancellation precedes the pairing, so the structure constants are never conjugated.}
+
+\bi{最后，在 $G(F_{iu}v,F_{iu}v)$ 的第二槽代入式~\eqref{eq:curvature} 的第一个表达式。交换 $i,u$ 并用 $F_{ui}=-F_{iu}$，两项对 $P(v)$ 的贡献相同，恰好消去因子 $1/2$。再用 $B_u^\dagger=-E_u$ 和式~\eqref{eq:contract}，得到}{Finally substitute the first expression in \eqref{eq:curvature} into the second slot of $G(F_{iu}v,F_{iu}v)$. Interchanging $i,u$ and using $F_{ui}=-F_{iu}$ makes the two contributions to $P(v)$ equal, cancelling the factor $1/2$. Now $B_u^\dagger=-E_u$ and \eqref{eq:contract} give}
+\begin{equation*}
+    \sum_{i,u}G(F_{iu}v,B_u A_i v)
+    =-\sum_i G\Bigl(\sum_u E_u F_{iu}v,A_i v\Bigr)
+    =-\sum_i G(A_i Xv,A_i v).
+\end{equation*}
+\bi{每个 $F_{iu}v$ 都在权 $h-n-\ell<h$，故 $P(v)\ge0$ 只用到低权的正定性。}{Each $F_{iu}v$ has weight $h-n-\ell<h$, so $P(v)\ge0$ uses only positivity at lower weights.}
+\end{proof}

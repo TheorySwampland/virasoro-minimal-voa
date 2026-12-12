@@ -1,0 +1,70 @@
+\opening
+
+\lead{\bi{问题与结论}{Question and result}}
+\bi{在某些四维幺正超共形场论所关联的二维顶点代数中，应力张量本身的范数平方就是负数。那么四维幺正性在二维还留下什么可检验的条件？对每个奇数 $Q\ge5$ 的 $(2,Q)$ Virasoro 极小模型，本文给出一份证明，说明真空代数中按长度逐层加入的正交分量具有严格交替的符号。}%
+{In certain two-dimensional vertex algebras associated with unitary four-dimensional superconformal theories, even the stress tensor has negative squared norm. What testable condition can four-dimensional unitarity leave behind? This paper proposes a proof that in the vacuum algebra of every Virasoro minimal model with parameters $(2,Q)$, $Q\ge5$ odd, the orthogonal summands added one length at a time have strictly alternating signs.}
+
+\section*{\bi{一个可逐层检验的命题}{A statement at every length}}
+
+\bi{在简单真空代数 $V_Q=L(c_Q,0)$ 中，$c_Q=13-12/Q-3Q$。给应力张量 $T$ 及其任意阶导数各计一次，令 $F_{p,h}$ 为权 $h$ 中至多使用 $p$ 个因子的张成空间。实共轭 $\rho$ 固定真空和 $T$。归一化平面两点型为}%
+{In the simple vacuum algebra $V_Q=L(c_Q,0)$, the charge is $c_Q=13-12/Q-3Q$. Count the stress tensor $T$ or any one of its derivatives as a single factor. Let $F_{p,h}$ be the span of weight-$h$ words with at most $p$ factors. Real conjugation $\rho$ fixes the vacuum and $T$. The normalized plane two-point form is}
+\begin{equation*}
+    B_h(a,b)=\left\langle Y(a,\mathrm{i}/2)\,Y(\rho b,-\mathrm{i}/2)\right\rangle .
+\end{equation*}
+\bi{主定理有两项结论。对每个 $p,h\ge0$，$B_h$ 在 $F_{p,h}$ 上非退化。在第 $p$ 步新增的正交分量上，它还满足}%
+{The main theorem has two assertions. For every $p,h\ge0$, $B_h$ is nondegenerate on $F_{p,h}$. On the orthogonal summand added at step $p$ it also satisfies}
+\begin{equation*}
+    (-1)^p B_h(a,a)>0
+    \qquad\bigl(0\ne a\in F_{p,h}\cap F_{p-1,h}^{\perp_{B_h}}\bigr).
+\end{equation*}
+\bi{按层乘入这个符号后，所得 Hermitian 型正定。此处内部次数为零，所有态按 $(-1)^{2h+d}$ 都在偶扇区。长度的奇偶性另行决定正负号。}%
+{Inserting this sign on each layer gives a positive definite Hermitian form. Internal degree is zero, so all states are even under $(-1)^{2h+d}$. Length parity independently determines the sign.}
+
+\section*{\bi{权四处的区别}{What happens at weight four}}
+
+\bi{在权二，$B_2(T,T)=c_Q/2<0$。在权四，从两因子态中减去它在一因子子空间上的投影，得到准初级态}%
+{At weight two, $B_2(T,T)=c_Q/2<0$. At weight four, subtracting the projection of the two-factor state onto the one-factor subspace gives a quasiprimary state}
+\begin{equation*}
+    u=L_{-2}^2\Omega-\frac{3}{5}L_{-4}\Omega,
+    \qquad B_4(u,u)=\frac{c_Q(5c_Q+22)}{10}.
+\end{equation*}
+\bi{当 $Q=5$ 时，这个向量在简单商中为零，第二层为空。当 $Q>5$ 时，它给出正的一维第二层。可见，必须先辨认代表元之间的关系，然后排除限制到某一步时可能新出现的退化。仅知道整个权空间的行列式符号，甚至知道正负维数之差，也不能识别各层的符号。}%
+{For $Q=5$ this vector vanishes in the simple quotient and the second layer is empty. For $Q>5$ it gives a positive one-dimensional second layer. One must identify relations among representatives and then exclude additional degeneracy upon restriction to a step. The determinant sign alone, or even the difference of the two inertia indices at a given weight, cannot in general locate the signs by layer.}
+
+\section*{\bi{数学与物理意义}{Mathematical and physical significance}}
+
+\bi{这给出 Kaufmann 关于长度符号猜想的真空情形。结合 Salazar 的细化特征标，令长度变量取 $-1$ 即得逐权签名。物理上，这把 Argyres--Douglas 系列所提示的正性转化为真空代数内部可陈述、可检验的性质。推导不需要假定四维对应的存在。}%
+{This gives the vacuum case of Kaufmann's length sign conjecture. Combined with Salazar's refined character it yields the signature in each weight by setting the length variable to $-1$. Physically it makes the positivity suggested by the Argyres--Douglas series an intrinsic test on the vacuum algebra. The argument does not assume that a four-dimensional realization exists.}
+
+\newpage
+\section*{\bi{转移定理还需要什么}{What the transfer theorem requires}}
+
+\bi{Popov 与 Rastelli 证明了一个条件陪集转移定理。写 $q=Q-2=2m+1$，需要在简单仿射代数 $U=L_k(\mathfrak{sl}_2)$、$k=-2+2/q$ 上证相应的分级幺正性。这里流模和 Sugawara 模各计一次。另一个普遍仿射因子的级别是 $-3-2/q$，已知结果按普通流长计数，其中 Sugawara 向量计二。前者才是待补的输入。}%
+{Popov and Rastelli prove a conditional coset transfer theorem. Write $q=Q-2=2m+1$. The hypothesis is graded unitarity of the simple affine algebra $U=L_k(\mathfrak{sl}_2)$ at $k=-2+2/q$, counting each current or Sugawara mode once. Their theorem for the auxiliary universal affine factor at $-3-2/q$ uses ordinary current length, counting the Sugawara vector twice. The outstanding input concerns the simple factor.}
+
+\section*{\bi{平方和如何决定符号}{How a sum of squares fixes the sign}}
+
+\bi{按共形权归纳。低权的定号先排除了当权每一步的限制根，因而可以构造当权的正交层。记 $G$ 为径向型在第 $p$ 层乘以 $(-1)^p$ 所得的型。将流的正模按层分解为 $A_i+B_i$，其中 $A_i$ 保层、$B_i$ 降一层。低权的正定性给出}%
+{Induct on conformal weight. Signs at lower weights first rule out a radical on every step at the current weight. This gives orthogonal layers. Write $G$ for the radial form multiplied by $(-1)^p$ on layer $p$. Write each positive current mode as $A_i+B_i$, where $A_i$ preserves the layer and $B_i$ lowers it by one. Positivity at lower weights gives}
+\begin{equation*}
+    a(v)=\sum_i G(A_iv,A_iv)\ge0,\qquad b(v)=\sum_iG(B_iv,B_iv)\ge0.
+\end{equation*}
+\bi{对水平最低权 $-2j$ 的向量，Sugawara 等式只给出差 $a(v)-b(v)=((k+2)h-j(j+1))G(v,v)$。本文用流模对易关系把另一项写成 $B_uA_iv-B_iA_uv$ 的平方和。若 $G$ 有负方向，将它相对于正定型 $a+b$ 对角化，便能在某个负特征空间中选取最低权向量，使平方和的一半等于 $a(v)b(v)/G(v,v)$。非负性迫使两者之一为零。}%
+{For a horizontal lowest-weight vector of charge $-2j$, Sugawara gives only the difference $a(v)-b(v)=((k+2)h-j(j+1))G(v,v)$. We use the current commutators to obtain a second identity involving squares of $B_uA_iv-B_iA_uv$. If $G$ has a negative direction, a lowest-weight vector in a negative eigenspace relative to the positive form $a+b$ makes half the sum of these squares equal to $a(v)b(v)/G(v,v)$. Nonnegativity forces one factor to vanish.}
+
+\bi{若 $a(v)=0$，则分次商中的符号被所有正模杀死。利用 LeanVOA 中独立于仿射正性的奇异向量上界，得到 $h\le j+(m-1)j(j+1)$。若 $b(v)=0$，负流升层像的正交补上，水平作用平凡，故 $j=0$。两种情形下，差式都排除了错误符号。回到 Virasoro 代数，以 $S$ 记其径向型。平面两点型是 $\sum_{s=0}^{h}S(L_1^s a,L_1^s b)/(s!)^2$，同层各项同号，首项保证严格性。}%
+{If $a(v)=0$, the symbol in the associated graded space is killed by all positive modes. A singular-vector bound from LeanVOA, independent of affine positivity, gives $h\le j+(m-1)j(j+1)$. If $b(v)=0$, the orthogonal complement of the raising images carries only the trivial horizontal action, so $j=0$. In either case the difference identity rules out the wrong sign. For the Virasoro radial form $S$, the plane form is $\sum_{s=0}^{h}S(L_1^s a,L_1^s b)/(s!)^2$. On each layer all diagonal terms have the required weak sign and the first gives strictness.}
+
+\section*{\bi{证据与边界}{Evidence and limitations}}
+
+\bi{全文是待审的纸面证明。已编译的 Lean 结果包括平方和、抽象流模条件下的全权归纳和从径向符号出发的条件推导。实际简单商上的条件仍须落实。原题的两项字测试已直接覆盖任意权的 $p\le1$ 和任意步的 $h\le3$。整题尚未经 Comparator 验收。结论不涵盖其他不可约模，不给出传统幺正性或四维理论的分类。}%
+{The paper presents a proposed proof for review. Compiled Lean results include the square identity, induction at all weights under abstract current hypotheses and a reduction to radial signs. The hypotheses still need to be instantiated on the simple quotient. Both word tests have direct proofs for $p\le1$ at every weight and for $h\le3$ at every step. The full result has no Comparator acceptance. The claim does not extend to other irreducible modules, conventional unitarity or a classification of four-dimensional theories.}
+
+\begingroup\footnotesize
+\lead{\bi{主要文献}{Selected sources}}
+\href{https://arxiv.org/abs/hep-th/9405041}{Kaufmann (1995)},
+\href{https://arxiv.org/abs/2507.23781v2}{Arabi Ardehali, Beem, Lemos and Rastelli (2026)},
+\href{https://arxiv.org/abs/2611.06616v5}{Popov and Rastelli (v5)},
+\voasource{Notes/Textbook/chapters/L29.tex}{LeanVOA v1.1, L29},
+\href{https://arxiv.org/abs/2405.07126v3}{Salazar (v3)}.
+\par\endgroup

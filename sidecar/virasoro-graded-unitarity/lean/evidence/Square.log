@@ -1,0 +1,30 @@
+Atlas28/Square.lean:88:0: warning: automatically included section variable(s) unused in theorem `Atlas28.Square.F_swap`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Atlas28/Square.lean:170:0: warning: automatically included section variable(s) unused in theorem `Atlas28.Square.half_square`:
+  [Module ℂ W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Module ℂ W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+        2.17 real         1.07 user         0.51 sys
+           834961408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               52938  page reclaims
+                  34  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                4717  involuntary context switches
+         10790290013  instructions retired
+          4665948778  cycles elapsed
+           207814688  peak memory footprint

@@ -1,0 +1,32 @@
+Atlas28/Plane.lean:157:4: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Atlas28/Plane.lean:196:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hpos
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+        3.22 real         1.16 user         0.59 sys
+           958464000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               59389  page reclaims
+                1113  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  35  voluntary context switches
+                5875  involuntary context switches
+         11302507285  instructions retired
+          5235041840  cycles elapsed
+           229212224  peak memory footprint

@@ -1,0 +1,74 @@
+\section{\bi{从径向型到平面两点型}{From the radial form to the plane two-point form}}\label{sec:plane}
+
+\bi{取 $q=Q-2$。由定理~\ref{thm:affine}，定理~\ref{thm:transfer} 的仿射假设成立。因此 $V_Q$ 的径向型 $S$ 在每个滤过步 $F_{p,h}$ 上的限制都非退化。记径向正交层为 $W^{S}_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{S}}$，则有}{Take $q=Q-2$. Theorem~\ref{thm:affine} supplies the affine hypothesis of Theorem~\ref{thm:transfer}. Thus the radial form $S$ on $V_Q$ restricts nondegenerately to every step $F_{p,h}$. Writing $W^{S}_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{S}}$ for the radial orthogonal layers, we have}
+\begin{equation*}
+    F_{p,h}=\bigoplus_{r=0}^{p}W^{S}_{r,h},
+    \qquad
+    (-1)^p S(a,a)>0 \quad (0\ne a\in W^{S}_{p,h}).
+\end{equation*}
+
+\bi{记 $D=L_{-1}$，$E=L_1$。由于 $T$ 是 $\rho$ 固定的权二准初级态，将不变型公式用于 $T$ 并比较模的系数，得到 $\beta(L_n a,b)=\beta(a,L_{-n}b)$ 及 $L_n^\sharp=L_{-n}$。特别地，$D^\sharp=E$。}{Put $D=L_{-1}$ and $E=L_1$. Since $T$ is quasiprimary of weight two and fixed by $\rho$, comparing modes in the invariance identity for $T$ gives $\beta(L_n a,b)=\beta(a,L_{-n}b)$ and $L_n^\sharp=L_{-n}$. In particular, $D^\sharp=E$.}
+
+\begin{lemma}\label{lem:plane}
+\bi{对任意 $a,b\in V_{Q,h}$，平面两点型满足}{For any $a,b\in V_{Q,h}$, the plane two-point form satisfies}
+\begin{equation}\label{eq:plane}
+    B_h(a,b)=\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{令 $x=z-w$，先按 $w$ 的非负幂展开。由创生公式 $Y(\rho b,w)\Omega=e^{wD}\rho b$ 和平移协变性 $Y(a,z)e^{wD}=e^{wD}Y(a,x)$，可将第二个插入点移到原点，因为 $E\Omega=0$ 使真空期望在平移下不变。再用 $\beta$ 的不变性、创生公式和 $\beta$ 的对称性，得到}{Set $x=z-w$, initially expanding in nonnegative powers of $w$. The creation formula $Y(\rho b,w)\Omega=e^{wD}\rho b$ and translation covariance $Y(a,z)e^{wD}=e^{wD}Y(a,x)$ move the second insertion to the origin, since $E\Omega=0$ makes the vacuum expectation translation invariant. Invariance of $\beta$, creation and symmetry of $\beta$ then give}
+\begin{align*}
+    \langle Y(a,z)Y(\rho b,w)\rangle
+    &=\beta(Y(a,x)\rho b,\Omega)\\
+    &=\beta\bigl(\rho b,Y(e^{xE}(-x^{-2})^{L_0}a,x^{-1})\Omega\bigr)\\
+    &=(-1)^h x^{-2h}S(e^{D/x}e^{xE}a,b).
+\end{align*}
+\bi{由于 $L_0$ 自伴，只有权为 $h$ 的项能与 $b$ 配对。因此两个指数中 $D$ 和 $E$ 的次数必须相同。又因 $E^{h+1}a=0$，故}{As $L_0$ is self-adjoint, only terms of weight $h$ pair with $b$. Hence the powers of $D$ and $E$ must agree. Since $E^{h+1}a=0$, we obtain}
+\begin{equation*}
+    S(e^{D/x}e^{xE}a,b)
+    =\sum_{s=0}^{h}\frac{S(D^s E^s a,b)}{(s!)^2}
+    =\sum_{s=0}^{h}\frac{S(E^s a,E^s b)}{(s!)^2}.
+\end{equation*}
+\bi{这就给出了两点函数在 $z\ne w$ 处的有理延拓。取 $(z,w)=(\mathrm{i}/2,-\mathrm{i}/2)$，因 $(-1)^h\mathrm{i}^{-2h}=1$，即得式~\eqref{eq:plane}。}{This gives the rational continuation of the two-point function to $z\ne w$. At $(z,w)=(\mathrm{i}/2,-\mathrm{i}/2)$ we have $(-1)^h\mathrm{i}^{-2h}=1$, proving~\eqref{eq:plane}.}
+\end{proof}
+
+\begin{proof}[\bi{定理~\ref{thm:main} 的证明}{Proof of Theorem~\ref{thm:main}}]
+\bi{算子 $D$ 与 $E$ 都保持长度滤过。事实上，对 $n\ge 2$ 有}{Both $D$ and $E$ preserve the length filtration. Indeed, for $n\ge 2$ we have}
+\begin{equation*}
+    [D,L_{-n}]=(n-1)L_{-n-1},
+    \qquad
+    [E,L_{-n}]=(n+1)L_{1-n}.
+\end{equation*}
+\bi{将这两个算子逐次向右移，产生的每个对易子都只含一个模。第二式在 $n=2$ 时产生的 $D$ 也可继续右移，且 $D\Omega=E\Omega=0$。因此，若 $a\in W^{S}_{p,h}$ 且 $h\ge 1$，则 $Ea\in F_{p,h-1}$，并且}{Commuting either operator to the right replaces a single mode by a single mode. The $D$ produced by the second identity at $n=2$ can itself be moved to the right, and $D\Omega=E\Omega=0$. Thus for $a\in W^{S}_{p,h}$ and $h\ge 1$ we have $Ea\in F_{p,h-1}$ and}
+\begin{equation*}
+    S(Ea,b)=S(a,Db)=0
+    \qquad (b\in F_{p-1,h-1}).
+\end{equation*}
+\bi{故 $E$ 将第 $p$ 个径向正交层映入低一权的同一层。由式~\eqref{eq:plane}，$B_h$ 是 Hermitian 型，且不同径向层对它仍然正交。对同一层中的非零向量 $a$，乘以 $(-1)^p$ 后，和式的每一项均非负，首项严格为正，故}{Thus $E$ takes radial layer $p$ into the same layer one weight lower. By~\eqref{eq:plane}, $B_h$ is Hermitian and keeps distinct radial layers orthogonal. For a nonzero $a$ in any one layer, multiplication by $(-1)^p$ makes every summand nonnegative and the first strictly positive. Hence}
+\begin{equation*}
+    (-1)^p B_h(a,a)\ge (-1)^p S(a,a)>0.
+\end{equation*}
+
+\bi{于是每一步 $F_{p,h}$ 都是若干定号子空间关于 $B_h$ 的正交直和，限制根为零。在此直和中取 $F_{p-1,h}$ 的正交补，得到 $W_{p,h}=W^{S}_{p,h}$。若相邻两步相同，该层即为零。权零只有真空层，$B_0(\Omega,\Omega)=1$，而 $V_{Q,1}=0$。}{Each step $F_{p,h}$ is therefore a $B_h$-orthogonal direct sum of definite subspaces, so the radical of the restriction is zero. Taking the orthogonal complement of $F_{p-1,h}$ in this sum gives $W_{p,h}=W^{S}_{p,h}$. Coincident successive steps give a zero layer. Weight zero has only the vacuum layer, with $B_0(\Omega,\Omega)=1$, and $V_{Q,1}=0$.}
+
+\bi{生成字中的每个模至少将权提高二，故 $F_{\lfloor h/2\rfloor,h}=V_{Q,h}$。在所得有限正交分解上令 $\sigma|_{W_{p,h}}=(-1)^p$。写 $a=\sum_p a_p$，$b=\sum_p b_p$，其中 $a_p,b_p\in W_{p,h}$。于是}{Each mode in a spanning word raises the weight by at least two, so $F_{\lfloor h/2\rfloor,h}=V_{Q,h}$. On the resulting finite orthogonal decomposition set $\sigma|_{W_{p,h}}=(-1)^p$. Write $a=\sum_p a_p$ and $b=\sum_p b_p$ with $a_p,b_p\in W_{p,h}$. Then}
+\begin{equation*}
+    H_h(a,b)=B_h(a,\sigma b)=\sum_p(-1)^p B_h(a_p,b_p).
+\end{equation*}
+\bi{右端是各层正定 Hermitian 型的直和，故 $H_h$ 正定。}{The right-hand side is a direct sum of positive definite Hermitian forms. Hence $H_h$ is positive definite.}
+\end{proof}
+
+\begin{remark}[\bi{准初级态的导数}{Derivatives of quasiprimary states}]
+\bi{设 $u,v$ 是权 $\Delta>0$ 的准初级态，即 $Eu=Ev=0$。由 $[E,D]=2L_0$ 得 $ED^r u=r(2\Delta+r-1)D^{r-1}u$（$r\ge 1$），故可用伴随关系递推计算径向型。平面两点型则可独立地由 $Y(Du,z)=\partial_z Y(u,z)$ 计算。对 $(-1)^\Delta S(u,v)(z-w)^{-2\Delta}$ 关于 $z$ 和 $w$ 各求 $r$ 次导数后取 $z-w=\mathrm{i}$。两种计算分别给出}{Let $u,v$ be quasiprimary states of weight $\Delta>0$, so $Eu=Ev=0$. Since $[E,D]=2L_0$ gives $ED^r u=r(2\Delta+r-1)D^{r-1}u$ for $r\ge 1$, we can compute the radial form recursively by adjointness. For an independent calculation of the plane form, use $Y(Du,z)=\partial_z Y(u,z)$. Differentiate $(-1)^\Delta S(u,v)(z-w)^{-2\Delta}$ in $z$ and $w$ each $r$ times and set $z-w=\mathrm{i}$. The two calculations give}
+\begin{align*}
+    S(D^r u,D^r v)&=r!(2\Delta)_r S(u,v),\\
+    B_{\Delta+r}(D^r u,D^r v)&=(2\Delta)_{2r} S(u,v).
+\end{align*}
+\bi{这里 $(x)_r$ 表示上升阶乘。第二式用到了 $(-1)^{\Delta+r}\mathrm{i}^{-2(\Delta+r)}=1$。两个系数之比 $(2\Delta)_{2r}/(r!(2\Delta)_r)$ 恒正。特别地，由 $L_2 T=(c_Q/2)\Omega$ 得}{Here $(x)_r$ denotes the rising factorial. The second formula uses $(-1)^{\Delta+r}\mathrm{i}^{-2(\Delta+r)}=1$. The ratio $(2\Delta)_{2r}/(r!(2\Delta)_r)$ is strictly positive. In particular, $L_2 T=(c_Q/2)\Omega$ gives}
+\begin{equation*}
+    S(T,T)=B_2(T,T)=\frac{c_Q}{2},
+    \qquad S(DT,DT)=2c_Q,
+    \qquad B_3(DT,DT)=10c_Q.
+\end{equation*}
+\end{remark}

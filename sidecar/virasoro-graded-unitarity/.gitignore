@@ -1,0 +1,6 @@
+/tex/.aux/
+/tmp/
+/lean/.lake/
+/lean/.cache/
+.DS_Store
+__pycache__/

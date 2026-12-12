@@ -1,0 +1,55 @@
+\section{\bi{真空字上的两种根}{Two radicals on vacuum words}}\label{app:word}
+
+\bi{下面给出不需选择商空间基的等价表述。令 $\mathscr{V}_h$ 为下标字 $u=(u_1,\ldots,u_r)$ 生成的自由 $\C$-向量空间，其中每个 $u_i\in\Z_{\ge0}$ 且 $\sum_i(2+u_i)=h$。令 $\mathscr{F}_{p,h}$ 由 $r\le p$ 的字张成。取}%
+{We give an equivalent formulation requiring no choice of basis in the quotient. Let $\mathscr{V}_h$ be freely spanned over $\C$ by offset words $u=(u_1,\ldots,u_r)$ with $u_i\in\Z_{\ge0}$ and $\sum_i(2+u_i)=h$. Let $\mathscr{F}_{p,h}$ be spanned by words with $r\le p$. Put}
+\begin{equation*}
+    K_u=L_{-2-u_1}\cdots L_{-2-u_r},\qquad
+    \pi u=K_u\Omega,\qquad \pi\mathscr{F}_{p,h}=F_{p,h}.
+\end{equation*}
+\bi{真空情形允许空字，取 $K_{\varnothing}=1$。对任意整数列 $I$，令 $L_I$ 按列中次序从左至右相乘，定义真空矩 $\mu(I)=S(L_I\Omega,\Omega)$。空列取一。若首模为负，由伴随关系得零。若首模 $L_r$ 满足 $r\ge0$，将它移到右端，得到}%
+{Allow the empty word with $K_{\varnothing}=1$. For any list $I$ of integers write $L_I$ for the product of modes in list order and set $\mu(I)=S(L_I\Omega,\Omega)$. The empty list gives one. A negative initial mode gives zero by adjointness. For an initial $L_r$ with $r\ge0$, commuting it to the right gives}
+\begin{equation}\label{eq:moment}
+    \mu(r,I)=
+    \sum_{I=(I',s,I'')}
+    \left((r-s)\mu(I',r+s,I'')
+    +\delta_{r+s,0}\frac{c_Q}{12}(r^3-r)\mu(I',I'')\right).
+\end{equation}
+\bi{括号中的列按顺序拼接。每个位置贡献一次，移过的前缀保持原序。最右端的 $L_r$ 杀死真空，包括 $r=0$，而每个新列都比原列短，故原列长足以界定递归深度。}%
+{Parentheses denote concatenation. Each position contributes once and the prefix retains its original order. The rightmost $L_r$ kills the vacuum, including for $r=0$. Every new list is shorter, so the original list length bounds the recursion depth.}
+
+\bi{在实字上取矩阵元}%
+{For real words use the matrix element}
+\begin{equation*}
+    M_I(u,v)=S(K_u^\sharp L_I K_v\Omega,\Omega)=S(L_I\pi v,\pi u).
+\end{equation*}
+\bi{首个因子的模列是 $K_u$ 的模列倒序后变号。所有矩阵元都由式~\eqref{eq:moment} 在有理数上算出。空插入时由实字上的对称性得 $M_\varnothing(u,v)=S(\pi u,\pi v)$。插入 $D^sE^s$ 时，矩阵元为 $S(E^s\pi u,E^s\pi v)$。取系数 $x_u\overline{y_v}$ 作半双线性延拓，分别得到}%
+{The first factor reverses and negates the mode list of $K_u$. All entries are rational by \eqref{eq:moment}. For empty insertion, symmetry on real words gives $M_\varnothing(u,v)=S(\pi u,\pi v)$. Insertion of $D^sE^s$ gives $S(E^s\pi u,E^s\pi v)$. Extending with coefficients $x_u\overline{y_v}$ yields the two forms}
+\begin{equation*}
+    \begin{aligned}
+        \widehat{S}(x,y)&=\sum_{u,v}x_u\overline{y_v}\,M_{\varnothing}(u,v)
+                         =S(\pi x,\pi y),\\
+        \widehat{B}(x,y)&=\sum_{u,v}x_u\overline{y_v}
+              \sum_{s=0}^{h}\frac{M_{(-1)^s,(1)^s}(u,v)}{(s!)^2}
+                         =B_h(\pi x,\pi y).
+    \end{aligned}
+\end{equation*}
+\bi{下标中的幂表示连续重复 $s$ 次，最后一个等号来自式~\eqref{eq:plane}。例如 $\widehat{S}(\mathrm{i}u,u)=\mathrm{i}c_Q/2$，其中 $u=(0)$。这个检验能区分共轭放在哪一槽。}%
+{Powers in the list subscript mean $s$ consecutive repetitions. The last equality follows from \eqref{eq:plane}. For example $\widehat{S}(\mathrm{i}u,u)=\mathrm{i}c_Q/2$ for $u=(0)$, a check on the position of complex conjugation.}
+
+\bi{记 $\mathcal{N}_h=\{x:\widehat{S}(x,\mathscr{V}_h)=0\}$。同权字张成 $V_{Q,h}$，而简单商上的 $S$ 在每一权非退化，所以 $\mathcal{N}_h=\ker\pi$。此处必须对全部同权字检验。定理~\ref{thm:main} 的两个断言现在等价于}%
+{Write $\mathcal{N}_h=\{x:\widehat{S}(x,\mathscr{V}_h)=0\}$. The words span $V_{Q,h}$ and $S$ on the simple quotient is nondegenerate at each weight, so $\mathcal{N}_h=\ker\pi$. This test uses all words of the given weight. The two assertions of Theorem~\ref{thm:main} are now equivalent to}
+\begin{equation}\label{eq:tests}
+    \begin{aligned}
+        \formrad\bigl(\widehat{B}|_{\mathscr{F}_{p,h}}\bigr)
+          &\subseteq\mathscr{F}_{p,h}\cap\mathcal{N}_h,\\
+        x\in\mathscr{F}_{p,h}\setminus\mathcal{N}_h,\quad
+        \widehat{B}(x,\mathscr{F}_{p-1,h})=0
+          &\ \Longrightarrow\ (-1)^p\operatorname{Re}\widehat{B}(x,x)>0 .
+    \end{aligned}
+\end{equation}
+\bi{第一式说限制根取商后为零。反向包含由 $\pi x=0$ 立即推出，因为平面型也经 $\pi$ 下降。第二式检验的正是 $W_{p,h}$ 的非零向量。每个这样的向量都有所需长度的代表，且 $\mathscr{F}_{-1,h}=0$。}%
+{The first line asserts that the restricted radical vanishes after passage to the quotient. The reverse inclusion follows from $\pi x=0$ since the plane form also factors through $\pi$. The second line tests exactly the nonzero elements of $W_{p,h}$. Each such vector has a representative of the required length, and $\mathscr{F}_{-1,h}=0$.}
+
+\lead{\bi{形式化范围。}{Scope of formalization.}}
+\bi{随附的 Lean 源码中，式~\eqref{eq:tests} 的直接证明覆盖任意权的 $p\le1$ 以及任意步的 $h\le3$。一般情形的已编译推导仍要求一个满足指定公理的实真空表示，以及到所需长度为止的全权径向符号。仿射端已从抽象流模假设推出所有权和所有步的结论。要应用这个归纳定理，仍须在具体简单商上验证流模数据、奇异符号界和零模像等条件。以上局部结果尚未组成定理~\ref{thm:main} 的形式化证明，整题尚未经 Comparator 验收。}%
+{The accompanying Lean sources directly establish \eqref{eq:tests} for $p\le1$ at every weight and for $h\le3$ at every step. The compiled general deduction still requires a real vacuum representation with the specified axioms and radial signs through the desired length at all weights. On the affine side the abstract induction covers every weight and step. Its application still requires the current data, singular-symbol bound and horizontal image condition on the actual simple quotient. These components do not yet give a formal proof of Theorem~\ref{thm:main}. There is no Comparator acceptance of the full statement.}

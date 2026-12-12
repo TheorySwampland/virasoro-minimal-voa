@@ -1,0 +1,62 @@
+Atlas28/Projected.lean:74:0: warning: automatically included section variable(s) unused in theorem `Atlas28.Square.lower_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Atlas28/Projected.lean:76:0: warning: automatically included section variable(s) unused in theorem `Atlas28.Square.upper_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Atlas28/Projected.lean:143:34: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Atlas28/Projected.lean:145:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Atlas28/Projected.lean:254:0: warning: automatically included section variable(s) unused in theorem `Atlas28.Square.negMode_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Atlas28/Projected.lean:302:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Atlas28/Projected.lean:313:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+@Atlas28.Lowest.ProjectedCurrent.positive : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module ℂ V]
+  {M : Fin 3 → ℤ → Module.End ℂ V} {z : Fin 3 → Fin 3 → ℤ → ℂ} {m h : ℕ} {U : Submodule ℂ V} {P : Module.End ℂ V}
+  {G : V → V → ℂ},
+  Atlas28.Lowest.ProjectedCurrent m h U M P G z →
+    ∀ [FiniteDimensional ℂ ↥U], 0 < h → ∀ x ∈ U, x ≠ 0 → ∃ r, 0 < r ∧ G x x = ↑r
+'Atlas28.Square.CurrentAt.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Square.projected_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Square.CurrentLaw.energy_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Lowest.LayerSign.positive_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Lowest.ProjectedCurrent.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+       13.03 real         5.49 user         1.05 sys
+          1268563968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               77639  page reclaims
+                6567  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 481  voluntary context switches
+               33941  involuntary context switches
+         38241934121  instructions retired
+         19314932334  cycles elapsed
+           371127880  peak memory footprint

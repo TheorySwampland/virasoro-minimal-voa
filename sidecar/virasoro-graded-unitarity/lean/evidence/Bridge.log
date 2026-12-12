@@ -1,0 +1,21 @@
+Atlas28/Bridge.lean:117:4: warning: Unused tactic linter: `change 0 < (-1 : ℝ) ^ p * (pairing (planeEntry q h) a a).re` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+        1.86 real         0.57 user         0.54 sys
+           936591360  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               58658  page reclaims
+                 502  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  70  voluntary context switches
+                2646  involuntary context switches
+          8624833627  instructions retired
+          3377462697  cycles elapsed
+           219037832  peak memory footprint

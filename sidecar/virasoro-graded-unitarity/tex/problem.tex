@@ -1,0 +1,64 @@
+\section{\bi{真空代数的长度符号}{The length sign rule in the vacuum algebra}}\label{sec:problem}
+
+\bi{在非幺正的二维共形场论中，负范数态可以出现在最小的正权上。设 $Q\ge 5$ 为奇数，取简单 Virasoro 真空顶点算子代数}%
+{In a nonunitary two-dimensional conformal field theory, negative norms can occur at the first positive weight. For odd $Q\ge 5$ consider the simple Virasoro vacuum vertex operator algebra}
+\begin{equation}\label{eq:charge}
+    V_Q=M(2,Q)=L(c_Q,0),\qquad
+    c_Q=1-\frac{3(Q-2)^2}{Q}=13-\frac{12}{Q}-3Q.
+\end{equation}
+\bi{记真空为 $\Omega$，共形向量为 $T=L_{-2}\Omega$。通常径向型在 $T$ 上的值为 $c_Q/2<0$。分级幺正性问的是更精细的问题。若逐步增加应力张量及其导数的因子个数，每一步新添的正交分量能否由这个数的奇偶性决定符号？这个问题同时出现在 Kaufmann 对 Virasoro 表示的研究~\cite{Kaufmann} 和由四维超共形场论引出的分级幺正性条件~\cite{ABLR} 中。}%
+{Write $\Omega$ for the vacuum and $T=L_{-2}\Omega$ for the conformal vector. The radial form has value $c_Q/2<0$ on $T$. Graded unitarity asks a finer question. As we allow successively more factors of the stress tensor and its derivatives, does the parity of their number determine the sign on each new orthogonal summand? This question occurs both in Kaufmann's study of Virasoro representations~\cite{Kaufmann} and in the graded unitarity conditions motivated by four-dimensional superconformal field theory~\cite{ABLR}.}
+
+\bi{我们取 $[L_r,L_s]=(r-s)L_{r+s}+\delta_{r+s,0}(r^3-r)c_Q/12$，并记 $V_{Q,h}=\ker(L_0-h)$。真空字的系数共轭给出唯一固定 $\Omega,T$ 的反线性自同构 $\rho$。事实上，真空模的关系在实数上定义，系数共轭保持唯一的极大真分次子模，因而下降到简单商。固定 $T$ 强制 $\rho$ 与每个 $L_r$ 交换，这也证明了唯一性。以下所有 Hermitian 型都对第一槽线性。}%
+{Use $[L_r,L_s]=(r-s)L_{r+s}+\delta_{r+s,0}(r^3-r)c_Q/12$ and write $V_{Q,h}=\ker(L_0-h)$. Conjugation of the coefficients of vacuum words defines the unique antilinear automorphism $\rho$ fixing $\Omega,T$. Indeed, the vacuum module has real defining relations and conjugation preserves its unique maximal proper graded submodule, so it descends to the simple quotient. Fixing $T$ forces $\rho$ to commute with every $L_r$, giving uniqueness. All Hermitian forms below are linear in their first variable.}
+
+\bi{设 $G_p V_Q=0$ 于 $p<0$。对 $p\ge0$ 定义}%
+{Set $G_p V_Q=0$ for $p<0$. For $p\ge0$ define}
+\begin{equation}\label{eq:length}
+    \begin{aligned}
+        G_p V_Q&=\operatorname{span}_{\C}
+        \bigl\{ L_{-2-u_1}\cdots L_{-2-u_r}\Omega
+           \ \big|\ 0\le r\le p,\ u_i\in\Z_{\ge0}\bigr\},\\
+        F_{p,h}&=G_p V_Q\cap V_{Q,h}.
+    \end{aligned}
+\end{equation}
+\bi{空字给出 $\Omega$。取真空期望的归一化 $\langle\Omega\rangle=1$。记 $Y$ 为态场映射，以下式中的值取两点函数在不同插入点处的有理延拓。}%
+{The empty word gives $\Omega$. Normalize the vacuum expectation by $\langle\Omega\rangle=1$. With $Y$ denoting the state-field map, evaluate the following two-point function by rational continuation to distinct insertions.}
+\begin{equation}\label{eq:twopoint}
+    B_h(a,b)=
+    \left\langle Y(a,\mathrm{i}/2)\,Y(\rho b,-\mathrm{i}/2)\right\rangle,
+    \qquad a,b\in V_{Q,h}.
+\end{equation}
+
+\begin{theorem}\label{thm:main}
+\bi{对每个奇数 $Q\ge 5$ 和所有整数 $h,p\ge0$，Hermitian 型 $B_h$ 在 $F_{p,h}$ 上的限制非退化。令}%
+{For every odd $Q\ge5$ and all integers $h,p\ge0$, the Hermitian form $B_h$ restricts nondegenerately to $F_{p,h}$. Put}
+\begin{equation}\label{eq:layer}
+    W_{p,h}=F_{p,h}\cap F_{p-1,h}^{\perp_{B_h}}.
+\end{equation}
+\bi{则 $(-1)^p B_h(a,a)>0$ 对每个非零 $a\in W_{p,h}$ 成立。因此可在 $V_{Q,h}=\bigoplus_p W_{p,h}$ 上定义对合 $\sigma|_{W_{p,h}}=(-1)^p\operatorname{id}$，所得型 $H_h(a,b)=B_h(a,\sigma b)$ 正定。}%
+{Then $(-1)^p B_h(a,a)>0$ for every nonzero $a\in W_{p,h}$. Consequently $\sigma|_{W_{p,h}}=(-1)^p\operatorname{id}$ defines an involution on $V_{Q,h}=\bigoplus_p W_{p,h}$ and $H_h(a,b)=B_h(a,\sigma b)$ is positive definite.}
+\end{theorem}
+
+\lead{\bi{两种奇偶性。}{Two parities.}}
+\bi{定理~\ref{thm:main} 采用文献~\cite{Atlas} 的修订题面。所有态的内次数为 $d=0$，按文献~\cite[式 (2.10)]{ABLR} 有 $s=(-1)^{2h+d}=1$，故只有偶扇区，且 $\rho^2=1$。同文定义 2.2(i) 印作 $(-1)^{h+d/2}$。在 $L_{-3}\Omega$ 上后一式为 $-1$，但这个实态由 $\rho$ 固定，且由 $L_1 L_{-3}\Omega=4T\ne 0$ 知其非零。本文选择前一种约定，不将此选择归作原作者的勘误。与之分开，式~\eqref{eq:layer} 上的符号只依赖长度 $p$。}%
+{Theorem~\ref{thm:main} uses the repaired formulation in~\cite{Atlas}. All states have internal degree $d=0$. Equation (2.10) of~\cite{ABLR} gives $s=(-1)^{2h+d}=1$, so only the even sector occurs and $\rho^2=1$. Definition 2.2(i) there prints $(-1)^{h+d/2}$. The latter is $-1$ on $L_{-3}\Omega$, a real state fixed by $\rho$ and nonzero because $L_1 L_{-3}\Omega=4T\ne0$. We specify the former convention without attributing an erratum to the authors. The separate sign on \eqref{eq:layer} depends only on length $p$.}
+
+\lead{\bi{为何要逐步证明非退化性。}{Why nondegeneracy is a separate assertion.}}
+\bi{即使整个权空间的型非退化，其子空间也可能与自己的正交补相交。反过来，在取商前，Gram 矩阵的核还能反映真空字之间的关系。以权四为例，置 $c=c_Q$，$v=L_{-4}\Omega$，$w=L_{-2}^2\Omega$。由对易关系和 $L_n^\sharp=L_{-n}$，归一化径向型 $S$ 在这两个字上的矩阵及相应正交化为}%
+{Even when the form is nondegenerate on a weight space, a subspace may intersect its own orthogonal complement. Conversely, before passage to the quotient a Gram kernel may simply record relations among words. At weight four put $c=c_Q$, $v=L_{-4}\Omega$, $w=L_{-2}^2\Omega$. The commutation relations and $L_n^\sharp=L_{-n}$ give the matrix of the normalized radial form $S$ on these words and the orthogonalization}
+\begin{equation}\label{eq:four}
+    \begin{pmatrix}5c&3c\\3c&c(c+8)/2\end{pmatrix},
+    \qquad u=w-\tfrac{3}{5}v,\qquad
+    S(u,u)=\frac{c(5c+22)}{10}.
+\end{equation}
+\bi{当 $Q=5$ 时，$u$ 与张成整个权四空间的两个字都正交，故在简单商中为零。当 $Q>5$ 时，同一个公式给出正的第二层。单凭总签名无法确定这个符号属于哪一层。\app{app:word} 说明如何在任意权上区分全部字的根与限制根。}%
+{For $Q=5$, $u$ is orthogonal to both words, which span the entire weight space, so it vanishes in the simple quotient. For $Q>5$ the same formula gives a positive second layer. A total signature alone cannot locate that sign. \app{app:word} distinguishes the full word radical from the restricted radical in every weight.}
+
+\subsection{\bi{已有结果与证明思路}{Prior work and strategy}}
+
+\bi{Kaufmann~\cite[第 3 节及第 4.2 节]{Kaufmann} 提出长度正交分解的奇偶定号猜想。将其创生模的指标换号并用 $L_{-1}\Omega=0$，这里的径向结论正对应其真空扇区。Kent~\cite{Kent} 的签名特征标记录每个权空间中正负惯性指数之差。Arabi Ardehali、Beem、Lemos 与 Rastelli~\cite[第 3.3、4.3 节]{ABLR} 通过行列式等限制确定可能的中心荷及仿射级别。Kulkarni~\cite{Kulkarni} 在给定滤过的假设下推进了仿射必要条件的研究。Beem 与 Garner~\cite[定理 4.1]{BG} 的半无限上同调定理需要输入相应的分级幺正性。Jiang~\cite{Jiang} 从物理幺正性出发研究指标。这些结果分别涉及总签名、必要条件、保性和物理推论，逐层充分性仍须由独立论证给出。}%
+{Kaufmann~\cite[Sections 3 and 4.2]{Kaufmann} conjectured alternating definiteness for a splitting by length. Reversing his mode indices for creation operators and using $L_{-1}\Omega=0$ identifies the radial assertion here with its vacuum sector. Kent's signature character~\cite{Kent} records the difference of the positive and negative indices at each weight. Arabi Ardehali, Beem, Lemos and Rastelli~\cite[Sections 3.3 and 4.3]{ABLR} constrain possible central charges and affine levels using, in particular, determinants. Kulkarni~\cite{Kulkarni} develops further necessary conditions for affine algebras under filtration hypotheses. The semi-infinite cohomology theorem of Beem and Garner~\cite[Theorem 4.1]{BG} requires graded unitarity of the input in the appropriate sense. Jiang~\cite{Jiang} uses physical unitarity to study the index. These results leave a separate sufficiency question about the sign on each layer.}
+
+\bi{Popov 与 Rastelli 已在 LeanVOA 中无条件证明全部权的\upfile{VirasoroLengthTwoLayerPositive}{径向结论至 $p=2$}。本文的出发点是他们对任意长度的条件转移~\cite{PR,leanvoa}。我们在\sect{sec:affine} 写明它要求的仿射问题，在\sect{sec:input} 提取他们对奇异向量的独立估计。本文的主要步骤是\sect{sec:square} 的平方和与\sect{sec:sign} 的定号论证。Sugawara 等式给出两个非负量之差，单凭它无法决定符号。平方和排除了两项均非零时的错误符号，两个核则由不同的表示论性质控制。\sect{sec:plane} 将结论传给指定的平面两点型。以下论证是一份供审阅的纸面证明，局部形式化的范围另列。}%
+{Popov and Rastelli have already proved the \upfile{VirasoroLengthTwoLayerPositive}{radial result through $p=2$} at every weight in LeanVOA. Our starting point is their conditional transfer for arbitrary length~\cite{PR,leanvoa}. We identify its affine hypothesis in \sect{sec:affine} and extract an independent estimate for singular vectors from their work in \sect{sec:input}. The main steps here are the sum of squares in \sect{sec:square} and the sign argument in \sect{sec:sign}. The Sugawara identity gives a difference of two nonnegative quantities. By itself it cannot fix the sign. The sum of squares excludes a wrong sign when both terms are nonzero, and different representation-theoretic arguments control the two kernels. \sect{sec:plane} returns to the prescribed two-point function. This is a proposed proof for review. The scope of the partial formalization is recorded separately.}

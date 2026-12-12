@@ -1,0 +1,31 @@
+@Atlas28.Socle.gap_of_rank_bound : ∀ {m : ℕ} {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module ℂ V] {ι : Type u_2}
+  {h : ℕ},
+  0 < h →
+    1 ≤ m →
+      ∀ (c : ℂ) (len : ι → ℕ) (letter : (i : ι) → Fin (len i) → Fin m) (D S : Submodule ℂ V) [FiniteDimensional ℂ ↥D],
+        S ≤ D →
+          Module.finrank ℂ ↥S ≤ Nat.card { i // ↑(Atlas28.Socle.socleDegree (letter i)) = ↑h ∧ c = -(2 * ↑(len i)) } →
+            ∀ {s : V}, s ∈ S → s ≠ 0 → ∃ j, c = -(2 * ↑j) ∧ 2 * ↑h < (2 * ↑m + 1) * (↑j * (↑j + 1))
+'Atlas28.Socle.inversions_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Socle.degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Socle.spin_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Socle.gap_of_label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atlas28.Socle.gap_of_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+        2.16 real         0.65 user         0.62 sys
+           957267968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               60279  page reclaims
+                 157  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                3445  involuntary context switches
+          8972977832  instructions retired
+          3786757713  cycles elapsed
+           225279920  peak memory footprint
