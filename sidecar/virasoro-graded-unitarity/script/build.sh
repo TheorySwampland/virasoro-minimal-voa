@@ -11,11 +11,7 @@ case "$mode" in
 esac
 
 run_document() {
-    if [ -n "${TEX_LOCK:-}" ]; then
-        /usr/bin/lockf -k "$TEX_LOCK" /usr/bin/nice -n 12 "$@"
-    else
-        "$@"
-    fi
+    "$@"
 }
 
 if [ "$#" -eq 0 ]; then

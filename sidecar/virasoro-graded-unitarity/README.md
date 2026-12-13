@@ -49,7 +49,7 @@ sh script/build.sh
 uv run --no-project python -B script/check.py --compiled tex/.aux
 ```
 
-The [build script](script/build.sh) invokes latexmk on one main file at a time and leaves the delivered PDFs untouched. To build a single file, use `sh script/build.sh <document>` with a name such as `paper-zh`. The default portable mode selects the engine and output directory explicitly. Set `TEX_MODE=native` on an installation whose latexmk configuration reads the engine directive, changes to the source directory and writes to `tex/.aux/`. On a shared macOS installation, `TEX_LOCK` may specify the path of the shared lock. Each latexmk invocation then runs under its own lock at reduced priority.
+The [build script](script/build.sh) invokes latexmk on one main file at a time and leaves the delivered PDFs untouched. To build a single file, use `sh script/build.sh <document>` with a name such as `paper-zh`. The default portable mode selects the engine and output directory explicitly. Set `TEX_MODE=native` on an installation whose latexmk configuration reads the engine directive, changes to the source directory and writes to `tex/.aux/`. Each latexmk invocation then runs under its own lock at reduced priority.
 
 独立目录默认不读取私人 latexmk 配置。两版全文使用同一套定理和公式标签，两份说明可单读。编译结果写到 `tex/.aux/`，保留原有四份 PDF。不同的字体或工具版本可能影响分页及文件摘要。`--compiled` 检查四份编译日志、双语编号、引文、字体和导出文本。同步定位文件、编译缓存、私人路径及父仓库历史均不属于审阅材料。
 
