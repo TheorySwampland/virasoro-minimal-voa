@@ -1,6 +1,8 @@
 # Principal-subspace source
 
-Corina Calinescu, James Lepowsky and Antun Milas, *Vertex-algebraic structure of the principal subspaces of certain A₁⁽¹⁾-modules, II: higher level case*, [arXiv:0710.1527v2](https://arxiv.org/abs/0710.1527v2), 9 December 2007. The [versioned PDF](calm-2007-v2.pdf) was retrieved from `https://arxiv.org/pdf/0710.1527v2` on 2026-11-15; its SHA-256 is `844fa4789e983bbaba5f1c0f3f7d325b3e5ecdba6f81895dee314ad8e0326c61`.
+> Local paper files are available in this directory at commit `ba4c7c21285a`.
+
+Corina Calinescu, James Lepowsky and Antun Milas, *Vertex-algebraic structure of the principal subspaces of certain A₁⁽¹⁾-modules, II: higher level case*, [arXiv:0710.1527v2](https://arxiv.org/abs/0710.1527v2), 9 December 2007. The [versioned PDF](https://arxiv.org/pdf/0710.1527v2) was retrieved from `https://arxiv.org/pdf/0710.1527v2` on 2026-11-15; its SHA-256 is `844fa4789e983bbaba5f1c0f3f7d325b3e5ecdba6f81895dee314ad8e0326c61`.
 
 ## Exact theorem
 

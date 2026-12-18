@@ -1,5 +1,7 @@
 # AFLT factor obstruction
 
+> Local paper files are available in this directory at commit `ba4c7c21285a`.
+
 The AFLT orthogonal basis does not directly provide a basis compatible with the Virasoro PBW-length filtration. The obstruction is visible at weight two: its commuting integrals mix the Virasoro vacuum factor with the auxiliary Heisenberg factor, and its natural sign operator does not restrict to the required sign on the stress tensor. This rules out the direct import of AFLT signs, not every possible transformation of the basis.
 
 ## Source
@@ -8,7 +10,7 @@ Alba–Fateev–Litvinov–Tarnopolsky, [arXiv:1012.1312v4](https://arxiv.org/ab
 
 Fukuda–Nakamura–Matsuo–Zhu, [arXiv:1509.01000v2](https://arxiv.org/abs/1509.01000v2), §3.3 and §8, gives the SHc realization and the Burge restriction. The auxiliary Heisenberg factor remains present; §7.3 explicitly identifies its character factor. Restricting labels to remove null vectors does not remove that tensor factor.
 
-Author sources were downloaded on 2026-11-15 and saved as [AGT-CFT.tex](AGT-CFT.tex) and [FNMZv2.tex](FNMZv2.tex), with their bibliography files. Their arXiv version dates are 2011-05-10 and 2015-09-11 respectively.
+Author sources were downloaded on 2026-11-15 and saved as [AGT-CFT.tex](https://arxiv.org/src/1012.1312v4) and [FNMZv2.tex](https://arxiv.org/src/1509.01000v2), with their bibliography files. Their arXiv version dates are 2011-05-10 and 2015-09-11 respectively.
 
 The respective SHA-256 hashes are `de3c1e9f038750f20588ae2b41d9be6ce2ba1067aedbeb02e154add72935ac6b` and `fe303a7ffaff697860411d1c65a78f0f0b40f817d7d6292312e7ea57e601eb4f`.
 

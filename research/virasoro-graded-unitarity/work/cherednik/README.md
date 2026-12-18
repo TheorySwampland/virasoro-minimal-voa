@@ -1,10 +1,12 @@
 # Cherednik metric compatibility
 
+> Local paper files are available in this directory at commit `ba4c7c21285a`.
+
 The rational Cherednik construction supplies a positive form on the same clustering ideal that occurs as a dual PBW layer. Its unitary form is nevertheless different from the canonical Virasoro Schur-complement dual form. The discrepancy occurs at \(q=5\), PBW length two and weight eight, and persists under an arbitrary scalar renormalization of that weight. Thus the existing Cherednik positivity theorem cannot be transferred by the canonical coefficient identification alone.
 
 ## Source
 
-Berkesch Zamaere–Griffeth–Sam, *Jack polynomials as fractional quantum Hall states and the Betti numbers of the (k+1)-equals ideal*, [arXiv:1303.4126v2](https://arxiv.org/abs/1303.4126v2), identifies the \(r=2\) clustering space with invariants in a unitary rational Cherednik module. Its introduction explicitly distinguishes this form from the usual Calogero–Moser metric. Section 2 fixes the Dunkl sign convention, and §4 defines the Hermitian form through Dunkl evaluation and identifies the unitary ideal. Author source was retrieved on 2026-11-15 from `https://arxiv.org/src/1303.4126v2` and saved as [berkesch-griffeth-sam-v2.tex](berkesch-griffeth-sam-v2.tex), SHA-256 `c368084689105f483ebb15d3040a9f4672b65378be4a4e751fc6e1db73eb3acc`.
+Berkesch Zamaere–Griffeth–Sam, *Jack polynomials as fractional quantum Hall states and the Betti numbers of the (k+1)-equals ideal*, [arXiv:1303.4126v2](https://arxiv.org/abs/1303.4126v2), identifies the \(r=2\) clustering space with invariants in a unitary rational Cherednik module. Its introduction explicitly distinguishes this form from the usual Calogero–Moser metric. Section 2 fixes the Dunkl sign convention, and §4 defines the Hermitian form through Dunkl evaluation and identifies the unitary ideal. Author source was retrieved on 2026-11-15 from `https://arxiv.org/src/1303.4126v2` and saved as [berkesch-griffeth-sam-v2.tex](https://arxiv.org/src/1303.4126v2), SHA-256 `c368084689105f483ebb15d3040a9f4672b65378be4a4e751fc6e1db73eb3acc`.
 
 The calculation below uses this actual Cherednik adjoint structure. It does not assume that the unitary form equals an ordinary circular Jack scalar product.
 

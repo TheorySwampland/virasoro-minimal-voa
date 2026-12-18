@@ -1,12 +1,14 @@
 # Pathspace connection
 
+> Local paper files are available in this directory at commit `ba4c7c21285a`.
+
 The vacuum case of Kaufmann’s 1994 filtered-sign conjecture is the Shapovalov-form version of the present problem. This identification gives an older mathematical formulation and a concrete construction target; it does not settle the conjecture.
 
 ## Source
 
 Ralph M. Kaufmann, *Pathspace Decompositions for the Virasoro Algebra and its Verma Modules*, [arXiv:hep-th/9405041v1](https://arxiv.org/abs/hep-th/9405041v1), published in *International Journal of Modern Physics A* 10 (1995), 943–962, DOI [10.1142/S0217751X95000462](https://doi.org/10.1142/S0217751X95000462).
 
-The version-locked author source was retrieved from `https://arxiv.org/src/hep-th/9405041v1` on 2026-11-15 and decompressed to [kaufmann-1994.tex](kaufmann-1994.tex). Its SHA-256 is `1dde9ffef6220e70e8313a6318395013bc521884083cda965d0bee4a0019b086`. The compressed download is [kaufmann-1994-source.gz](kaufmann-1994-source.gz).
+The version-locked author source was retrieved from `https://arxiv.org/src/hep-th/9405041v1` on 2026-11-15 and decompressed to [kaufmann-1994.tex](https://arxiv.org/src/hep-th/9405041v1). Its SHA-256 is `1dde9ffef6220e70e8313a6318395013bc521884083cda965d0bee4a0019b086`. The compressed download is [kaufmann-1994-source.gz](https://arxiv.org/src/hep-th/9405041v1).
 
 Kaufmann §3.2 filters each energy space by Virasoro word length. An admissible pathspace representation is an orthogonal, filtration-compatible identification with the FNO path basis. The Main Conjecture in §4.2 assigns sign `(-1)^k` to the orthogonal component of length `k`. Section 4.1 reports computations through `V_{32,5}` for `(2,5)`, through `V_{15,5}` for odd `q<35`, and length-two quasiprimary calculations through energy 200. These are finite calculations, not an all-weight theorem.
 
