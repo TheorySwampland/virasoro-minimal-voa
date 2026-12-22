@@ -1,6 +1,6 @@
 # Form reduction
 
-Status: complete algebraic derivation of the reduction below; the full positivity conjecture remains open in this note. The derivation uses the prescribed conjugation and two-point function in the [problem](../../input/28-virasoro-graded-unitarity.md). Its relation to the source is the discussion of radial and plane pairings in [§3.3](../../input/arxiv-2507.23781v2/source/sections/sec_3_virasoro.tex).
+Status: complete algebraic derivation of the reduction below; the full positivity conjecture remains open in this note. The derivation uses the prescribed conjugation and two-point function in the [problem](../../input/28-virasoro-graded-unitarity.md). Its relation to the source is the discussion of radial and plane pairings in [§3.3](../../input/arxiv-2507.23781v2/README.md).
 
 ## Convention
 
