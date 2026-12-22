@@ -4,7 +4,7 @@ Status: the SLE construction gives an algebraic realization of the desired simpl
 
 ## Source and realization
 
-The source is Baverez–Jego, [arXiv:2407.09080v3](https://arxiv.org/abs/2407.09080v3), dated 2026-07-31. The author source was retrieved on 2026-11-15 and saved as [baverez-jego-v3.tex](baverez-jego-v3.tex), SHA-256 `94c00aabbb293934ff63ff769146394657288d54f18f926024f7de5d9513c2c0`.
+The source is Baverez–Jego, [arXiv:2407.09080v3](https://arxiv.org/abs/2407.09080v3), dated 2026-07-31. The author source was retrieved on 2026-11-15 and saved as `baverez-jego-v3.tex`, later replaced by a [source note](PAPER.md), SHA-256 `94c00aabbb293934ff63ff769146394657288d54f18f926024f7de5d9513c2c0`.
 
 The relevant results are Theorem 1.7, Eq. (1.13), Eq. (1.30), Theorem 1.10(3), Eq. (3.7), and §3.3. They respectively give the irreducible highest-weight polynomial model, scale/shape disintegration, reflected shape pairing, its convergence domain and Shapovalov identification, the radial intertwiner, and the explicit level-two state. The deductions below apply these results to the present question.
 

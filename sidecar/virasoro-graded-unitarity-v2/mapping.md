@@ -1,17 +1,17 @@
 # Proof map
 
-**Theorem 1.1 is a paper candidate for the full problem.** The companion Lean project contains restricted theorems and conditional steps. It does not contain a Comparator-accepted proof of Theorem 1.1.
+**Theorem 1.1 is a paper candidate for the full problem.** This map covers the Lean files of the [first edition](../virasoro-graded-unitarity/lean/), which contain restricted theorems and conditional steps, and no Comparator-accepted proof of Theorem 1.1. The full word statement of the problem was proved later in [virasoro-graded-unitarity-lean](https://github.com/TheorySwampland/virasoro-minimal-voa--lean/tree/main/research/virasoro-graded-unitarity-lean), where the [Comparator verdict](https://github.com/TheorySwampland/virasoro-minimal-voa--lean/blob/main/research/virasoro-graded-unitarity-lean/work/verification/comparator.json) is `accepted`.
 
 ## Statement
 
-Theoretical Physics Research Atlas problem 28 (corrected parity, revision `a722fedb`) uses $q$ for the **target**. The paper writes it as $Q$. The outward-facing tests use the [unchanged word definitions](lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean), with $Q$ again named $q$ in that file. The first test is inclusion of radicals in (A.2), the second is the strict sign implication. The two statement reviews apply to the formulation alone.
+Theoretical Physics Research Atlas problem 28 (corrected parity, revision `a722fedb`) uses $q$ for the **target**. The paper writes it as $Q$. The outward-facing tests use the [unchanged word definitions](../virasoro-graded-unitarity/lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean), with $Q$ again named $q$ in that file. The first test is inclusion of radicals in (A.2), the second is the strict sign implication. The two statement reviews apply to the formulation alone.
 
 | Position | Identification in the paper |
 | --- | --- |
-| [§1](../en/tex/problem.tex), (1.1)–(1.4) | $Q$ odd, $Q\ge5$, $h,p\ge0$, $d=0$, $\rho^2=1$, normalized vacuum, $z-w=\mathrm{i}$ |
-| [§2](../en/tex/affine.tex), (2.1)–(2.7) | $t=(Q-5)/2$, $m=t+1$, $q=2m+1=Q-2$, $k=-2+2/q$, $\kappa=-3-2/q$ |
-| [§6](../en/tex/plane.tex), (6.1) | $S(a,b)=\beta(a,\rho b)$, $K(a,b)=\beta(\rho a,b)=S(b,a)$, $B_h(a,b)=\sum_s S(L_1^s a,L_1^s b)/(s!)^2$ |
-| [A](../en/tex/word.tex), (A.1)–(A.2) | $u_i\mapsto -2-u_i$, weight $\sum_i(2+u_i)$, strict earlier-step support $\ell(u)<p$. |
+| [§1](tex/en/problem.tex), (1.1)–(1.4) | $Q$ odd, $Q\ge5$, $h,p\ge0$, $d=0$, $\rho^2=1$, normalized vacuum, $z-w=\mathrm{i}$ |
+| [§2](tex/en/affine.tex), (2.1)–(2.7) | $t=(Q-5)/2$, $m=t+1$, $q=2m+1=Q-2$, $k=-2+2/q$, $\kappa=-3-2/q$ |
+| [§6](tex/en/plane.tex), (6.1) | $S(a,b)=\beta(a,\rho b)$, $K(a,b)=\beta(\rho a,b)=S(b,a)$, $B_h(a,b)=\sum_s S(L_1^s a,L_1^s b)/(s!)^2$ |
+| [A](tex/en/word.tex), (A.1)–(A.2) | $u_i\mapsto -2-u_i$, weight $\sum_i(2+u_i)$, strict earlier-step support $\ell(u)<p$. |
 
 ## Mathematical input
 
@@ -37,30 +37,30 @@ The [current-system nondegeneracy argument](https://github.com/Fedor-Popov/Lean_
 
 ## Local formalization
 
-See the [compilation record](lean/evidence/compilation.tsv), [direct theorem types](lean/evidence/OneMoment.txt) and [reproduction entry](lean/README.md). A compiled theorem with hypotheses establishes an implication. It cannot supply the hypotheses to itself.
+See the [compilation record](../virasoro-graded-unitarity/lean/evidence/compilation.tsv), [direct theorem types](../virasoro-graded-unitarity/lean/evidence/OneMoment.txt) and [reproduction entry](../virasoro-graded-unitarity/lean/README.md). A compiled theorem with hypotheses establishes an implication. It cannot supply the hypotheses to itself.
 
 | Paper | Compiled statement | Precise scope |
 | --- | --- | --- |
-| (A.1), (6.1) | [VacuumData.matrixElement_eq and planeEntry_eq](lean/Atlas28/Moment.lean#L131-L204) | The recursive vacuum evaluator agrees with a normalized bilinear vacuum realization, including arbitrary mode insertions. |
-| (A.2) | [realize_range and nullAt_iff_orthogonal](lean/Atlas28/State.lean#L41-L164) | The range result allows any word family. Orthogonality uses the radial entries and an antilinear map fixing the words. |
-| §6 | [shift_word_mem](lean/Atlas28/Shift.lean#L33-L92), [wordSpan_finite](lean/Atlas28/WordFinite.lean#L42-L84) | Both shifts preserve length. In each weight the word set is finite and its spans are finite-dimensional and conjugation stable for a real family. |
-| (6.1) and (A.2) | [PlaneData](lean/Atlas28/Plane.lean#L34-L53), [RealVacuum.of_radial](lean/Atlas28/Bridge.lean#L77-L127) | Given a real vacuum realization and radial signs for all weights through step $p$, both word tests follow at $h,p$. |
-| (2.6) | [SugawaraSum.quotient_contraction](lean/Atlas28/SugawaraSum.lean#L173-L190) | Given normal ordering on a vector, vanishing above its weight, a noncritical level and a current intertwiner, pairs both halves and descends the finite sum at any sufficiently high cutoff. |
-| (3.2)–(3.5) | [Socle.gap_of_rank_bound](lean/Atlas28/Height.lean#L66-L161) | Inversion estimate, degree bound and strict gap for nonzero vectors given the rank bound on a finite-dimensional slot. |
-| (4.2)–(4.4) | [Square.contraction and square_identity](lean/Atlas28/Square.lean#L145-L246) | Assumes [local mode relations](lean/Atlas28/Square.lean#L99-L112), adjoint data and, for the inequality, nonnegative scalar weights and nonnegative squared lengths of the $F_{iu}v$ at lower weights. |
-| Lemma 5.1 | [exists_negative_lowest_real and exists_negative_lowest](lean/Atlas28/Lowest.lean#L237-L288) | Given the finite-dimensional form and horizontal hypotheses, selects a lowest vector. The integral version also needs even charges and the bracket. |
-| §§4–5 | [Lowest.ProjectedCurrent.positive](lean/Atlas28/Projected.lean#L1059-L1074) | One finite-dimensional layer under [the full list of projected-current hypotheses](lean/Atlas28/Projected.lean#L900-L934). A projection onto the preceding step gives the lower component. Uses Chevalley colours with weights $1,1,1/2$. |
-| Theorem 2.2, abstract induction | [CurrentData.all_weights](lean/Atlas28/Affine.lean#L951-L961) | All integer weights and all steps given [unprojected current data](lean/Atlas28/Affine.lean#L688-L714). |
-| (A.2), restricted range | [graded_unitary_through_one and graded_unitary_low_weight](lean/Atlas28/OneMoment.lean#L396-L452) | Both tests for all $Q\ge5$ in the evaluator when $p\le1$ or $h\le3$. |
+| (A.1), (6.1) | [VacuumData.matrixElement_eq and planeEntry_eq](../virasoro-graded-unitarity/lean/Atlas28/Moment.lean#L131-L204) | The recursive vacuum evaluator agrees with a normalized bilinear vacuum realization, including arbitrary mode insertions. |
+| (A.2) | [realize_range and nullAt_iff_orthogonal](../virasoro-graded-unitarity/lean/Atlas28/State.lean#L41-L164) | The range result allows any word family. Orthogonality uses the radial entries and an antilinear map fixing the words. |
+| §6 | [shift_word_mem](../virasoro-graded-unitarity/lean/Atlas28/Shift.lean#L33-L92), [wordSpan_finite](../virasoro-graded-unitarity/lean/Atlas28/WordFinite.lean#L42-L84) | Both shifts preserve length. In each weight the word set is finite and its spans are finite-dimensional and conjugation stable for a real family. |
+| (6.1) and (A.2) | [PlaneData](../virasoro-graded-unitarity/lean/Atlas28/Plane.lean#L34-L53), [RealVacuum.of_radial](../virasoro-graded-unitarity/lean/Atlas28/Bridge.lean#L77-L127) | Given a real vacuum realization and radial signs for all weights through step $p$, both word tests follow at $h,p$. |
+| (2.6) | [SugawaraSum.quotient_contraction](../virasoro-graded-unitarity/lean/Atlas28/SugawaraSum.lean#L173-L190) | Given normal ordering on a vector, vanishing above its weight, a noncritical level and a current intertwiner, pairs both halves and descends the finite sum at any sufficiently high cutoff. |
+| (3.2)–(3.5) | [Socle.gap_of_rank_bound](../virasoro-graded-unitarity/lean/Atlas28/Height.lean#L66-L161) | Inversion estimate, degree bound and strict gap for nonzero vectors given the rank bound on a finite-dimensional slot. |
+| (4.2)–(4.4) | [Square.contraction and square_identity](../virasoro-graded-unitarity/lean/Atlas28/Square.lean#L145-L246) | Assumes [local mode relations](../virasoro-graded-unitarity/lean/Atlas28/Square.lean#L99-L112), adjoint data and, for the inequality, nonnegative scalar weights and nonnegative squared lengths of the $F_{iu}v$ at lower weights. |
+| Lemma 5.1 | [exists_negative_lowest_real and exists_negative_lowest](../virasoro-graded-unitarity/lean/Atlas28/Lowest.lean#L237-L288) | Given the finite-dimensional form and horizontal hypotheses, selects a lowest vector. The integral version also needs even charges and the bracket. |
+| §§4–5 | [Lowest.ProjectedCurrent.positive](../virasoro-graded-unitarity/lean/Atlas28/Projected.lean#L1059-L1074) | One finite-dimensional layer under [the full list of projected-current hypotheses](../virasoro-graded-unitarity/lean/Atlas28/Projected.lean#L900-L934). A projection onto the preceding step gives the lower component. Uses Chevalley colours with weights $1,1,1/2$. |
+| Theorem 2.2, abstract induction | [CurrentData.all_weights](../virasoro-graded-unitarity/lean/Atlas28/Affine.lean#L951-L961) | All integer weights and all steps given [unprojected current data](../virasoro-graded-unitarity/lean/Atlas28/Affine.lean#L688-L714). |
+| (A.2), restricted range | [graded_unitary_through_one and graded_unitary_low_weight](../virasoro-graded-unitarity/lean/Atlas28/OneMoment.lean#L396-L452) | Both tests for all $Q\ge5$ in the evaluator when $p\le1$ or $h\le3$. |
 
 **Convention in the projected argument.** In `ProjectedCurrent`, the letter $U$ denotes one finite-dimensional layer $P_{p,h}$, with $h>0$, and $P$ projects to the preceding step. To compare with the paper at fixed $p$, take the ambient form $G_{\rm L}(x,y)=(-1)^p K(x,y)=(-1)^p S(y,x)$, linear in the second slot. This uses one constant sign on the ambient space. On the lower layer the paper instead switches sign, explaining the minus signs in `lower_pos` and `pair_nonneg`. The `socle` input is needed only on nonzero horizontal lowest-weight eigenvectors whose preserving parts all vanish. It supplies their charge and the strict gap. When every lowering part vanishes, `cokernel` asks only that $H_0x=0$. The paper proves the stronger vanishing of all horizontal modes.
 
-**Abstract induction versus its application.** The [abstract theorem](lean/evidence/Affine.txt) constructs its projection through the current weight. It assumes no positive-weight layer signs. It requires the grading and filtration, the vacuum conditions, current identities and adjoints, and the filtration shifts. It also consumes the zero joint kernel at positive weight, Sugawara for all cutoffs above or equal to the input weight, the singular-symbol bound on lowest-weight representatives, and
+**Abstract induction versus its application.** The [abstract theorem](../virasoro-graded-unitarity/lean/evidence/Affine.txt) constructs its projection through the current weight. It assumes no positive-weight layer signs. It requires the grading and filtration, the vacuum conditions, current identities and adjoints, and the filtration shifts. It also consumes the zero joint kernel at positive weight, Sugawara for all cutoffs above or equal to the input weight, the singular-symbol bound on lowest-weight representatives, and
 $
 H_0 R_{p+1,h}\ \subseteq\ R_{p,h}+\sum_{a,n>0}J^a_{-n} R_{p,h-n}.
 $
-It derives the cokernel condition from this inclusion. The [word argument](lean/Atlas28/Affine.lean#L643-L660) can give the analogous inclusion for all three zero modes under its own spanning and intertwining assumptions. These results do not identify an arbitrary current system with the required simple affine algebra.
+It derives the cokernel condition from this inclusion. The [word argument](../virasoro-graded-unitarity/lean/Atlas28/Affine.lean#L643-L660) can give the analogous inclusion for all three zero modes under its own spanning and intertwining assumptions. These results do not identify an arbitrary current system with the required simple affine algebra.
 
-The [29 declarations in the joint audit](lean/evidence/Audit.txt), [five projected-layer checks](lean/evidence/Projected.txt), [five induction checks](lean/evidence/Affine.txt), [five height checks](lean/evidence/Height.txt) and [four Sugawara checks](lean/evidence/SugawaraSum.txt) report only `propext`, `Classical.choice` and `Quot.sound`. These are records at the cited revisions. They are not a full problem audit.
+The [29 declarations in the joint audit](../virasoro-graded-unitarity/lean/evidence/Audit.txt), [five projected-layer checks](../virasoro-graded-unitarity/lean/evidence/Projected.txt), [five induction checks](../virasoro-graded-unitarity/lean/evidence/Affine.txt), [five height checks](../virasoro-graded-unitarity/lean/evidence/Height.txt) and [four Sugawara checks](../virasoro-graded-unitarity/lean/evidence/SugawaraSum.txt) report only `propext`, `Classical.choice` and `Quot.sound`. These are records at the cited revisions. They are not a full problem audit.
 
-**Outside this compiled subset.** The compiled abstract induction still needs a realization on the actual simple affine quotient. No supplied declaration completes the specialized coset transfer and the unrestricted word tests. The article's interpolation and signature applications are on paper. The [example calculation](script/example.py) is exact but finite. It is independent of Lean.
+**Outside this compiled subset.** The compiled abstract induction still needs a realization on the actual simple affine quotient. No supplied declaration completes the specialized coset transfer and the unrestricted word tests. The article's interpolation and signature applications are on paper. The [example calculation](../virasoro-graded-unitarity/script/example.py) is exact but finite. It is independent of Lean.

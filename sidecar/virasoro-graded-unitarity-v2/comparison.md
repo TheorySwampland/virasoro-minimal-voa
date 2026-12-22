@@ -1,12 +1,12 @@
 # Prior work and version record
 
-The search was bounded to identifiable public sources and records available on 12 December 2026 UTC. The purpose is to separate the input theorems from the proposed argument, without asserting priority. References in both articles are shared in [reference.tex](../en/tex/reference.tex).
+The search was bounded to identifiable public sources and records available on 12 December 2026 UTC. The purpose is to separate the input theorems from the proposed argument, without asserting priority. References in both articles are shared in [reference.tex](tex/en/reference.tex).
 
 ## Problem and correction
 
 * The private snapshot of *Theoretical Physics Research Atlas* at `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` contains problem 28, *Graded unitarity of $(2,q)$ Virasoro minimal VOAs (corrected parity)*. The recorded statement matches it byte for byte. Its Git blob is `1bd677f5d9e5939ad52b8f821d32808dce9760cf`. The statement is about the simple vacuum quotient for all odd $Q\ge5$ at all weights and steps.
 * [Arabi Ardehali, Beem, Lemos and Rastelli v2](https://arxiv.org/html/2507.23781v2), Eqs. (2.10), (2.30), (2.32)–(2.33), (3.11)–(3.12), (4.7). The [journal PDF](https://link.springer.com/content/pdf/10.1007/JHEP06%282026%29075.pdf#page=15) also prints the exponent $h+d/2$ in Definition 2.2(i). At $d=0$, $L_{-3}\Omega$ distinguishes that exponent from $2h+d$. The article adopts the explicit Atlas repair. No corresponding author-issued correction was located in the versions and [journal record](https://doi.org/10.1007/JHEP06(2026)075) consulted.
-* The locked word challenge at `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b` has SHA-256 `ba4f25578c174ab59a7bbd449163c93d2863d046eea1471c235d2966e6466d43`. Appendix A spells out both quantifiers. The supplied [definition](lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean) is sufficient for the partial formalization. Theorem 1.1 states the problem independently. The original definition is available in the [paper by Arabi Ardehali, Beem, Lemos and Rastelli](https://arxiv.org/abs/2507.23781v2).
+* The locked word challenge at `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b` has SHA-256 `ba4f25578c174ab59a7bbd449163c93d2863d046eea1471c235d2966e6466d43`. Appendix A spells out both quantifiers. The supplied [definition](../virasoro-graded-unitarity/lean/ResearchAtlas/Atlas0028VirasoroGradedUnitarity/Definition.lean) is sufficient for the partial formalization. Theorem 1.1 states the problem independently. The original definition is available in the [paper by Arabi Ardehali, Beem, Lemos and Rastelli](https://arxiv.org/abs/2507.23781v2).
 
 ## Scholarly comparison
 
